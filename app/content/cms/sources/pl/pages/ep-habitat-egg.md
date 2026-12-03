@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Jajo
 excerpt: Artefakt Faktorów wiszący nad Caloris 18
 headerImage: mid-ep-egg-head.jpg

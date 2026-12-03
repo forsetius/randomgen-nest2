@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Infomorf
 subtitle: Infomorph
 headerImage: mid-infomorph-head.jpg

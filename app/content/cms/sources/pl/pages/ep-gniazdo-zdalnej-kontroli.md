@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Gniazdo zdalnej kontroli
 subtitle: Puppet sock
 excerpt: Przyłącze pozwalające na przejęcie kontroli nad morfem i jego teleoperację

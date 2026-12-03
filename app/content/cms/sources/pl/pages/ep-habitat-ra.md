@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: V/2014 Ra
 excerpt: Wulkanoida bliska V/2011 Caldwell
 headerImage: mid-ep-ra-head.jpg

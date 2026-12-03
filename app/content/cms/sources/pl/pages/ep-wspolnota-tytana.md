@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wspólnota Tytana
 subtitle: Titanian Commonwealth
 excerpt: Cyberdemokracja typu skandynawskiego na Tytanie

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Przyodziewanie
 subtitle: Resleeving
 headerImage: mid-ep-przyodzianie-head.jpg

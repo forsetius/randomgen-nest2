@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Fobos
 excerpt: Stacja badawcza Cognite i miejsce narodzin Pokolenia Zagubionych
 headerImage: mid-ep-phobos-head.jpg

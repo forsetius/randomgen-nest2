@@ -1,11 +1,15 @@
 ---
-template: page/noaside
+template: noaside
 title: Strony z tagiem
 searchable: false
+meta:
+  robots:
+    index: false
+    follow: true
 slots:
   bottom:
     - type: static
-      template: block/form-tag
+      template: form-tag
       content: ''
 ---
 

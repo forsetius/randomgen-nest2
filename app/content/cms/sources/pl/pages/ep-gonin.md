@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Go-nin
 excerpt: Bankowość, Agrotechnologia, Robotyka, Usługi
 lead: |

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Fremeni
 subtitle: Barsoomians
 headerImage: mid-ruster-head.jpg

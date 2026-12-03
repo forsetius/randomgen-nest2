@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Inne stacje marsjańskie
 excerpt: Ważniejsze stacje orbitalne Marsa
 headerImage: mid-ep-other-stations-mars-head.jpg

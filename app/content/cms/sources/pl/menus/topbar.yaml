@@ -1,4 +1,4 @@
-template: menu/topbar
+template: main
 menu:
   - title: Blog
     url: '@{pl/blog}'

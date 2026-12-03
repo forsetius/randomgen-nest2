@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nocny Kartel
 subtitle: Night Cartel
 excerpt: Multietniczny sojusz dawnych mafii i etnicznych syndykatów zbrodni

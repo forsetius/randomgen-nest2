@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Inne aerostaty
 headerImage: mid-aerostat-head.jpg
 excerpt: Mniejsze aerostaty nad Wenus

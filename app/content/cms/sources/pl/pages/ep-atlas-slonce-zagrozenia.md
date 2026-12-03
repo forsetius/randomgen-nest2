@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Solarne zagrożenia egzystencjalne
 headerImage: mid-ep-sun-xrisk-head.jpg
 category: ep-atlas-slonce

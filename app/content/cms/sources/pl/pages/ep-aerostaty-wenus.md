@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Aerostaty nad Wenus
 headerImage: mid-aerostat-head.jpg
 excerpt: Miasta unoszące się wysoko w atmosferze Wenus
@@ -8,7 +8,7 @@ subcategory: powierzchniowe
 slots:
   asideRight:
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Aerostaty
       columns: 2
       sources:

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Puszka
 subtitle: Tin can
 headerImage: mid-tincan-head.jpg

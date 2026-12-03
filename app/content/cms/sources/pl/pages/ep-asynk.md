@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Asynk
 subtitle: Async
 headerImage: mid-ep-asynk-head.jpg

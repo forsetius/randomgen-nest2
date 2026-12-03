@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Muza
 subtitle: Muse
 headerImage: mid-ep-muza-head.jpg

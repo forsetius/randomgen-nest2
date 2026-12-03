@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Novacrab
 subtitle: Novacrab
 excerpt: Biomechaniczny krab wielkości dostawczaka

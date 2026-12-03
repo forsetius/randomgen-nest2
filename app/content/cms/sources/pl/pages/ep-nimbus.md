@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nimbus
 excerpt: Elektronika, Systemy sieciowe, Teletransfery, Komunikacja
 lead: |

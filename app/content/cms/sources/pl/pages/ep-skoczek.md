@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Skoczek
 subtitle: Bouncer
 excerpt: Biomorf z chwytnymi stopami, predestynowany do pracy w zero-G

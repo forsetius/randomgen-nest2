@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: TITANs
 headerImage: mid-ep-titans-head.jpg
 excerpt: Zbuntowane superinteligencje, które doprowadziły do Upadku ludzkości.

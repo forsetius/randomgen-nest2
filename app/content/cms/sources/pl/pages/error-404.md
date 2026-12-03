@@ -1,8 +1,12 @@
 ---
-template: page/noaside
+template: noaside
 title: '404: Nie znaleziono'
 subtitle: ...choć szukano
 searchable: false
+meta:
+  robots:
+    index: false
+    follow: true
 langs:
   en: error-404
 lead: |

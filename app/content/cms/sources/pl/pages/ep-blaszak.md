@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Blaszak
 subtitle: Case
 headerImage: mid-ep-case-head.jpg

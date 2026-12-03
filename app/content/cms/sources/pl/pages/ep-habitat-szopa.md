@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Szopa
 subtitle: The Shack
 headerImage: leo-ep-shack-head.jpg

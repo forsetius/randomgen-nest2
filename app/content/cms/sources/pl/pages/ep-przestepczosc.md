@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Przestępczość
 excerpt: Kryminaliści w świecie Eclipse Phase
 headerImage: mid-ep-criminals-head.jpg

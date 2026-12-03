@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Delacroix-Shelley
 excerpt: Tajna baza Fa Jing na Markurym
 headerImage: mid-ep-delacroix-head.jpg

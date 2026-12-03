@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Strefa Kwarantanny TITAN-ów
 subtitle: TITANs Quarantine Zone
 headerImage: mid-ep-tqz-head.jpg

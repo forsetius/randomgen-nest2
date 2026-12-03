@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Condor-2
 excerpt: Niewielka asteroida przekształcona w placówkę nasłuchową
 headerImage: leo-ep-condor2-head.jpg

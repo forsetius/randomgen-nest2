@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Merkury
 excerpt: Spalona Słońcem planeta-kopalnia odkrywkowa
 headerImage: mid-ep-mercury-head.jpg
@@ -22,7 +22,7 @@ slots:
         ## Mapa Merkurego
         <a href="https://i.imgur.com/KrVzZHK.jpg">![Mapa Merkurego](https://i.imgur.com/KrVzZHK.jpg)</a>
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-atlas-merkury

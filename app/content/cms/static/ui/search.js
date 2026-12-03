@@ -28,10 +28,16 @@ async function loadResultUrls(e, t) {
     return (console.error(`Invalid JSON response for ${t}:`, e), []);
   }
 }
-async function renderResultFragments(e, t) {
-  e.innerHTML = '';
-  for (const n of t) e.insertAdjacentHTML('beforeend', await loadFragment(n));
-  e.classList.remove('d-none');
+async function renderResultFragments(container, fragmentPaths) {
+  const language = document.documentElement.lang || 'pl';
+  container.innerHTML = '';
+  for (const fragmentPath of fragmentPaths) {
+    container.insertAdjacentHTML(
+      'beforeend',
+      await loadFragment(`/pages/${language}/${fragmentPath}`),
+    );
+  }
+  container.classList.remove('d-none');
 }
 const searchRequestTimers = new WeakMap();
 function clearResultsContainer(e) {

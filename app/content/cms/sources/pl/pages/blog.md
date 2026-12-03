@@ -1,5 +1,5 @@
 ---
-template: page/noaside
+template: noaside
 title: Wtem, na blogu!
 langs:
   en: blog

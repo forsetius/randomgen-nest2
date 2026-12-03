@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 headerImage: fb-forseti-crater-head.jpg
 title: Forseti Crater
 subtitle: Tytan

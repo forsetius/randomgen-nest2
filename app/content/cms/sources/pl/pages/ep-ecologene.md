@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ecologene
 subtitle: Ecologene
 excerpt: Systemy podtrzymania życia, Inżynieria środowiskowa, Genetyka

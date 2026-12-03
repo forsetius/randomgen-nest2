@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Muir
 excerpt: Centrum ideologiczne konserwatystów ekologicznych.
 headerImage: mid-ep-muir-head.jpg

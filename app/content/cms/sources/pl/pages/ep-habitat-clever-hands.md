@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Clever Hands
 headerImage: mid-ep-clever-hands-head.jpg
 excerpt: Centrum ulepszania zwierząt, popularne lemurowe uplifty, plotki o projektach wojskowych.

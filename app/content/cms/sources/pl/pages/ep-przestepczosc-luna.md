@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Przestępczość na Lunie
 headerImage: mid-ep-lunar-crime-head.jpg
 excerpt: Ukryte operacje, czarny rynek, kary za przemoc i sabotaż.

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Habitaty mikrograwitacyjne
 excerpt: Wszystkie rzeczy zamieszkiwane przez transludzkość
 headerImage: mid-beehive-head.jpg

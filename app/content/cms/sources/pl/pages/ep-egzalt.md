@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Egzalt
 subtitle: Exalt
 headerImage: mid-exalt-head.jpg

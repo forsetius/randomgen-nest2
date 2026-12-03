@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Zewnętrze
 excerpt: Zewnętrzny Układ Słoneczny - za pasem asteroid
 lead: |

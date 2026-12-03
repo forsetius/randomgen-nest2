@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nectar
 headerImage: mid-lunar-city-head.jpg
 excerpt: Największe i najbardziej kosmopolityczne miasto Luny, nowoczesna architektura, napięcia społeczne.

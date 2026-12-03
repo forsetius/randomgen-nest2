@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Olimp
 subtitle: Olympus City
 headerImage: mid-ep-olympus-head.jpg

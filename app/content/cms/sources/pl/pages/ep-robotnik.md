@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Pod-robotnik
 subtitle: Worker pod
 excerpt: Wzmocniony i bardziej wytrzymały pod używany jako muł roboczy

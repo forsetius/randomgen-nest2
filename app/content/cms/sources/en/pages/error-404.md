@@ -1,7 +1,11 @@
 ---
-template: page/noaside
+template: noaside
 title: '404: Not found'
 searchable: false
+meta:
+  robots:
+    index: false
+    follow: true
 lead: |
   The page with the specified address could not be found.
 ---

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Rada Hiperkorporacji
 excerpt: Faktyczne centrum władzy Konsorcjum
 headerImage: leo-planetary-consortium-head.jpg

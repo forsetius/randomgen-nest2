@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Info-uchodźcy
 subtitle: Infugees
 headerImage: mid-ep-infugee-head.jpg

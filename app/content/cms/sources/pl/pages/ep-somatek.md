@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Somatek
 subtitle: Somatek
 excerpt: Uplifty, Farmaceutyki, Biofarmaceutyki, Genetyka

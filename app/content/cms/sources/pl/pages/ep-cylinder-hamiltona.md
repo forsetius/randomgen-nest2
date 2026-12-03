@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Cylinder Hamiltona
 headerImage: mid-hamilton-head.jpg
 excerpt: Stacje kosmiczne o kształcie cylindra, budowane nanotechnologią

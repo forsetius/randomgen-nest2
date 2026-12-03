@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: V/2011 Caldwell
 excerpt: Wulkanoida i lokalizacja Wrót Pandoriańskich
 headerImage: mid-ep-caldwell-head.jpg

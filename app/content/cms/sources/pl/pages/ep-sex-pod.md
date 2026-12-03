@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Sex-pod
 subtitle: Pleasure pod
 excerpt: Biorobot - zabawka erotyczna z duszą

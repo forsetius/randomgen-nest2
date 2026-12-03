@@ -1,5 +1,5 @@
 ---
-template: page-default
+template: default
 title: On the blog!
 langs:
   en: blog

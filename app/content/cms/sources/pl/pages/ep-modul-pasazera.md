@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Moduł pasażera
 subtitle: Ghostrider module
 excerpt: Moduł dołączany do wszczepki, umożliwiający uruchomienie w morfie dodatkowego Ego

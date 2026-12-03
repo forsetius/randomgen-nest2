@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Liga Tharsis
 subtitle: Tharsis League
 excerpt: Stowarzyszenie marsjańskich miast, nominalnie niezależne od Konsorcjum Planetarnego

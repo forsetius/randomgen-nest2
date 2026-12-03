@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Elegua
 headerImage: mid-ep-elegua-head.jpg
 excerpt: Stacja badawcza TerraGenesis, centrum badań ekologicznych i terraformingu.

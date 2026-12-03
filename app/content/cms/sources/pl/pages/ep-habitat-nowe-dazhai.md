@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nowe Dazhai
 subtitle: New Dazhai
 headerImage: mid-ep-new-dazhai-head.jpg

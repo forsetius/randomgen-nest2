@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Moustier
 excerpt: Habitat taniej siły roboczej, info-uchodźców i społeczności neandertalczyków
 headerImage: mid-ep-moustier-head.jpg

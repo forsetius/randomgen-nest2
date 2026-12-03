@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nastroje na Lunie
 headerImage: ep-atlas-luna-nastroje-head.jpg
 excerpt: Paranoja, konserwatyzm, silny lokalny regionalizm i rywalizacja między miastami.

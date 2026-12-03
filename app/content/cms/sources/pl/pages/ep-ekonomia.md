@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ekonomia
 headerImage: mid-ep-gospodarka-head.jpg
 excerpt: 'Trzy modele gospodarki w erze nanotechnologii: stara, przejściowa i nowa'

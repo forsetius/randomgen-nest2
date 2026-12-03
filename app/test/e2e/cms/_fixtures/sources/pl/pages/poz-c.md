@@ -1,5 +1,5 @@
 ---
-template: page-default
+template: default
 title: E2E PL Poz C Root Title
 langs: 
   en: item-c

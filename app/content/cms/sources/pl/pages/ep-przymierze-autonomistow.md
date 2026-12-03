@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Przymierze Autonomistów
 subtitle: Autonomists Alliance
 excerpt: Sojusz Anarchistów, Extropistów, Karawaniarzy i Tytańczyków

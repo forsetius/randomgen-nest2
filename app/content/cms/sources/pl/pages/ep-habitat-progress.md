@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Progres
 subtitle: Progress
 excerpt: Centrum władzy Konsorcjum Planetarnego i przemysłu orbitalnego

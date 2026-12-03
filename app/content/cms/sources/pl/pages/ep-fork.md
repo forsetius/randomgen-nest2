@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Forkowanie
 subtitle: Forking
 headerImage: mid-ep-fork-head.jpg

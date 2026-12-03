@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Stellar Intelligence
 subtitle: Stellar Intelligence
 excerpt: Wywiad, Eksploatacja danych, Obrót informacją, Szpiegostwo

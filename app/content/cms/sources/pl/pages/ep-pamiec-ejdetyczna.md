@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Pamięć ejdetyczna
 subtitle: Eidetic memory
 headerImage: mid-eidetic-memory-head.jpg

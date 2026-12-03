@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Barki Karawaniarzy
 headerImage: mid-scum-fleet-head.jpg
 excerpt: Flotylle byłych statków ewakuacyjnych przejęte przez Karawaniarzy

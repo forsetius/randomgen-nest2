@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Kwestia grawitacji
 excerpt: Niemal-ziemskie ciążenie Wenus
 headerImage: mid-ep-venus-gravity-head.jpg

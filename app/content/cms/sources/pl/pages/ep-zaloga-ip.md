@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Załoga IP
 subtitle: IP Crew
 excerpt: Grupa hakerska specjalizująca się w przestępstwach cyfrowych

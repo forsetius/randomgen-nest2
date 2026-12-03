@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Uplift
 headerImage: mid-ep-uplift-head.jpg
 excerpt: Podnoszenie zwierząt do rozumności ludzkiego poziomu

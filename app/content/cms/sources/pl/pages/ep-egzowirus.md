@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Egzowirus
 subtitle: Exsurgent virus
 headerImage: mid-ep-egzowirus-head.jpg

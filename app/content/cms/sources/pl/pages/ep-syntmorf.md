@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Syntmorf
 subtitle: Synthmorph
 headerImage: mid-syntmorph-head.jpg

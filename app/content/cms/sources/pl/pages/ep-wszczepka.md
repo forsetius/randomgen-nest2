@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wszczepka sieciowa
 subtitle: Basic mesh inserts
 headerImage: mid--head.jpg

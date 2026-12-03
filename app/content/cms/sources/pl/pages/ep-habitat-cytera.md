@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Cytera
 subtitle: Cythera
 headerImage: mid-ep-cythera-head.jpg

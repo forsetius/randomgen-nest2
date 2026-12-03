@@ -5,7 +5,6 @@ import { VersioningType } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { NestExpressApplication } from '@nestjs/platform-express';
 import { AppModule } from './app/AppModule';
-import { NotFoundFilter } from './shared/filters/NotFoundFilter';
 import type { AppModuleOptions } from './app/types/AppModuleOptions';
 
 async function bootstrap(): Promise<void> {
@@ -15,7 +14,6 @@ async function bootstrap(): Promise<void> {
 
   app.enableVersioning({ type: VersioningType.URI, prefix: false });
   app.enableShutdownHooks();
-  app.useGlobalFilters(new NotFoundFilter());
 
   try {
     await app.init();

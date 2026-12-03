@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Solarianie
 headerImage: mid-ep-venus-life-forms-head.jpg
 excerpt: Transludzie w morfach solarnych zamieszkujący koronę Słońca

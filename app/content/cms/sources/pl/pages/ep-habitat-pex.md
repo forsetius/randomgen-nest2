@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: PEX
 excerpt: Habitat giełdowy Konsorcjum zlokalizowany w punkcie Mars–Słońce L2.
 category: ep-atlas-wewnetrzne-asteroidy

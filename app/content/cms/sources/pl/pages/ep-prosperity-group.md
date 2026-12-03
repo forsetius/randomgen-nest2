@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Prosperity Group
 subtitle: Prosperity Group
 excerpt: Rolnictwo, Akwakultura, Farmaceutyki

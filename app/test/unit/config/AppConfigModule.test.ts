@@ -240,7 +240,7 @@ describe('configBindings', () => {
       expect(config.app).toEqual({
         env: Env.TEST,
         host: 'https://example.test/',
-        origin: 'https://example.test/',
+        origin: 'https://example.test',
         port: 6543,
         langs: {
           supported: [ENGLISH_LANGUAGE, POLISH_LANGUAGE],
@@ -249,8 +249,8 @@ describe('configBindings', () => {
         },
       });
 
-      expect(config.cmsMd).toEqual({
-        appOrigin: 'https://example.test/',
+      expect(config.cmsMd).toMatchObject({
+        appOrigin: 'https://example.test',
         langs: {
           supported: [ENGLISH_LANGUAGE, POLISH_LANGUAGE],
           default: POLISH_LANGUAGE,
@@ -278,6 +278,17 @@ describe('configBindings', () => {
           name: 'Forseti: abstract worlds',
           copyright: '© 2026 Marcin Paździora',
           logo: 'logo.svg',
+        },
+        templates: {
+          page: { 'default-sf': 'page/default-sf' },
+          menu: { main: 'menu/topbar' },
+          blocks: {
+            apiCall: { 'form-technobabble': 'block/form-technobabble' },
+            pageGallery: {
+              gallery: { 'aside-cards': 'page-gallery/aside-cards' },
+              items: { card: 'fragment/card' },
+            },
+          },
         },
       });
 
@@ -429,7 +440,7 @@ describe('configBindings', () => {
 
       expect(config.spamcheck).toEqual({
         akismetKey: 'akismet-test-key',
-        siteUrl: 'https://example.test/',
+        siteUrl: 'https://example.test',
         langs: {
           supported: [ENGLISH_LANGUAGE, POLISH_LANGUAGE],
           charset: 'utf-8',

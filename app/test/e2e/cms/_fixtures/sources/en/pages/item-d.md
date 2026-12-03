@@ -1,5 +1,5 @@
 ---
-template: page-default
+template: default
 title: E2E Item D Title
 langs: 
   pl: poz-d

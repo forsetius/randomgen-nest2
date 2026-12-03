@@ -1,5 +1,5 @@
 ---
-template: page/noaside
+template: noaside
 title: Suddenly, on the blog!
 langs:
   pl: blog

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Rdzawy
 subtitle: Ruster
 headerImage: mid-ruster-head.jpg

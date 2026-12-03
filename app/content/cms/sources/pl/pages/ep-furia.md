@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Furia
 subtitle: Fury
 headerImage: mid-ep-fury-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Egotransfer
 subtitle: Egocasting
 headerImage: mid-ep-egotransfer-head.jpg

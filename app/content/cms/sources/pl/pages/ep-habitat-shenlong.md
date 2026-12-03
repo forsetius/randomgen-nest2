@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Shenlong
 excerpt: Opuszczona chińska stacja badawczo-militarna
 headerImage: mid-ep-shenlong-head.jpg

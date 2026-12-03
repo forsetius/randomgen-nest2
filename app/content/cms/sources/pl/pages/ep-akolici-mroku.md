@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Akolici Mroku
 headerImage: ep-acolytes-of-darkness.jpg
 excerpt: Sekta czcząca kosmiczny intelekt złożony z ciemnej materii i ciemnej energii

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Kongres Planetarny
 excerpt: Reprezentacja polityczna obywateli Konsorcjum Planetarnego
 headerImage: leo-planetary-consortium-head.jpg

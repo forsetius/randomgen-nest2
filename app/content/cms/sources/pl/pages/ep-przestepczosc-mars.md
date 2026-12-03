@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Przestępczość na Marsie
 headerImage: mid-ep-mars-crime.jpg
 excerpt: Przestępczość zorganizowana na Marsie – grupy lokalne i działalność nielegalna

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wirtualna rzeczywistość
 subtitle: Virtual reality
 headerImage: mid-ep-vr-head.jpg

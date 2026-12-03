@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Myśl
 subtitle: Thought
 headerImage: mid-ep-thought-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Rusałka
 subtitle: Sylph
 headerImage: mid-sylph-head.jpg

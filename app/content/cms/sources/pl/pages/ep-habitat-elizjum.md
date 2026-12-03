@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Elizjum
 subtitle: Eysium City
 headerImage: mid-ep-elysium-head.jpg

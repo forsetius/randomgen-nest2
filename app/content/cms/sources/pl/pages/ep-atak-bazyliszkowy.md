@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Atak bazyliszkowy
 headerImage: mid-ep-basilisk-head.jpg
 excerpt: Hakowanie umysłu bodźcami zmysłowymi - broń TITAN-ów oparta na percepcji.

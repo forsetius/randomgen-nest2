@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wewnętrze
 excerpt: Wewnętrzny Układ Słoneczny - od Słońca do pasa asteroidów
 headerImage: mid-sunward-head.jpg

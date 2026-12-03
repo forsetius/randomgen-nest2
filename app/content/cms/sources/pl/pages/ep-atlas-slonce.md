@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Słońce
 excerpt: Centrum Układu Słonecznego i dom Solarian
 headerImage: mid-sunward-head.jpg
@@ -17,7 +17,7 @@ slots:
         - **Średnica**: 695 500 km
 
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-atlas-slonce

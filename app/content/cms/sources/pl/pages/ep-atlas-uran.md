@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Uran
 excerpt: Lodowy olbrzym, najdalszy świat z liczącą się populacją ludzi.
 headerImage: mid-uran-head.jpg

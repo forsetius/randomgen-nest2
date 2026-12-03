@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ukko Jylinä
 excerpt: Główna baza Solarian
 headerImage: mid-ep-ukko-jylina-head.jpg

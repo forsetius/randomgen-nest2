@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Muchołapka
 subtitle: Flytrap
 excerpt: Zdewastowany, śmierdzący habitat z przerostem flory i zmutowaną fauną

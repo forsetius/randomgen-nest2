@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Shackle
 headerImage: mid-ep-shackle-head.jpg
 excerpt: Księżycowe miasto lodu i wody, centrum kultury indyjskiej, rezerwy strategiczne.

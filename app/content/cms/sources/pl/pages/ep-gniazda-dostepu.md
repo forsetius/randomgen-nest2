@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Gniazda dostępu
 subtitle: Access jacks
 excerpt: Bezpośredni dostęp do cybermózgu zapewniający bezpieczną komunikację

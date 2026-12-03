@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Pod-strażnik
 subtitle: Security pod
 excerpt: Pod stworzony jako biorobot ochroniarsko i policyjny

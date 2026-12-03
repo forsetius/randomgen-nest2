@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Hellswatch
 excerpt: Główny habitat administracyjny Konsorcjum Planetarnego nad Merkurym
 headerImage: mid-ep-hellswatch-head.jpg

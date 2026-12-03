@@ -1,4 +1,5 @@
 import { Module } from '@nestjs/common';
+import { APP_FILTER } from '@nestjs/core';
 import { AppConfigModule } from '@forsetius/glitnir-config';
 import { SecurityModule } from '@forsetius/glitnir-security';
 import { ValidationModule } from '@forsetius/glitnir-validation';
@@ -6,6 +7,8 @@ import { AppController } from './AppController';
 import { AppService } from './services/AppService';
 import { TechnobabbleModule } from '../domain/technobabble/TechnobabbleModule';
 import { CmsModule } from '../cms/CmsModule';
+import { SeoModule } from '../seo/SeoModule';
+import { NotFoundFilter } from '../shared/filters/NotFoundFilter';
 import { configBindings } from './ConfigBindings';
 
 @Module({
@@ -14,9 +17,10 @@ import { configBindings } from './ConfigBindings';
     ValidationModule,
     SecurityModule,
     CmsModule,
+    SeoModule,
     TechnobabbleModule,
   ],
   controllers: [AppController],
-  providers: [AppService],
+  providers: [AppService, { provide: APP_FILTER, useClass: NotFoundFilter }],
 })
 export class AppModule {}

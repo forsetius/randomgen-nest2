@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Respirocyty
 subtitle: Respirocites
 headerImage: mid-respirocites-head.jpg

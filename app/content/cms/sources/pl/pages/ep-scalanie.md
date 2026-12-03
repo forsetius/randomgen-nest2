@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Scalanie forków
 subtitle: Merge
 headerImage: mid-ep-merge-head.jpg

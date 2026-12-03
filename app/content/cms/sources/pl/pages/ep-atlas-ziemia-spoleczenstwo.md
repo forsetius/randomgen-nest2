@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Kultura orbity okołoziemskiej
 excerpt: 'Społeczeństwo i kultura orbity wokółziemskiej: życie, różnorodność, wykluczenie'
 headerImage: mid-torus-head.jpg

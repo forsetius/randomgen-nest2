@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Torus
 headerImage: mid-torus-head.jpg
 excerpt: Toroidalne habitaty kosmiczne, obecnie już nie konstruowane

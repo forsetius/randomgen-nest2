@@ -1,5 +1,5 @@
 ---
-template: page-default
+template: default
 title: E2E PL Poz C Kol2 Title
 langs: 
   en: item-c_column2

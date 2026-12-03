@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Lucyfer
 headerImage: mid-ep-lucipher-head.jpg
 excerpt: Aerostat wydobywczy

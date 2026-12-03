@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Bańka Cole'a
 headerImage: mid-cole-head.jpg
 excerpt: Wielkie wydrążone habitaty z grawitacją obrotową

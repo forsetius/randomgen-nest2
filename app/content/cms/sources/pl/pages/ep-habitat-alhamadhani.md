@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Al-Hamadhani
 excerpt: Główna osada Pylarzy na Merkurym
 headerImage: mid-ep-alhamadhani-head.jpg

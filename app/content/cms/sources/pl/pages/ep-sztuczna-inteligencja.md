@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Sztuczna inteligencja
 excerpt: Różne rodzaje sztucznych inteligencji przyszłości
 headerImage: mid-ep-ai-head.jpg

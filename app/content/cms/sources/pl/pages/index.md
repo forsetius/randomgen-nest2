@@ -1,5 +1,5 @@
 ---
-template: page/index
+template: index
 title: Hello, World!
 headerImage: index-head.jpg
 langs:
@@ -7,7 +7,7 @@ langs:
 slots:
   asideRight:
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Ostatnie wpisy
       sources:
         - category: blog

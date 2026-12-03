@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Raj
 subtitle: Paradise
 headerImage: mid-ep-paradise-head.jpg

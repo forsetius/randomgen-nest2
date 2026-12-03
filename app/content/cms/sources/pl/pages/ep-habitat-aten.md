@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Aten
 excerpt: Silnie chroniony habitat słoneczny
 headerImage: mid-ep-aten-head.jpg

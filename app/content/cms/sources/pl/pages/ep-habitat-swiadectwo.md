@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Świadectwo
 subtitle: Remembrance
 headerImage: mid-ep-remembrance-head.jpg

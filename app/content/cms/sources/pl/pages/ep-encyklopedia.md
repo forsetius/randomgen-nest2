@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Encyklopedia
 headerImage: mid-ency-head.jpg
 excerpt: Wikipedyczny opis świata Eclipse Phase

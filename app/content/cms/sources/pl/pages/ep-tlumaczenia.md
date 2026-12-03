@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Tłumaczenia
 headerImage: eclipse-phase-head.jpg
 category: eclipse-phase

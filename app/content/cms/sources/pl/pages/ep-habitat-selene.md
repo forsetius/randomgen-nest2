@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Stacja Selene
 excerpt: Gigantyczny torus, centrum handlu i dyplomacji Luny, wielopoziomowy park.
 category: ep-atlas-luna

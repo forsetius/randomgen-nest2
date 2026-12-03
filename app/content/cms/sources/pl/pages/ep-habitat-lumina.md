@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Lumina
 excerpt: Laboratoria naukowe i kurort dla elit na Merkurym
 headerImage: mid-ep-mercury-economy-head.jpg

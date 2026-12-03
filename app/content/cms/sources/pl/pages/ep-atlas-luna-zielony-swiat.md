@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Zielony świat
 headerImage: mid-ep-luna-green-head.jpg
 excerpt: Surowa powierzchnia, zielone miasta pod ziemią, parki i egzotyczne zwierzęta.

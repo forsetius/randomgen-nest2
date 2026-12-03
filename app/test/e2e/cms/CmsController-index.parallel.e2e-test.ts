@@ -30,6 +30,7 @@ describe('CmsController', () => {
 
       expect(response.text).toContain('hx-trigger="csp-search"');
       expect(response.text).toContain('data-results-container="searchResults"');
+      expect(response.text).toContain('count=7&form=list-item&lang=pl');
       expect(response.text).not.toContain('hx-on:');
       expect(response.text).not.toContain('keyup[this.value.length >= 3]');
     });
@@ -49,6 +50,20 @@ describe('CmsController', () => {
         checkStatusAndLanguage(response, lang, status);
       },
     );
+
+    it('sets canonical and alternate URLs for the Polish homepage', async () => {
+      const response = await supertest(getBaseUrl())
+        .get('/pages/pl/index.html')
+        .expect(HttpStatus.OK);
+
+      expect(response.text).toContain(
+        'rel="canonical" href="http://localhost/pages/pl/index.html"',
+      );
+      expect(response.text).toContain(
+        'hreflang="en" href="http://localhost/pages/en/index.html"',
+      );
+      expect(response.text).toContain('data-card-template="card"');
+    });
   });
 
   describe('GET /pages/:lang/:slug.html', () => {

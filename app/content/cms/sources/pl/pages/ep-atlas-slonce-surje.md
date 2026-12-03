@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Surje i salamandry
 headerImage: mid-ep-surja-head.jpg
 category: ep-atlas-slonce

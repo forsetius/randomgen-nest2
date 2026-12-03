@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Menton
 subtitle: Menton
 headerImage: mid-menton-head.jpg

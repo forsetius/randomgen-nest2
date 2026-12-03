@@ -1,6 +1,6 @@
 ---
 type: static
-template: partial-alert-warning
+template: alert-warning
 ---
 ## Testowy block statyczny
 

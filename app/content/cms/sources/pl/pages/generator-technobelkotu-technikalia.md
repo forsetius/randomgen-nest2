@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Generator technobełkotu
 subtitle: Technikalia
 langs:

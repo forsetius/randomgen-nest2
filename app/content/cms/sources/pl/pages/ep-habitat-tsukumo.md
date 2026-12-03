@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Tsukumo
 excerpt: Luksusowa stacja Go-nin Group na orbicie Luny, świątynia korporacyjnego bogactwa.
 headerImage: mid-gonin-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Upadek
 headerImage: mid-fall-head.jpg
 category: ep-intro

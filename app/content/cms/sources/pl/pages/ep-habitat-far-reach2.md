@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Far Reach II
 headerImage: mid-ep-far-reach-head.jpg
 excerpt: Stacja Omnicoru specjalizująca się w procesach chemicznych i nanofabrykacji

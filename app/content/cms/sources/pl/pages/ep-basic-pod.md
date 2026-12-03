@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Podstawowy pod
 subtitle: Basic pod
 excerpt: Tanie ciała składane z klonowanych organów i wszczepów syntetycznych

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ekonomia Merkurego
 headerImage: mid-ep-mercury-economy-head.jpg
 category: ep-atlas-merkury
