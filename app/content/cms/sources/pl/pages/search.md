@@ -1,14 +1,18 @@
 ---
-template: page/noaside
+template: noaside
 title: Wyszukiwanie
 langs:
   en: search
 headerImage: mid-search-head.jpg
 searchable: false
+meta:
+  robots:
+    index: false
+    follow: true
 slots:
   bottom:
     - type: static
-      template: block/form-full-search
+      template: form-full-search
       content: 'Znaleziono następujące strony:'
 ---
 

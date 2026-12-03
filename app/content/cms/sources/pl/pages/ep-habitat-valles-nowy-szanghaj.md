@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Valles - Nowy Szanghaj
 subtitle: Valles - New Shanghai
 headerImage: mid-mars-domes-head.jpg

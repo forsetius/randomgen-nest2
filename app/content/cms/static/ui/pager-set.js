@@ -8,11 +8,11 @@ class GalleryBlock {
       (this.pagerButtons = t.querySelector('.pager-buttons')),
       (this.prevBtn = t.querySelector('.prev-btn')),
       (this.nextBtn = t.querySelector('.next-btn')));
-    const n = this.container.dataset.cardTemplate ?? 'fragment/card';
+    const fragmentType = this.container.dataset.cardTemplate ?? 'card';
     ((this.perPage = parseInt(this.container.dataset.perPage ?? '6', 10)),
       (this.fragments = (this.container.dataset.items ?? '')
         .split(',')
-        .map((t) => `/pages/${e}/${n}_${t}.html`)),
+        .map((t) => `/pages/${e}/fragment/${fragmentType}_${t}.html`)),
       (this.totalPages = Math.ceil(this.fragments.length / this.perPage)));
     const s = Number(qs.page) || 1;
     (this.prevBtn &&

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Jaźń
 headerImage: mid-ep-ego-head.jpg
 excerpt: 'Jaźń i forki: między codzienną praktyką a moralnym tabu w społeczeństwie transludzi.'

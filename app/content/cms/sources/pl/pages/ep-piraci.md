@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Piraci
 subtitle: Pirates
 excerpt: Kosmiczni piraci atakujący statki z zaopatrzeniem i mniejsze habitaty

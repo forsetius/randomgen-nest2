@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Aśoka
 subtitle: Ashoka
 headerImage: mid-ep-ashoka-head.jpg

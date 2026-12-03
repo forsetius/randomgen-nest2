@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Kontrakt służebny
 headerImage: mid-ep-indenture-head.jpg
 excerpt: Przymusowa służba za morfa — nieuczciwe kontrakty, ciężka praca i śledzenie.

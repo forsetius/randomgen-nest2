@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Zapora
 subtitle: Firewall
 excerpt: Konspiracyjna organizacja strzegąca transludzkości przed zagrożeniami egzystencjalnymi

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Życie sługi kontraktowego
 excerpt: 'Codzienność sług kontraktowych: od nudnych prac w VR po wyzysk i niewolę.'
 category: ep-sluzba

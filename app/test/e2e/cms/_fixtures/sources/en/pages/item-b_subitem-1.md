@@ -1,5 +1,5 @@
 ---
-template: page-default
+template: default
 title: E2E Item B Subitem 1 Title
 langs: 
   pl: poz-b_podpoz-1

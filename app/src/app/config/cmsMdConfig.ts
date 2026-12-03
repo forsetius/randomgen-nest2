@@ -7,6 +7,9 @@ interface CmsMdConfigOverrides {
   readonly appOrigin: CmsMdConfig['appOrigin'];
   readonly brand: CmsMdConfig['brand'];
   readonly paths: CmsMdConfig['paths'];
+  readonly templates: Omit<CmsMdConfig['templates'], 'blocks'> & {
+    readonly blocks: Omit<CmsMdConfig['templates']['blocks'], 'cardGallery'>;
+  };
 }
 
 export function resolveCmsMdConfig(
@@ -18,6 +21,62 @@ export function resolveCmsMdConfig(
       name: 'Forseti: abstract worlds',
       copyright: '© 2026 Marcin Paździora',
       logo: 'logo.svg',
+    },
+    templates: {
+      page: {
+        default: 'page/default',
+        index: 'page/index',
+        noaside: 'page/noaside',
+        'default-fantasy': 'page/default-fantasy',
+        'default-sf': 'page/default-sf',
+        'default-urban': 'page/default-urban',
+        'noaside-fantasy': 'page/noaside-fantasy',
+        'noaside-sf': 'page/noaside-sf',
+        'noaside-urban': 'page/noaside-urban',
+      },
+      menu: {
+        main: 'menu/topbar',
+        footer: 'menu/footer',
+      },
+      blocks: {
+        static: {
+          plain: 'block/plain',
+          'alert-warning': 'block/alert-warning',
+          'form-contact': 'block/form-contact',
+          'form-full-search': 'block/form-full-search',
+          'form-tag': 'block/form-tag',
+          'multicolumn-list': 'block/multicolumn-list',
+        },
+        media: {
+          default: 'block/lightbox-image',
+          'lightbox-image': 'block/lightbox-image',
+          lightbox: 'media-gallery/lightbox',
+        },
+        apiCall: {
+          default: 'block/plain',
+          'form-technobabble': 'block/form-technobabble',
+        },
+        mediaGallery: {
+          gallery: { lightbox: 'media-gallery/lightbox' },
+          items: {
+            image: 'media-gallery-item/lightbox',
+            lightbox: 'media-gallery-item/lightbox',
+            url: 'media-gallery-item/url',
+            video: 'media-gallery-item/video',
+          },
+        },
+        pageGallery: {
+          gallery: {
+            gallery: 'page-gallery/default',
+            'aside-cards': 'page-gallery/aside-cards',
+          },
+          items: {
+            card: 'fragment/card',
+            'list-item': 'fragment/list-item',
+          },
+        },
+      },
+      rss: { feed: 'feed/rss' },
     },
     paths: {
       sourceDir: path.join(configData.CMS_SOURCE_DIR, 'sources'),

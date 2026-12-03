@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Jowisz
 excerpt: Zabójczy, planetarny olbrzym i zaludniona rodzina jego satelitów
 headerImage: ep-jupiter-head.jpg

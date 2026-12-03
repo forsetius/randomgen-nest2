@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Noctis-Qianjiao
 headerImage: mid-ep-noctis-qianjiao-head.jpg
 excerpt: Największe miasto Marsa, centrum kulturalne i gospodarcze.

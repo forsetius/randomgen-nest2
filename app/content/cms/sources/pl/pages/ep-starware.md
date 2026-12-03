@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Starware
 subtitle: Starware
 excerpt: Robotyka, Inżynieria lotnicza, Konstrukcja habitatów

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Cylinder O'Nealla
 headerImage: mid-oneill-head.jpg
 excerpt: Klasyczne stacje kosmiczne o kształcie cylindra

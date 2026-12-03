@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nadzór
 subtitle: Dyrektoriat ds. Sprawiedliwych i Wolnych Rynków
 excerpt: Dyrektoriat kontroli i bezpieczeństwa gospodarki Konsorcjum

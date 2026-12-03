@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Strefa Izolacji Nowy Mumbaj
 excerpt: Strefa skażenia po wybuchu egzowirusa i zniszczeniu miasta bombami fuzyjnymi.
 headerImage: mid-ep-new-mumbai-head.jpg

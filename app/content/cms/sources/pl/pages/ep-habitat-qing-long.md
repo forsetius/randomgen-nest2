@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Qing Long
 excerpt: Największy cylinder O’Neilla i centrum wpływów triad w Trojańczykach Marsjańskich
 headerImage: leo-ep-quin-long-head.jpg

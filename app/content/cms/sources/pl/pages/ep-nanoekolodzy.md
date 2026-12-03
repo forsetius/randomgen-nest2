@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nanoekolodzy
 subtitle: Nano-ecologists
 excerpt: Postępowi ekolodzy balansujący między eko-konserwatyzmem a pełnoskalowym terraformingiem

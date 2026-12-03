@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Cognite
 subtitle: Cognite
 headerImage: mid-ep-cognite-head.jpg

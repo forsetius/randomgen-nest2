@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Eksludzie
 subtitle: Exhumans
 excerpt: Frakcja pragnąca ulepszać się by przekroczyć limity człowieczeństwa i stać się postludźmi

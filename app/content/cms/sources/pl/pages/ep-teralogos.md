@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Teralogos
 excerpt: Wiadomości, Wywiad, Memetyka
 headerImage: mid-ep-teralogos-head.jpg

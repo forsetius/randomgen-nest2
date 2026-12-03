@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Experia
 subtitle: Experia
 headerImage: mid-ep-experia-head.jpg

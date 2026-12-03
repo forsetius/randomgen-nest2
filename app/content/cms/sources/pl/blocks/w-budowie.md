@@ -1,7 +1,7 @@
 ---
 id: w-budowie
 type: static
-template: block/alert-warning
+template: alert-warning
 ---
 
 ## Strona w budowie

@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Technologia
 headerImage: mid-ep-technologia-head.jpg
 excerpt: Technologia w świecie Eclipse Phase

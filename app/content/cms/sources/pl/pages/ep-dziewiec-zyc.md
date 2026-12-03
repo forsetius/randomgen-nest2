@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Dziewięć Żyć
 subtitle: Nine Lives
 excerpt: 'Ego-handlarze: pozyskiwanie, handel i przemyt transludzi'

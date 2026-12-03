@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Eko-konserwatyści
 subtitle: Preservationists
 excerpt: Radykalni ekologowie żądający zachowania istniejących ekosystemów

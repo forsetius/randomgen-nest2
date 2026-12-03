@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Astrologia społeczna
 excerpt: Metoda wizualizacji powiązań społecznych.
 headerImage: ep-social-astrology.jpg

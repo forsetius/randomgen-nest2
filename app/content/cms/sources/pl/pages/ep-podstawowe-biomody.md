@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Podstawowe biomody
 subtitle: Basic biomods
 headerImage: mid-basic-biomods-head.jpg

@@ -1,4 +1,4 @@
-template: menu-topbar
+template: main
 class: test-menu
 menu:
   # SimpleMenuItem

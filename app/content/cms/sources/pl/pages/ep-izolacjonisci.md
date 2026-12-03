@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Izolacjoniści
 subtitle: Brinkers
 excerpt: Samotnicy zaszyci na obrzeżach Układu

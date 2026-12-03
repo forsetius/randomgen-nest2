@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Szmelcen-proletariat
 subtitle: Clanking masses
 headerImage: mid-clanking-masses-head.jpg

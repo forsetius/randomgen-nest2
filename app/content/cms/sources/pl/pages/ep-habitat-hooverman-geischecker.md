@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Hooverman-Geischecker
 excerpt: Solarne centrum otwartych badań nad Słońcem
 headerImage: mid-ep-hooverman-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Exotech
 subtitle: Exotech
 excerpt: Uploading, AI, Elektronika, Oprogramowanie

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Gorgon Defence Systems
 excerpt: Technologia wojskowa, Bezpieczeństwo, Kontrakty wojskowe
 lead: |

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Caloris 18
 excerpt: Miejsce dawnej aktywności TITAN-ów. Pod ścisłą kwarantanną
 headerImage: mid-ep-caloris18-head.jpg

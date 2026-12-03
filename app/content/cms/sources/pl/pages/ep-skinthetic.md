@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Skinthetic
 subtitle: Skinthetic
 excerpt: Genetyka, Klonowanie, Biotechnologia

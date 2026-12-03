@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Mitre
 excerpt: Siedziba Argonautów w Układzie Wewnętrznym, otwarte badania i archiwa, Radio Argosy.
 headerImage: mid-argonauts-head.jpg

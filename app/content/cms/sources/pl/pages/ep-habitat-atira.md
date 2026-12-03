@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Atira
 excerpt: Dawna placówka farmaceutyczna, obecnie baza narkotykowego kartelu Los Zetas.
 headerImage: leo-ep-atira-head.jpg

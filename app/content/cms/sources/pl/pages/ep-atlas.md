@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Atlas świata
 excerpt: Przewodnik po miejscach zasiedlonych przez transludzkość - w Układzie Słonecznym i poza nim
 headerImage: mid-ep-atlas-head.jpg

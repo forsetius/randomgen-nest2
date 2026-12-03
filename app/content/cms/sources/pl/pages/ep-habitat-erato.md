@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Erato
 headerImage: mid-ep-luna-green-head.jpg
 excerpt: Najstarsze i najpiękniejsze miasto górnicze Luny, słynna Wielka Grota, park bambusowy.

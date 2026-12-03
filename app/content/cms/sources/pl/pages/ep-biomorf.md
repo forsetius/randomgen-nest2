@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Biomorf
 subtitle: Biomorph
 headerImage: leo-biomorph-head.jpg

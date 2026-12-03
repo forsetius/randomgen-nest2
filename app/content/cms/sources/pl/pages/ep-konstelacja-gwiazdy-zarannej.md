@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Konstelacja Gwiazdy Zarannej
 subtitle: Morningstar Constellation
 excerpt: Sojusz wenusjańskich miast-aerostatów

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Memory Hole
 excerpt: Archiwa Stellar Intelligence - magazyn wiedzy i narzędzie memetycznej wojny
 headerImage: mid-ep-memory-hole-head.jpg

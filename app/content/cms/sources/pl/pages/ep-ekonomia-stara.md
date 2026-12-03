@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Stara ekonomia
 headerImage: mid-ep-old-economy-head.jpg
 excerpt: Gospodarka oparta na klasycznym kapitalizmie przemysłowym

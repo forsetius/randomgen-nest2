@@ -1,6 +1,6 @@
 ---
 type: static
-template: block/alert-warning
+template: alert-warning
 ---
 
 ## Under construction

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Karawaniarze
 subtitle: Scum
 excerpt: Włóczędzy podróżujący we flotyllach połatanych barek i statków kosmicznych

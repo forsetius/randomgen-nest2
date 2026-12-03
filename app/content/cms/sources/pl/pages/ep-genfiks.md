@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Genfiks
 subtitle: Splicer
 headerImage: mid-splicer-head.jpg

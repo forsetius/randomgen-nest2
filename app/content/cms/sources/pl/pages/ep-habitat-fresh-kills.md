@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Fresh Kills
 headerImage: mid-ep-fresh-kills-head.jpg
 excerpt: Centrum recyklingu, a w praktyce piracka baza na obrzeżach L5 Ziemia-Luna.

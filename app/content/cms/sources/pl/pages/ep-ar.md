@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Rozszerzona rzeczywistość
 subtitle: Augmented reality
 headerImage: mid-ep-ar-head.jpg

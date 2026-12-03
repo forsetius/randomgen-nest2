@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Pathfinder
 subtitle: Pathfinder
 excerpt: 'Układy pozasłoneczne: Kolonizacja, Wydobycie, Badania naukowe'

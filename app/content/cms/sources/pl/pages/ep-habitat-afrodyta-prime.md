@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Afrodyta Prime
 headerImage: mid-ep-afrodite-prime-head.jpg
 excerpt: Aerostat - centrum inżynierii środowiskowej z widokami

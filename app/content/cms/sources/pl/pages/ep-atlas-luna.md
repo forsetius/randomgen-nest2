@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Luna
 excerpt: Centrum transludzkości, z dumnymi mieszkańcami i widokiem na zdewastowaną Ziemię.
 headerImage: mid-ep-moon-cavern-city-head.jpg
@@ -22,7 +22,7 @@ slots:
         ## Mapa Luny
         <a href="https://i.imgur.com/GFvzM2v.jpg">![Mapa Luny](https://i.imgur.com/GFvzM2v.jpg)</a>
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-atlas-luna

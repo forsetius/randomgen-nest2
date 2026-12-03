@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Republika Jowiszowa
 subtitle: Jovian Republic
 headerImage: mid-jupiter-junta-head.jpg

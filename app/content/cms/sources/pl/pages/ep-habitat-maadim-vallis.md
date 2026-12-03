@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ma'adim Vallis i miasto Pathfinder
 headerImage: mid-ep-maadim-vallis-head.jpg
 excerpt: Lokalizacja Wrót Marsjańskich w Ma’adim Vallis i miasta Pathfinder

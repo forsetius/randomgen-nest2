@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Technobabble generator
 headerImage: startrek-engineers-head.jpg
 langs:

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Niedoścignieni
 subtitle: Ultimates
 excerpt: Transludzie uważający się za nadludzi, jednostki alfa i topowych drapieżników

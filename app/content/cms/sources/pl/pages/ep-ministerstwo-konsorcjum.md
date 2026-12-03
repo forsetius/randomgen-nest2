@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ministerstwo i Zgromadzenie Konsorcjum Planetarnego
 excerpt: Reprezentacja polityczna hiperkorporacji członkowskich Konsorcjum Planetarnego
 headerImage: leo-planetary-consortium-head.jpg

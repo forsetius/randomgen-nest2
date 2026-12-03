@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Nanosocjalizm
 headerImage: mid-ep-nonosocjalizm-head.jpg
 excerpt: Model gospodarczo-społeczny, w którym kluczową rolę odgrywa automatyzacja, nanotechnologia i post-scarcity

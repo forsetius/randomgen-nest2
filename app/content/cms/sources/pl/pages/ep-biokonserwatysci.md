@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Biokonserwatyści
 subtitle: Bioconservatives
 excerpt: Ruch przeciwstawiający się rozwojowi technologicznemu i postępom transhumanizmu

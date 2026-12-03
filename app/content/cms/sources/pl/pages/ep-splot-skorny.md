@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Splot skórny
 subtitle: Bioweave
 headerImage: mid-arachnoweave-head.jpg

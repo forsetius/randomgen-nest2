@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Gerlach
 headerImage: mid-ep-gerlach-head.jpg
 excerpt: Niezależna stacja kosmiczna nazywana "Bramą do Wenus"

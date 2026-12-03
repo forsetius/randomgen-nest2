@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Egzoid
 subtitle: Exsurgent
 headerImage: mid-ep-egzoid-head.jpg

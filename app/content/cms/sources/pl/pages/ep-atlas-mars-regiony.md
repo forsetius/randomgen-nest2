@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Regiony Marsa
 excerpt: niziny północne, wyżyny południowe i wyzwania dla terraformowania.
 headerImage: mid-ep-mars-head.jpg

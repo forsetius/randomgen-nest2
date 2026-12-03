@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Cannon
 excerpt: Platforma katapultująca sztaby metalu na orbitę Merkurego
 headerImage: mid-ep-cannon-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ulepszenia
 excerpt: Bio-, cyber- i nanoulepszenia dla morfów
 headerImage: mid-ep-augmentations-head.jpg

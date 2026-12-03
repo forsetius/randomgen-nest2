@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Terragenesis
 subtitle: Terragenesis
 excerpt: Terraformowanie, Zarządzanie ekosystemami, Dane środowiskowe

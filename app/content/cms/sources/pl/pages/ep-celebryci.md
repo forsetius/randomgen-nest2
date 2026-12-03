@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Celebryci
 subtitle: Glitterati
 excerpt: Kasta ultrabogaczy bez umiaru żyjących chwilą

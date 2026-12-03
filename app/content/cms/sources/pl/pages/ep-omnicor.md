@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Omnicor
 subtitle: Omnicor
 excerpt: Nanofabrykacja, Chemikalia, Energia, Antymateria

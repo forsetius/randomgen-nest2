@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Habitaty Europy
 headerImage: mid-europan-city-head.jpg
 excerpt: Miasta w oceanie pod lodową skorupą Europy

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Mars
 excerpt: Nowe centrum transludzkości, gigantyczna populacja, terraformowanie, kolonie, kontrasty i Barsoomianie.
 headerImage: mid-ep-mars-head.jpg
@@ -23,7 +23,7 @@ slots:
         <a href="https://i.imgur.com/YRtt469.jpg">![Mapa Marsa](https://i.imgur.com/YRtt469.jpg)</a>
 
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-atlas-mars

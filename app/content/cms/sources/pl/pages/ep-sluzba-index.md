@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: IndEX
 excerpt: Giełda kontraktów służebnych – systemowy handel ego i pracą przymusową.
 category: ep-sluzba

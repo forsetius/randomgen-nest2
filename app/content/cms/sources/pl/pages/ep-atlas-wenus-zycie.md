@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wenusjańskie formy życia
 headerImage: mid-ep-venus-life-forms-head.jpg
 excerpt: Eksperymentalna wenusjańska biosfera i rodzime formy życia.

@@ -1,5 +1,5 @@
 ---
-template: page/noaside
+template: noaside
 title: Polityka prywatności
 langs:
   en: privacy-policy

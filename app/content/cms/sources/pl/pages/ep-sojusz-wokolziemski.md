@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Sojusz Wokółziemski
 subtitle: Lunar Lagrange Alliance
 excerpt: Sojusz kolonii na Lunie, orbicie Ziemi i w ziemskich punktach Lagrange'a

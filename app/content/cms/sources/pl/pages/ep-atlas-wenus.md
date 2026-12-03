@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wenus
 excerpt: Planeta podniebnych miast-aerostatów i piekła na powierzchni
 headerImage: mid-aerostat-head.jpg
@@ -24,7 +24,7 @@ slots:
          ## Mapa Wenus
         <a href="https://i.imgur.com/iNqp25z.jpeg">![Mapa Wenus](https://i.imgur.com/iNqp25z.jpeg)</a>
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-atlas-wenus

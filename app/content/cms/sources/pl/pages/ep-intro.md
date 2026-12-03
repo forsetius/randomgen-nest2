@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wprowadzenie do świata
 headerImage: mid-ep-intro-head.jpg
 category: eclipse-phase

@@ -1,5 +1,5 @@
 ---
-template: page-index
+template: index
 title: Hello, Test!
 langs:
   pl: index
@@ -7,7 +7,7 @@ headerImage: test.jpg
 slots:
   aside:
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Latest posts
       sources:
         - category: blog

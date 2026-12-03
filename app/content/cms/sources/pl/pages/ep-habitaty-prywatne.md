@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Habitaty prywatne
 excerpt: Luksusowe prywatne "dacze" hiperelit
 headerImage: mid-private-habitat-head.jpg

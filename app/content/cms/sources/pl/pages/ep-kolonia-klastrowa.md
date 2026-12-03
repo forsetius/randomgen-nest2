@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Kolonia klastrowa
 headerImage: mid-cluster-colony-head.jpg
 excerpt: Modułowe habitaty z zerową grawitacją

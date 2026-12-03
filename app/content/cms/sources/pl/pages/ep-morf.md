@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Morf
 subtitle: Morph
 headerImage: mid-morph-head.jpg

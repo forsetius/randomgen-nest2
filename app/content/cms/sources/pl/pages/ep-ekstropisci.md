@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ekstropiści
 subtitle: Extropists
 excerpt: Radykalni anarchokapitaliści

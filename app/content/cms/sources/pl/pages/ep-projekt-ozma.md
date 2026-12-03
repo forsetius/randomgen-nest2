@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Projekt Ozma
 subtitle: Project Ozma
 excerpt: Organizacja - widmo, transludzie w czerni i główny przeciwnik Zapory

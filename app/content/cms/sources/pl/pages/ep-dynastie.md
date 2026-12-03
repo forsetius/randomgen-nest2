@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Dynastie ultrabogaczy
 headerImage: leo-ep-dynasty-head.jpg
 excerpt: Obrzydliwie bogata arystokracja nieśmiertelnych

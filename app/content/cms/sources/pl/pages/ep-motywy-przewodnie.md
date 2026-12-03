@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Motywy przewodnie
 headerImage: mid-ep-themes-head.jpg
 category: eclipse-phase

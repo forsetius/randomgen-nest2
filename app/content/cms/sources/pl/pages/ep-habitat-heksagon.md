@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Heksagon
 subtitle: Hexagon
 headerImage: mid-ep-hexagon-head.jpg

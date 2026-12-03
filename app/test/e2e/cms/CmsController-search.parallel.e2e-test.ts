@@ -3,6 +3,24 @@ import { getBaseUrl } from '../globalAppUrl';
 
 describe('CmsController', () => {
   describe('GET /pages/search', () => {
+    it('serves a list item for the compact search in the top bar', async () => {
+      const response = await supertest(getBaseUrl())
+        .get('/pages/search')
+        .query({ term: 'E2E Item C', lang: 'en', form: 'list-item', count: 1 })
+        .expect(200);
+
+      const slugs = JSON.parse(response.text) as string[];
+      expect(slugs).toHaveLength(1);
+      expect(slugs[0]).toMatch(/^fragment\/list-item_/u);
+
+      const fragment = await supertest(getBaseUrl())
+        .get(`/pages/en/${slugs[0]!}`)
+        .expect(200)
+        .expect('Content-Type', /text\/html/u);
+
+      expect(fragment.text).toContain('href="/pages/en/');
+    });
+
     it('returns hits for polish query', async () => {
       const res = await supertest(getBaseUrl())
         .get('/pages/search')

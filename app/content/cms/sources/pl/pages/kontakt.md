@@ -1,5 +1,5 @@
 ---
-template: page/noaside
+template: noaside
 title: Kontakt
 langs:
   en: contact
@@ -8,7 +8,7 @@ searchable: false
 slots:
   bottom:
     - type: static
-      template: block/form-contact
+      template: form-contact
       content: ''
 ---
 

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Ul
 headerImage: mid-beehive-head.jpg
 excerpt: Asteroidy wydrążone w sieć tuneli i komór

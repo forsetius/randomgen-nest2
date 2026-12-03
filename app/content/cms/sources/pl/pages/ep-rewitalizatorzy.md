@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Rewitalizatorzy
 subtitle: Reclaimers
 excerpt: Ruch postulujący odzyskanie Ziemi ze szponów TITAN-ów

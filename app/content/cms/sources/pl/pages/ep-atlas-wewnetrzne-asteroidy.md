@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Asteroidy Wewnętrza
 excerpt: Obiekty większe niż 50 m, krążące do orbity Marsa włącznie.
 headerImage: mid-ep-asteroid-door-head.jpg

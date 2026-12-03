@@ -2,7 +2,6 @@ import path from 'node:path';
 import { SpamCheckService } from '@forsetius/glitnir-spamcheck';
 import { Test, TestingModule } from '@nestjs/testing';
 import { NestExpressApplication } from '@nestjs/platform-express';
-import { NotFoundFilter } from '../../src/shared/filters/NotFoundFilter';
 import { APP_ROOT } from '../../src/appConstants';
 
 type AppModuleType = typeof import('../../src/app/AppModule');
@@ -27,8 +26,6 @@ export const buildApp = async (): Promise<NestExpressApplication> => {
     .compile();
 
   const app = moduleFixture.createNestApplication<NestExpressApplication>();
-
-  app.useGlobalFilters(new NotFoundFilter());
 
   await app.init();
   return app;

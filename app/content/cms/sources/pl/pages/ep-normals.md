@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Normals
 subtitle: Flat
 headerImage: leo-ep-flat-head.jpg

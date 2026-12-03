@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Technobabble generator
 langs:
   pl: generator-technobelkotu
@@ -16,7 +16,7 @@ tags:
 blocks:
   technobabbleGenerator:
     type: apiCall
-    template: block/form-technobabble
+    template: form-technobabble
     url: /api/1.0/startrek/technobabble?lang=en
 
 slots:

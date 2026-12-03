@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Stos korowy
 subtitle: Cortical stack
 excerpt: Implant-czarna skrzynka, w którym zapisuje się backup Ego

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Zalążkowa sztuczna inteligencja
 subtitle: Seed AI
 headerImage: mid-ep-seedai-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Konsorcjum Planetarne
 subtitle: Planetary Consortium
 excerpt: Konsorcjum hiperkorporacji w praktyce rządzące Marsem i większością Wewnętrznego Układu Słonecznego

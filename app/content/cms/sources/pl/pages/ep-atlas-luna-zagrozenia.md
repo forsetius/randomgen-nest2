@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Zagrożenia na Lunie
 headerImage: mid-ep-luna-xrisk.jpg
 excerpt: Nanoplagi, egzoidzi, środki bezpieczeństwa i kontrole.

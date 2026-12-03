@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Stocznia im. Korolowa
 excerpt: Wielka stocznia, spory związkowe i robotyzacja na orbicie Luny.
 headerImage: mid-ep-korolev-head.jpg

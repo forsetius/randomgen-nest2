@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Pax Familiae
 subtitle: Pax Familiae
 excerpt: Syndykat zbrodni złożony z kopii jednej osoby, Claudii Ambelliny

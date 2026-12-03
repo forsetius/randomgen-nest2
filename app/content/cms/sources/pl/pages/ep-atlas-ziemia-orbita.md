@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Orbita Ziemi
 excerpt: Stacje orbitalne Ziemi i habitaty w punktach Lagrange’a przed Upadkiem.
 headerImage: mid-torus-head.jpg
@@ -18,7 +18,7 @@ slots:
         - **HEO**: Wysoka orbita okołoziemska (High Earth Orbit). Powyżej 35 786 km nad poziomem morza.
 
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-atlas-ziemia-orbita

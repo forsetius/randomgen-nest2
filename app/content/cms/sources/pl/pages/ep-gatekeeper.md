@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Gatekeeper
 subtitle: Gatekeeper
 excerpt: Eksploracja pozasłoneczna, Badania naukowe, ExpLogi, Kolonizacja egzoplanet

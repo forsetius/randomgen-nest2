@@ -1,5 +1,5 @@
 ---
-template: page/noaside-sf
+template: noaside-sf
 title: Pod
 subtitle: Pod
 headerImage: mid-pod-head.jpg

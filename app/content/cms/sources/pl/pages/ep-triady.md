@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Triady
 subtitle: Triads
 excerpt: Wschodnioazjatyckie gangi z wielowiekowymi tradycjami

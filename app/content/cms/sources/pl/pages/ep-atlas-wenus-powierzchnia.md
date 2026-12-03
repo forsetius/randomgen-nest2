@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Powierzchnia Wenus
 excerpt: Piekło na powierzchni Wenus
 headerImage: mid-ep-venus-surface-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Olimpijczyk
 subtitle: Olympian
 headerImage: mid-olympian-head.jpg

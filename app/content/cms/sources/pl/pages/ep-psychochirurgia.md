@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Psychochirurgia
 headerImage: mid-ep-psychosurgery-head.jpg
 excerpt: Sztuka edycji umysłu — od terapii po tortury.

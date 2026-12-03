@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Orbitalni eksploratorzy
 excerpt: Eksploracja i eksploatacja opuszczonych instalacji orbitalnych
 headerImage: mid-torus-head.jpg

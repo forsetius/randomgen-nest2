@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Habitaty Marsa
 headerImage: mid-mars-domes-head.jpg
 excerpt: Osadnictwo na Marsie - pod kopułami i nie tylko

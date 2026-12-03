@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Fa Jing
 subtitle: Fa Jing
 headerImage: mid-fajing-head.jpg

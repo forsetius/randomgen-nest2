@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Zdolności psioniczne
 headerImage: mid-ep-psi-head.jpg
 excerpt: Psi to zdolność ego, nie ciała i asynkowie płacą za nią wysoką psychologiczną cenę.

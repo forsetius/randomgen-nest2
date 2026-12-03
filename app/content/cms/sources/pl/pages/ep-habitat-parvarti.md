@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Parvarti
 headerImage: mid-ep-parvarti-head.jpg
 excerpt: Aerostat - siedlisko hedonizmu, dekadencji i podejrzanych transakcji

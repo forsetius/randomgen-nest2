@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Synt
 subtitle: Synth
 headerImage: mid-ep-synt-head.jpg

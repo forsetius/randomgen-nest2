@@ -110,7 +110,7 @@
              placeholder="{{ t('search') }}..."
              aria-label="{{ t('searchLabel') }}..."
              autocomplete="off"
-             hx-get="/pages/search?count=7&brief=true&lang={{ lang }}"
+             hx-get="/pages/search?count=7&form=list-item&lang={{ lang }}"
              hx-trigger="csp-search"
              hx-target="#searchResults"
              data-results-container="searchResults"

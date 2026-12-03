@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Hibernoid
 subtitle: Hibernoid
 headerImage: mid-hibernoid-head.jpg

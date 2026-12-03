@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Direct Action
 subtitle: Direct Action
 headerImage: mid-direct-action-head.jpg

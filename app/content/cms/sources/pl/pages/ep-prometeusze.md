@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Prometeusze
 subtitle: Prometheans
 excerpt: Grupa zalążkowych AI sympatyzująca z transludzkością (a może tylko rozgrywająca ją)

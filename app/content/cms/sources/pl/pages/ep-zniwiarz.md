@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Żniwiarz
 subtitle: Reaper
 headerImage: mid-ep-reaper-head.jpg

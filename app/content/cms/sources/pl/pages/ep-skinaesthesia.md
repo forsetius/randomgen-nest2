@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Skinaesthesia
 subtitle: Skinaesthesia
 excerpt: Genetyka, Klonowanie, Biotechnologia

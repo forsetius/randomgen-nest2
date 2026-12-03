@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Największe habitaty
 excerpt: Największe miasta Układu
 headerImage: mid-mars-sprawl-head.jpg

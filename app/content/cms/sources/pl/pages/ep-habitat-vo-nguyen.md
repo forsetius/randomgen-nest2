@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Vo Nguyen
 headerImage: mid-ep-vo-nguyen-head.jpg
 excerpt: Habitat rewitalizatorów i biokonserwatystów na orbicie GEO

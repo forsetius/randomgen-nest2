@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Kwartet
 excerpt: Cztery bazy Terragenesis chroniące Wulkanoidowe Wrota Pandoriańskie
 headerImage: mid-ep-quartet-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Argonauci
 excerpt: Naukowcy propagujący odpowiedzialne używanie technologii, zwolennicy podejścia Open Source
 subtitle: Argonauts

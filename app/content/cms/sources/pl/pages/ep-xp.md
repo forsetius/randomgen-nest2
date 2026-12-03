@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Odtwarzanie doświadczeń
 subtitle: Experience playback
 headerImage: mid-ep-xp-head.jpg

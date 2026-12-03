@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Solaris
 subtitle: Solaris
 excerpt: Bankowość, Ubezpieczenia, Inwestycje, Rynki futures, Obrót informacją

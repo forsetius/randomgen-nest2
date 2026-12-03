@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Cena służby
 excerpt: 'Społeczna cena kontraktu służebnego: pętla ubóstwa, VR-przynęty i opór abolicjonistów.'
 category: ep-sluzba

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Wokółlunarna Ludowa Republika Mare Vaporum
 excerpt: Największy cylinder O’Neilla wokół Luny, siedziba triady Sun Yee On i czarnego rynku.
 headerImage: leo-ep-triads-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Habitaty kosmiczne
 excerpt: Kosmiczne środowiska mieszkalne
 headerImage: mid-space-habitats-head.jpg

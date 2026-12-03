@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Transix
 excerpt: Główny port przeładunkowy Comet Express między Układem wewnętrznym a zewnętrznym.
 headerImage: mid-ep-transix-head.jpg

@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Oktomorf
 subtitle: Octomorph
 headerImage: mid-octomorph-head.jpg

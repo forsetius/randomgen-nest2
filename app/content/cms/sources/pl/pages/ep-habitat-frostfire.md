@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Frostfire
 headerImage: mid-ep-frostfire-head.jpg
 excerpt: Transport asteroidów lodowych na Wenus i bombardowanie nimi atmosfery

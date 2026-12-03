@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Diaspora
 headerImage: mid-diaspora-head.jpg
 thumbnailImage: mid-diaspora-card.jpg

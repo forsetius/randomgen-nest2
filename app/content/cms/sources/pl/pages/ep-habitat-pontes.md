@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Pontes
 excerpt: Cylinder O’Neilla i stocznie marsjańskie
 headerImage: mid-ep-pontes-head.jpg

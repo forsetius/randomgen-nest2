@@ -1,5 +1,5 @@
 ---
-template: page/default-sf
+template: default-sf
 title: Habitat
 excerpt: Wszystkie rzeczy zamieszkiwane przez transludzkość
 headerImage: mid-habitats-head.jpg
@@ -9,7 +9,7 @@ subcategoryName: Habitaty
 slots:
   asideRight:
     - type: pageGallery
-      template: page-gallery/aside-cards
+      template: aside-cards
       title: Chcesz wiedzieć więcej?
       sources:
         - category: ep-habitat
