@@ -1,0 +1,2779 @@
+{
+  "entries": {
+    "small-body": {
+      "name": {
+        "en": "Small Body",
+        "pl": "Małe ciała"
+      },
+      "description": {
+        "en": "An asteroid, comet, or other object whose gravity is negligible at planetary scales.",
+        "pl": "Asteroidy, komety i inne obiekty o grawitacji pomijalnej w skali planetarnej."
+      },
+      "details": {
+        "en": "Mass is under 0.0001 Earth masses. Self-gravity cannot pull it into equilibrium. Sizes run from meters to tens of kilometers.",
+        "pl": "Mają mniej niż 0,0001 masy Ziemi. Ich własna grawitacja jest zbyt słaba, by nadać im kształt równowagowy. Mierzą od kilku metrów do kilkudziesięciu kilometrów."
+      }
+    },
+    "dwarf-terrestrial": {
+      "name": {
+        "en": "Dwarf Terrestrial",
+        "pl": "Karłowate światy typu ziemskiego"
+      },
+      "description": {
+        "en": "A small solid world that may sustain geological activity and a tenuous atmosphere.",
+        "pl": "Niewielkie ciała stałe, które mogą być aktywne geologicznie i utrzymywać rozrzedzoną atmosferę."
+      },
+      "details": {
+        "en": "Its mass is 0.0001–0.15 Earth masses. Tides can drive geology on rounded bodies in this range. The smallest ones may be irregular and inactive.",
+        "pl": "Mają od 0,0001 do 0,15 masy Ziemi. Na zaokrąglonych ciałach z tego przedziału siły pływowe mogą napędzać aktywność geologiczną. Najmniejsze bywają nieregularne i nieaktywne."
+      }
+    },
+    "terrestrial": {
+      "name": {
+        "en": "Terrestrial",
+        "pl": "Światy typu ziemskiego"
+      },
+      "description": {
+        "en": "A rocky world in the broad family of Earth, Venus, and Mars.",
+        "pl": "Skaliste światy należące do tej samej szerokiej rodziny co Ziemia, Wenus i Mars."
+      },
+      "details": {
+        "en": "The guide uses 0.02–5 Earth masses. These bodies can clear their orbital neighborhoods or sustain enough geology to maintain substantial atmospheres.",
+        "pl": "Broszura przyjmuje przedział 0,02–5 mas Ziemi. Ciała te mogą oczyścić otoczenie swojej orbity albo utrzymać aktywność geologiczną wystarczającą do podtrzymywania znacznej atmosfery."
+      }
+    },
+    "helian": {
+      "name": {
+        "en": "Helian",
+        "pl": "Światy heliańskie"
+      },
+      "description": {
+        "en": "An intermediate-mass world with a dense envelope, smaller than a typical gas giant.",
+        "pl": "Światy o pośredniej masie i gęstej otoczce gazowej, mniejsze od typowych gazowych olbrzymów."
+      },
+      "details": {
+        "en": "The guide uses 3–17 Earth masses, enough to retain helium.",
+        "pl": "Broszura przyjmuje przedział 3–17 mas Ziemi. Taka masa pozwala im zatrzymać hel."
+      }
+    },
+    "jovian": {
+      "name": {
+        "en": "Jovian",
+        "pl": "Światy jowiszowe"
+      },
+      "description": {
+        "en": "A giant world with a deep hydrogen-helium envelope.",
+        "pl": "Olbrzymie światy z rozległą otoczką wodorowo-helową."
+      },
+      "details": {
+        "en": "The guide uses 10–4,000 Earth masses, or about 0.03–13 Jupiter masses. Rock and ice make up a core that can weigh less than Earth or several times as much.",
+        "pl": "Broszura przyjmuje przedział 10–4000 mas Ziemi, czyli około 0,03–13 mas Jowisza. Skalno-lodowe jądro może mieć mniej niż jedną masę Ziemi albo przewyższać ją kilkakrotnie."
+      }
+    },
+    "planemo": {
+      "name": {
+        "en": "Planemo",
+        "pl": "Planemo"
+      },
+      "description": {
+        "en": "An isolated planetary-mass object or one found at the farthest outskirts of a stellar system.",
+        "pl": "Samotne obiekty o masie planetarnej lub obiekty tego rodzaju na najdalszych obrzeżach układu gwiezdnego."
+      },
+      "details": {
+        "en": "Some form independently in interstellar space. Others are thrown out of planetary systems. The group table and its detailed classification differ on whether an extremely loosely bound object counts.",
+        "pl": "Część powstaje niezależnie w przestrzeni międzygwiezdnej. Inne zostają wyrzucone z układów planetarnych. Tabela grup i szczegółowy opis klasyfikacji różnią się co do tego, czy zaliczać tu obiekty bardzo słabo związane grawitacyjnie z układem."
+      }
+    },
+    "asteroidal-class": {
+      "name": {
+        "en": "Asteroidal",
+        "pl": "Asteroidalna"
+      },
+      "description": {
+        "en": "Irregular bodies found in belts, groups, or individually on eccentric stellar orbits.",
+        "pl": "Nieregularne ciała występujące w pasach, w grupach lub samotnie na silnie wydłużonych orbitach wokół gwiazdy."
+      }
+    },
+    "cometary-class": {
+      "name": {
+        "en": "Cometary",
+        "pl": "Kometarna"
+      },
+      "description": {
+        "en": "Ice makes up more than half of the body. A close passage can release gas and strip away volatiles.",
+        "pl": "Lód stanowi ponad połowę ciała. Zbliżenie do gwiazdy może uwolnić gazy i pozbawić kometę części substancji lotnych."
+      }
+    },
+    "vulcanoidal-class": {
+      "name": {
+        "en": "Vulcanoidal",
+        "pl": "Wulkanoidalna"
+      },
+      "description": {
+        "en": "A class of metal-rich bodies circling very close to a star.",
+        "pl": "Klasa ciał bogatych w metale, krążących tuż przy gwieździe."
+      }
+    },
+    "vulcanoidal": {
+      "name": {
+        "en": "Vulcanoidal",
+        "pl": "Wulkanoidalny"
+      },
+      "description": {
+        "en": "Metal-rich rock in a very tight stellar orbit.",
+        "pl": "Bogate w metale ciało skaliste na bardzo ciasnej orbicie wokół gwiazdy."
+      },
+      "details": {
+        "en": "Prolonged intense irradiation can produce unusual minerals. The proposed population has been associated with astronomer Charles Dillon Perrine.",
+        "pl": "Długotrwałe, silne napromieniowanie może doprowadzić do powstania nietypowych minerałów. Hipotezę o istnieniu tej populacji wiązano z astronomem Charlesem Dillonem Perrine’em."
+      }
+    },
+    "asteroidal": {
+      "name": {
+        "en": "Asteroidal",
+        "pl": "Asteroidalny"
+      },
+      "description": {
+        "en": "A small, irregular asteroid whose makeup is determined by the subtype roll.",
+        "pl": "Niewielka asteroida o nieregularnym kształcie. Jej skład określa rzut na podtyp."
+      }
+    },
+    "passive-comet": {
+      "name": {
+        "en": "Passive Comet",
+        "pl": "Kometa nieaktywna"
+      },
+      "description": {
+        "en": "An icy body on a distant trajectory, or in the process of evolving toward a close approach.",
+        "pl": "Lodowe ciało o trajektorii odległej od gwiazdy lub stopniowo zmieniającej się tak, że z czasem zbliży się do gwiazdy."
+      }
+    },
+    "active-comet": {
+      "name": {
+        "en": "Active Comet",
+        "pl": "Kometa aktywna"
+      },
+      "description": {
+        "en": "A classical comet that releases volatiles during close stellar passages.",
+        "pl": "Typowa kometa, która podczas zbliżenia do gwiazdy uwalnia substancje lotne."
+      }
+    },
+    "damocloid-comet": {
+      "name": {
+        "en": "Damocloid Comet",
+        "pl": "Damokloid"
+      },
+      "description": {
+        "en": "An exhausted comet that now looks more like an asteroid.",
+        "pl": "Kometa, która utraciła substancje lotne i przypomina asteroidę."
+      },
+      "details": {
+        "en": "It can be very old or have spent much of a shorter history on a tight orbit.",
+        "pl": "Może być bardzo stara albo istnieć krócej, lecz spędzić dużą część tego czasu na ciasnej orbicie."
+      }
+    },
+    "metallic": {
+      "name": {
+        "en": "Metallic",
+        "pl": "Metaliczny"
+      },
+      "description": {
+        "en": "A dense asteroid made of more than half metal, uncommon compared with other asteroids.",
+        "pl": "Gęsta asteroida złożona w ponad połowie z metali, rzadsza od pozostałych typów asteroid."
+      }
+    },
+    "silicaceous": {
+      "name": {
+        "en": "Silicaceous",
+        "pl": "Krzemianowy"
+      },
+      "description": {
+        "en": "A common asteroid made of more than half silicate.",
+        "pl": "Pospolita asteroida złożona w ponad połowie z krzemianów."
+      }
+    },
+    "carbonaceous": {
+      "name": {
+        "en": "Carbonaceous",
+        "pl": "Węglisty"
+      },
+      "description": {
+        "en": "A common carbon-rich asteroid with variable silicate and metal content.",
+        "pl": "Pospolita asteroida bogata w węgiel, o zmiennej zawartości krzemianów i metali."
+      }
+    },
+    "gelidaceous": {
+      "name": {
+        "en": "Gelidaceous",
+        "pl": "Lodowy"
+      },
+      "description": {
+        "en": "More than half frozen volatiles. A near-circular orbit prevents comet-like losses.",
+        "pl": "Ponad połowę ciała stanowią zamarznięte substancje lotne. Niemal kołowa orbita chroni je przed utratą lodu typową dla komet."
+      }
+    },
+    "aggregate": {
+      "name": {
+        "en": "Aggregate",
+        "pl": "Gruzowy"
+      },
+      "description": {
+        "en": "A gravitationally bound rubble pile, usually rich in silicates. Its outline can gradually change.",
+        "pl": "Zlepek odłamków połączonych własną grawitacją, zwykle bogaty w krzemiany. Jego kształt może się stopniowo zmieniać."
+      }
+    },
+    "oort": {
+      "name": {
+        "en": "Oort",
+        "pl": "Z obłoku Oorta"
+      },
+      "description": {
+        "en": "A near-primordial object that has stayed in the distant Oort cloud.",
+        "pl": "Obiekt zachowany w niemal pierwotnym stanie w odległym obłoku Oorta."
+      }
+    },
+    "kuiper": {
+      "name": {
+        "en": "Kuiper",
+        "pl": "Z pasa Kuipera"
+      },
+      "description": {
+        "en": "A dormant object preserved in its system's Kuiper belt.",
+        "pl": "Nieaktywne ciało zachowane w pasie Kuipera swojego układu."
+      }
+    },
+    "centaur": {
+      "name": {
+        "en": "Centaur",
+        "pl": "Centaur"
+      },
+      "description": {
+        "en": "An icy body kicked into the outer planet region. Its unstable orbit can turn it into an active comet.",
+        "pl": "Lodowe ciało wyrzucone w obszar orbit zewnętrznych planet. Niestabilna orbita może z czasem zmienić je w aktywną kometę."
+      }
+    },
+    "active-brevis": {
+      "name": {
+        "en": "Active Brevis",
+        "pl": "Aktywna krótkookresowa"
+      },
+      "description": {
+        "en": "A bound comet with a period under 200 years. Its orbit can drift over hundreds of millions of years.",
+        "pl": "Kometa związana z układem o okresie obiegu poniżej 200 lat. W ciągu setek milionów lat jej orbita może się stopniowo zmieniać."
+      }
+    },
+    "active-dirunitus": {
+      "name": {
+        "en": "Active Dirunitus",
+        "pl": "Aktywna długookresowa"
+      },
+      "description": {
+        "en": "A bound active comet with a period greater than 200 years.",
+        "pl": "Aktywna kometa związana z układem o okresie obiegu powyżej 200 lat."
+      }
+    },
+    "active-effigia": {
+      "name": {
+        "en": "Active Effigia",
+        "pl": "Aktywna kometa na orbicie otwartej"
+      },
+      "description": {
+        "en": "A comet on an escape trajectory that only makes one close passage.",
+        "pl": "Kometa na trajektorii ucieczki, która zbliża się do gwiazdy tylko raz."
+      }
+    },
+    "protothermic": {
+      "name": {
+        "en": "Protothermic",
+        "pl": "Prototermiczna"
+      },
+      "description": {
+        "en": "A dwarf protoplanet in the process of forming.",
+        "pl": "Karłowata protoplaneta w trakcie formowania."
+      },
+      "details": {
+        "en": "Accretion, large impacts, and molten terrain persist early on. Hydrogen, helium, and geological gases can make a thick atmosphere. A first crust normally develops after roughly 10–100 million years.",
+        "pl": "We wczesnej fazie nadal przyrasta, doświadcza dużych zderzeń i ma obszary stopionej powierzchni. Wodór, hel i gazy uwalniane z wnętrza mogą utworzyć grubą atmosferę. Pierwsza skorupa powstaje zwykle po około 10–100 mln lat."
+      }
+    },
+    "geopassive": {
+      "name": {
+        "en": "GeoPassive",
+        "pl": "Geopasywna"
+      },
+      "description": {
+        "en": "A quiet body whose surface has largely survived from its formation.",
+        "pl": "Geologicznie spokojne ciało, którego powierzchnia w większości zachowała się od czasu powstania."
+      }
+    },
+    "geothermic": {
+      "name": {
+        "en": "GeoThermic",
+        "pl": "Geotermiczna"
+      },
+      "description": {
+        "en": "A world where an eccentric orbit drives recurring thermal and geological changes.",
+        "pl": "Świat, w którym wydłużona orbita wywołuje cykliczne zmiany temperatury i aktywności geologicznej."
+      }
+    },
+    "geotidal": {
+      "name": {
+        "en": "GeoTidal",
+        "pl": "Geopływowa"
+      },
+      "description": {
+        "en": "A world whose tides power geological activity.",
+        "pl": "Świat, którego aktywność geologiczną napędzają siły pływowe."
+      },
+      "details": {
+        "en": "Tidal work can cause anything from frequent resurfacing to modest cryovolcanism. In calmer cases it can help maintain habitable conditions.",
+        "pl": "Siły pływowe mogą powodować częste przekształcenia całej powierzchni lub jedynie umiarkowany kriowulkanizm. Przy spokojniejszej aktywności pomagają utrzymać warunki sprzyjające życiu."
+      }
+    },
+    "geocyclic": {
+      "name": {
+        "en": "GeoCyclic",
+        "pl": "Geocykliczna"
+      },
+      "description": {
+        "en": "An intermittently active world.",
+        "pl": "Świat aktywny geologicznie w krótkich, powracających okresach."
+      },
+      "details": {
+        "en": "Geothermal energy may accumulate over tens or hundreds of millions of years, then be released during a short active phase. Other drivers can also produce this pattern.",
+        "pl": "Energia geotermalna może się gromadzić przez dziesiątki lub setki milionów lat, po czym uwalnia się w krótkiej fazie aktywności. Podobny cykl może mieć również inne przyczyny."
+      }
+    },
+    "protoferrinian": {
+      "name": {
+        "en": "ProtoFerrinian",
+        "pl": "Protożelazny"
+      },
+      "description": {
+        "en": "A hot, metal-rich forming dwarf. It will cool into an iron-rich body and is favored around massive or metal-rich stars.",
+        "pl": "Powstający gorący świat karłowaty bogaty w metale. Po ostygnięciu będzie ciałem o dużej zawartości żelaza. Częściej powstaje przy masywnych lub bogatych w metale gwiazdach."
+      }
+    },
+    "protolithian": {
+      "name": {
+        "en": "ProtoLithian",
+        "pl": "Protokrzemianowy"
+      },
+      "description": {
+        "en": "A common forming dwarf dominated by silicates, with a hot or molten surface.",
+        "pl": "Pospolity typ formującego się świata karłowatego z przewagą krzemianów i gorącą lub stopioną powierzchnią."
+      }
+    },
+    "protocarbonic": {
+      "name": {
+        "en": "ProtoCarbonic",
+        "pl": "Protowęglowy"
+      },
+      "description": {
+        "en": "A forming carbon-rich dwarf with a hot surface, more frequent in massive systems.",
+        "pl": "Powstający świat karłowaty bogaty w węgiel, o gorącej powierzchni. Częstszy w masywnych układach."
+      }
+    },
+    "protogelidian": {
+      "name": {
+        "en": "ProtoGelidian",
+        "pl": "Protolodowy"
+      },
+      "description": {
+        "en": "An ice-rich forming dwarf in the outer system. It may briefly hold atmosphere and liquid water before both freeze and dense material settles into a core.",
+        "pl": "Powstający świat karłowaty bogaty w lód, położony w zewnętrznej części układu. Przez krótki czas może utrzymywać atmosferę i ciekłą wodę. Z czasem gazy i woda zamarzają, a gęstszy materiał opada do jądra."
+      }
+    },
+    "ferrinian": {
+      "name": {
+        "en": "Ferrinian",
+        "pl": "Żelazny"
+      },
+      "description": {
+        "en": "An inactive, mostly metallic dwarf, especially likely around hot or metal-rich stars.",
+        "pl": "Nieaktywny, w większości metaliczny świat karłowaty, szczególnie częsty przy gorących lub bogatych w metale gwiazdach."
+      }
+    },
+    "lithic": {
+      "name": {
+        "en": "Lithic",
+        "pl": "Krzemianowy"
+      },
+      "description": {
+        "en": "A dormant silicate dwarf common across stellar systems.",
+        "pl": "Uśpiony świat karłowaty złożony głównie z krzemianów, powszechny w układach gwiezdnych."
+      }
+    },
+    "carbonian": {
+      "name": {
+        "en": "Carbonian",
+        "pl": "Węglowy"
+      },
+      "description": {
+        "en": "A dormant world dominated by carbon, carbides, or hydrocarbons.",
+        "pl": "Uśpiony świat z przewagą węgla, węglików lub węglowodorów."
+      }
+    },
+    "gelidian": {
+      "name": {
+        "en": "Gelidian",
+        "pl": "Lodowy"
+      },
+      "description": {
+        "en": "An inert, ice-dominated body beyond the snowline.",
+        "pl": "Nieaktywne ciało z przewagą lodu, krążące poza linią śniegu."
+      }
+    },
+    "stygian": {
+      "name": {
+        "en": "Stygian",
+        "pl": "Styksowy"
+      },
+      "description": {
+        "en": "A dwarf scarred by the late evolution of its star, which it survived.",
+        "pl": "Świat karłowaty noszący ślady późnych etapów ewolucji swojej gwiazdy, które zdołał przetrwać."
+      }
+    },
+    "janian": {
+      "name": {
+        "en": "Janian",
+        "pl": "Janusowy"
+      },
+      "description": {
+        "en": "A locked silicate body that stores its surviving or comet-delivered volatiles as ice on the night side.",
+        "pl": "Ciało krzemianowe zwrócone stale tą samą stroną do gwiazdy. Po stronie nocnej gromadzi w postaci lodu ocalałe substancje lotne oraz te dostarczone przez komety."
+      }
+    },
+    "hermian": {
+      "name": {
+        "en": "Hermian",
+        "pl": "Hermiański"
+      },
+      "description": {
+        "en": "A hot rocky dwarf with a thin crust and large metal core, often exposed by early violent collisions.",
+        "pl": "Gorący, skalisty świat karłowaty o cienkiej skorupie i dużym metalowym jądrze. Taka budowa jest często skutkiem gwałtownych zderzeń we wczesnej historii układu."
+      }
+    },
+    "vestian": {
+      "name": {
+        "en": "Vestian",
+        "pl": "Westiański"
+      },
+      "description": {
+        "en": "An airless silicate world with evidence of activity after formation. Common among moons and formerly tide-stressed inner worlds.",
+        "pl": "Pozbawiony atmosfery świat krzemianowy ze śladami aktywności geologicznej po uformowaniu. Częsty wśród księżyców i światów wewnętrznych, na które niegdyś silnie działały siły pływowe."
+      }
+    },
+    "selenian": {
+      "name": {
+        "en": "Selenian",
+        "pl": "Seleniański"
+      },
+      "description": {
+        "en": "A silicate body with little metal, often a collision-born moon.",
+        "pl": "Ciało krzemianowe o małej zawartości metali, często księżyc powstały w wyniku zderzenia."
+      },
+      "details": {
+        "en": "The heavier collision partner captures most metal. A brief active phase can leave old scars, but a mature world is nearly inert, with isolated gas releases or short-lived atmospheres after major impacts. It can also form in a metal-poor system.",
+        "pl": "Cięższe ciało biorące udział w zderzeniu przejmuje większość metalu. Krótka faza aktywności może pozostawić dawne blizny na powierzchni. Dojrzały świat jest niemal nieaktywny, choć zdarzają się lokalne emisje gazu i krótkotrwałe atmosfery po dużych uderzeniach. Może też powstać w układzie ubogim w metale."
+      }
+    },
+    "cerean": {
+      "name": {
+        "en": "Cerean",
+        "pl": "Ceresowy"
+      },
+      "description": {
+        "en": "A metal-poor silicate dwarf with buried deposits of volatile material.",
+        "pl": "Krzemianowy świat karłowaty ubogi w metale, ze złożami substancji lotnych ukrytymi pod powierzchnią."
+      }
+    },
+    "phaethonic": {
+      "name": {
+        "en": "Phaethonic",
+        "pl": "Faetonowy"
+      },
+      "description": {
+        "en": "A metallic world whose crust melts near its star and solidifies farther out, even with a quiet core.",
+        "pl": "Metaliczny świat, którego skorupa topnieje podczas zbliżenia do gwiazdy i krzepnie po oddaleniu, nawet jeśli jądro jest nieaktywne."
+      }
+    },
+    "apollonian": {
+      "name": {
+        "en": "Apollonian",
+        "pl": "Apolliński"
+      },
+      "description": {
+        "en": "A silicate world with repeated melting and intense volcanism during close stellar approaches.",
+        "pl": "Krzemianowy świat, który przy każdym bliskim przejściu obok gwiazdy doświadcza topnienia powierzchni i silnego wulkanizmu."
+      }
+    },
+    "sethian": {
+      "name": {
+        "en": "Sethian",
+        "pl": "Setiański"
+      },
+      "description": {
+        "en": "A carbon-rich dwarf with episodic hydrocarbon volcanism as an eccentric orbit reheats the surface.",
+        "pl": "Świat karłowaty bogaty w węgiel. Na wydłużonej orbicie jego powierzchnia okresowo się rozgrzewa, wywołując erupcje węglowodorów."
+      }
+    },
+    "erisian": {
+      "name": {
+        "en": "Erisian",
+        "pl": "Erydyjski"
+      },
+      "description": {
+        "en": "An icy dwarf whose orbit carries it inside the snowline, provoking evaporation or cryovolcanism.",
+        "pl": "Lodowy świat karłowaty, który na swojej orbicie przekracza linię śniegu w stronę gwiazdy. Wywołuje to parowanie lub kriowulkanizm."
+      }
+    },
+    "hephaestian": {
+      "name": {
+        "en": "Hephaestian",
+        "pl": "Hefajstejski"
+      },
+      "description": {
+        "en": "A dwarf whose nearly molten surface can be redrawn in under a year by extreme geology.",
+        "pl": "Świat karłowaty, którego niemal płynną powierzchnię skrajna aktywność geologiczna może przeobrazić w ciągu niespełna roku."
+      }
+    },
+    "hebean": {
+      "name": {
+        "en": "Hebean",
+        "pl": "Hebejski"
+      },
+      "description": {
+        "en": "A young-looking silicate surface with active geology and pockets of stability.",
+        "pl": "Świat o krzemianowej, geologicznie młodej powierzchni z obszarami aktywnymi i stabilnymi."
+      },
+      "details": {
+        "en": "Larger active examples can hold thicker atmospheres and standing water. Typical surfaces are only a few million years old.",
+        "pl": "Większe, aktywne ciała mogą utrzymywać gęstszą atmosferę i zbiorniki wodne. Typowa powierzchnia ma zaledwie kilka milionów lat."
+      }
+    },
+    "promethean": {
+      "name": {
+        "en": "Promethean",
+        "pl": "Prometejski"
+      },
+      "description": {
+        "en": "A silicate world whose tides sustain a cycle much like plate tectonics.",
+        "pl": "Świat krzemianowy, w którym siły pływowe podtrzymują cykl przypominający tektonikę płyt."
+      },
+      "details": {
+        "en": "Water oceans help maintain the cycle. From orbit it can resemble a Gaian world, and the biosphere may support complex life.",
+        "pl": "Oceany wodne pomagają podtrzymać ten cykl. Z orbity świat może wyglądać na gajański, a biosfera może podtrzymywać złożone formy życia."
+      }
+    },
+    "lokian": {
+      "name": {
+        "en": "Lokian",
+        "pl": "Lokijski"
+      },
+      "description": {
+        "en": "A carbon-rich counterpart to the Hephaestian type whose near-liquid terrain can change almost annually.",
+        "pl": "Bogaty w węgiel odpowiednik typu hefajstejskiego. Jego niemal płynna powierzchnia może zmieniać się z roku na rok."
+      }
+    },
+    "idunnian": {
+      "name": {
+        "en": "Idunnian",
+        "pl": "Idunniański"
+      },
+      "description": {
+        "en": "A carbon-rich analogue of a Hebean world.",
+        "pl": "Bogaty w węgiel odpowiednik typu hebejskiego."
+      },
+      "details": {
+        "en": "The surface is young but includes stable areas. Standing ammonia is most plausible on large, active bodies that can hold thick air.",
+        "pl": "Powierzchnia jest młoda, lecz obejmuje także obszary stabilne. Zbiorniki ciekłego amoniaku najłatwiej utrzymują się na dużych, aktywnych ciałach zdolnych zatrzymać gęstą atmosferę."
+      }
+    },
+    "burian": {
+      "name": {
+        "en": "Burian",
+        "pl": "Buriański"
+      },
+      "description": {
+        "en": "A carbon world with ammonia oceans and a tidal geological cycle.",
+        "pl": "Świat węglowy z oceanami amoniaku i cyklem geologicznym napędzanym przez siły pływowe."
+      },
+      "details": {
+        "en": "It can support complex biomes. Liquid water is absent even mixed with ammonia, and water ice plays the role of rock in the crust and mantle.",
+        "pl": "Mogą tu powstawać złożone biomy. Woda nie występuje w stanie ciekłym nawet po zmieszaniu z amoniakiem. Lód wodny odgrywa w skorupie i płaszczu rolę skały."
+      }
+    },
+    "atlan": {
+      "name": {
+        "en": "Atlan",
+        "pl": "Atlański"
+      },
+      "description": {
+        "en": "A methane-ocean world with a tide-driven icy crust.",
+        "pl": "Świat z oceanami metanu i lodową skorupą kształtowaną przez siły pływowe."
+      },
+      "details": {
+        "en": "Methane-based biomes can develop under a cycle resembling tectonics. Outside thermal pockets, water is mineral-hard ice forming much of the interior.",
+        "pl": "Cykl podobny do tektoniki może sprzyjać powstawaniu biomów opartych na metanie. Poza obszarami nagrzanymi geotermalnie woda tworzy lód twardy jak skała, stanowiący znaczną część wnętrza."
+      }
+    },
+    "plutonian": {
+      "name": {
+        "en": "Plutonian",
+        "pl": "Plutoński"
+      },
+      "description": {
+        "en": "An outer-system icy body, commonly a giant planet moon, that stays geologically active through tides.",
+        "pl": "Lodowe ciało z zewnętrznej części układu, często księżyc olbrzyma. Siły pływowe podtrzymują jego aktywność geologiczną."
+      }
+    },
+    "tritonic": {
+      "name": {
+        "en": "Tritonic",
+        "pl": "Trytonowy"
+      },
+      "description": {
+        "en": "A mostly stable icy surface punctuated by cryovolcanic vents.",
+        "pl": "W większości stabilna lodowa powierzchnia z miejscowymi ujściami kriowulkanicznymi."
+      },
+      "details": {
+        "en": "The atmosphere is usually tenuous or absent. Standing methane is rare and more likely near warm vents under denser air.",
+        "pl": "Atmosfera jest zwykle rozrzedzona albo nie ma jej wcale. Zbiorniki ciekłego metanu są rzadkie. Najłatwiej powstają w pobliżu ciepłych ujść kriowulkanicznych pod gęstszą atmosferą."
+      }
+    },
+    "eo-promethean": {
+      "name": {
+        "en": "EoPromethean",
+        "pl": "Eoprometejski"
+      },
+      "description": {
+        "en": "A wet alkaline world around 0.8–3 billion years old. Early seas and simple life develop beneath carbon dioxide, methane, and hydrocarbon haze.",
+        "pl": "Wilgotny świat o zasadowym środowisku, liczący około 0,8–3 mld lat. Pierwsze morza i proste formy życia rozwijają się pod atmosferą z dwutlenkiem węgla, metanem i węglowodorową mgłą."
+      }
+    },
+    "meso-promethean": {
+      "name": {
+        "en": "MesoPromethean",
+        "pl": "Mezoprometejski"
+      },
+      "description": {
+        "en": "A warm wet world around 3–4 billion years old whose carbon dioxide atmosphere loses methane.",
+        "pl": "Ciepły i wilgotny świat w wieku około 3–4 mld lat. Z atmosfery zdominowanej przez dwutlenek węgla stopniowo znika metan."
+      },
+      "details": {
+        "en": "Single cells still dominate, but multicellular forms and an increase in atmospheric oxygen may begin near the end of the phase.",
+        "pl": "Wciąż dominują organizmy jednokomórkowe, ale pod koniec fazy mogą się pojawić formy wielokomórkowe i zacząć rosnąć stężenie tlenu w atmosferze."
+      }
+    },
+    "bathy-promethean": {
+      "name": {
+        "en": "BathyPromethean",
+        "pl": "Batyprometejski"
+      },
+      "description": {
+        "en": "A water-rich world largely blanketed by deep seas. Tidal geology still builds islands or small continents that erode quickly.",
+        "pl": "Świat bogaty w wodę, w większości pokryty głębokimi morzami. Aktywność napędzana przez pływy nadal tworzy wyspy lub małe kontynenty, które szybko ulegają erozji."
+      }
+    },
+    "amu-promethean": {
+      "name": {
+        "en": "AmuPromethean",
+        "pl": "Amuprometejski"
+      },
+      "description": {
+        "en": "A cooler mature world where ammonia keeps the ocean liquid and is integral to native biochemistry.",
+        "pl": "Chłodniejszy, dojrzały świat. Amoniak pozwala oceanowi pozostać w stanie ciekłym i odgrywa ważną rolę w biochemii miejscowego życia."
+      }
+    },
+    "thio-promethean": {
+      "name": {
+        "en": "ThioPromethean",
+        "pl": "Tioprometejski"
+      },
+      "description": {
+        "en": "A cold methane-rich biosphere at the edge of viability. Complex forms can take billions of years to develop.",
+        "pl": "Zimna, bogata w metan biosfera na granicy warunków umożliwiających życie. Rozwój złożonych organizmów może trwać miliardy lat."
+      }
+    },
+    "eu-promethean": {
+      "name": {
+        "en": "EuPromethean",
+        "pl": "Euprometejski"
+      },
+      "description": {
+        "en": "A mature world with oxygen-nitrogen air, distinct oceanic and continental crust, and a diverse biosphere.",
+        "pl": "Dojrzały świat o atmosferze tlenowo-azotowej, odrębnych skorupach oceanicznej i kontynentalnej oraz zróżnicowanej biosferze."
+      }
+    },
+    "europan": {
+      "name": {
+        "en": "Europan",
+        "pl": "Europiański"
+      },
+      "description": {
+        "en": "Tidal heat maintains a subsurface ocean under deformed ice. The ocean can be a thin slushy layer or hundreds of kilometers deep.",
+        "pl": "Ciepło pływowe utrzymuje ocean pod zdeformowaną powłoką lodową. Ocean może być cienką warstwą mieszaniny wody i lodu albo sięgać setek kilometrów w głąb."
+      }
+    },
+    "enceladusian": {
+      "name": {
+        "en": "Enceladusian",
+        "pl": "Enceladusowy"
+      },
+      "description": {
+        "en": "Weaker flexing maintains isolated water reservoirs. Venting leaves smooth areas, grooves, and ridges among older craters.",
+        "pl": "Słabsze odkształcenia pływowe utrzymują odizolowane zbiorniki wodne. Erupcje pozostawiają gładkie obszary, bruzdy i grzbiety pośród starszych kraterów."
+      }
+    },
+    "iapetean": {
+      "name": {
+        "en": "Iapetean",
+        "pl": "Japetowy"
+      },
+      "description": {
+        "en": "Rising hydrocarbons produce dark patches on bright ice. Rifting and accumulated deposits form high ridges and mountains.",
+        "pl": "Węglowodory wydobywające się z wnętrza tworzą ciemne plamy na jasnym lodzie. Pękanie skorupy i gromadzenie się osadów budują wysokie grzbiety i góry."
+      }
+    },
+    "arean": {
+      "name": {
+        "en": "Arean",
+        "pl": "Arejski"
+      },
+      "description": {
+        "en": "A periodically wet silicate world, often with a quiet core and stalled early tectonics.",
+        "pl": "Krzemianowy świat z okresowo ciekłą wodą, często o spokojnym jądrze i wygasłej we wczesnym stadium tektonice."
+      },
+      "details": {
+        "en": "It can oscillate between thin, dry air and a warmer wet phase over billions of years. Life may develop if the wet phase lasts long enough.",
+        "pl": "Przez miliardy lat może przechodzić między fazą suchą, z rozrzedzoną atmosferą, a cieplejszą fazą wilgotną. Jeżeli faza wilgotna potrwa dostatecznie długo, może rozwinąć się życie."
+      }
+    },
+    "utgardian": {
+      "name": {
+        "en": "Utgardian",
+        "pl": "Utgardzki"
+      },
+      "description": {
+        "en": "A cold ammonia-rich world where geological cycles periodically restore surface seas.",
+        "pl": "Zimny świat bogaty w amoniak, na którym cykle geologiczne okresowo przywracają powierzchniowe morza."
+      },
+      "details": {
+        "en": "The atmosphere persists even in dry phases. Warm intervals may support ammonia biomes and can recur on the scale of tens to hundreds of millions of years.",
+        "pl": "Atmosfera utrzymuje się także w fazach suchych. Cieplejsze okresy mogą sprzyjać biomom opartym na amoniaku i powtarzać się co dziesiątki lub setki milionów lat."
+      }
+    },
+    "titanian": {
+      "name": {
+        "en": "Titanian",
+        "pl": "Tytański"
+      },
+      "description": {
+        "en": "A carbon-rich world whose methane seas thaw and freeze with cyclic activity.",
+        "pl": "Świat bogaty w węgiel, którego morza metanu zamarzają i odmarzają wraz z kolejnymi fazami aktywności."
+      },
+      "details": {
+        "en": "Cold preserves a thick hydrocarbon atmosphere, but a modest greenhouse effect may fade over billions of years without renewed geology.",
+        "pl": "Niska temperatura pozwala utrzymać gęstą atmosferę węglowodorową. Bez wznowienia aktywności geologicznej umiarkowany efekt cieplarniany może jednak osłabnąć w ciągu miliardów lat."
+      }
+    },
+    "meso-arean": {
+      "name": {
+        "en": "MesoArean",
+        "pl": "Mezoarejski"
+      },
+      "description": {
+        "en": "A transitional state with episodic thaw, flooding, glaciers, and intermittent geological activity.",
+        "pl": "Faza przejściowa, w której zdarzają się odwilże, powodzie, rozwój lodowców i okresy aktywności geologicznej."
+      }
+    },
+    "eu-arean": {
+      "name": {
+        "en": "EuArean",
+        "pl": "Euarejski"
+      },
+      "description": {
+        "en": "The cold dry phase, marked by impact craters and a thin carbon dioxide atmosphere. Extremophiles may persist underground.",
+        "pl": "Zimna, sucha faza z kraterami uderzeniowymi i rozrzedzoną atmosferą z dwutlenku węgla. Pod powierzchnią mogą przetrwać ekstremofile."
+      }
+    },
+    "arean-lacustric": {
+      "name": {
+        "en": "Arean-Lacustric",
+        "pl": "Arejski jeziorny"
+      },
+      "description": {
+        "en": "The warm wet peak of the cycle, sustained by geological carbon dioxide. Simple life is abundant and larger worlds may support more.",
+        "pl": "Ciepły, wilgotny szczyt cyklu podtrzymywany przez dwutlenek węgla uwalniany z wnętrza. Proste życie jest powszechne, a większe światy mogą utrzymać bardziej złożone organizmy."
+      }
+    },
+    "meso-utgardian": {
+      "name": {
+        "en": "MesoUtgardian",
+        "pl": "Mezoutgardzki"
+      },
+      "description": {
+        "en": "The transition into or out of a wet phase, as ammonia thaws or dries out and remodels the surface.",
+        "pl": "Przejście do fazy wilgotnej lub z powrotem do suchej. Amoniak topnieje albo znika ze zbiorników, przeobrażając powierzchnię."
+      }
+    },
+    "eu-utgardian": {
+      "name": {
+        "en": "EuUtgardian",
+        "pl": "Eu-utgardzki"
+      },
+      "description": {
+        "en": "A dry windy phase under methane-rich air. Craters accumulate, and hardy microscopic life may retreat below ground.",
+        "pl": "Sucha i wietrzna faza pod atmosferą bogatą w metan. Przybywa kraterów, a odporne mikroorganizmy mogą przetrwać pod powierzchnią."
+      }
+    },
+    "utgard-lacustric": {
+      "name": {
+        "en": "Utgard-Lacustric",
+        "pl": "Utgardzki jeziorny"
+      },
+      "description": {
+        "en": "The activity peak brings ammonia seas, warmer conditions, and thick air. Dormant organisms may spread and diversify during a long cycle.",
+        "pl": "W szczycie aktywności pojawiają się morza amoniaku, wyższe temperatury i gęsta atmosfera. Uśpione organizmy mogą się rozprzestrzenić i zróżnicować podczas długiego cyklu."
+      }
+    },
+    "meso-titanian": {
+      "name": {
+        "en": "MesoTitanian",
+        "pl": "Mezotytański"
+      },
+      "description": {
+        "en": "An intermittent cryovolcanic phase with mobile terrain, as methane freezes out or thaws.",
+        "pl": "Faza okresowego kriowulkanizmu, w której zamarzanie lub topnienie metanu zmienia ukształtowanie powierzchni."
+      }
+    },
+    "eu-titanian": {
+      "name": {
+        "en": "EuTitanian",
+        "pl": "Eutytański"
+      },
+      "description": {
+        "en": "A dry, cratered, wind-shaped phase. The sluggish atmosphere keeps most of its mass and tolerant microbes may survive.",
+        "pl": "Sucha faza z licznymi kraterami i powierzchnią kształtowaną przez wiatr. Mało aktywna atmosfera zachowuje większość masy, a odporne drobnoustroje mogą przetrwać."
+      }
+    },
+    "titan-lacustric": {
+      "name": {
+        "en": "Titan-Lacustric",
+        "pl": "Tytański jeziorny"
+      },
+      "description": {
+        "en": "At peak activity, methane seas appear under a thick hydrocarbon haze. Low temperatures generally slow the development of complex life.",
+        "pl": "W szczycie aktywności pod gęstą mgłą węglowodorową pojawiają się morza metanu. Niskie temperatury zwykle spowalniają rozwój złożonego życia."
+      }
+    },
+    "protoactive": {
+      "name": {
+        "en": "ProtoActive",
+        "pl": "Protoaktywna"
+      },
+      "description": {
+        "en": "A hot terrestrial protoplanet that is still assembling.",
+        "pl": "Gorąca protoplaneta typu ziemskiego, która wciąż przyrasta."
+      },
+      "details": {
+        "en": "A thick primordial envelope mixes with geological gases while impacts and molten terrain persist. Much of the initial crust forms after the most rapid accretion, commonly in 10–100 million years.",
+        "pl": "Gruba pierwotna otoczka miesza się z gazami uwalnianymi z wnętrza. Wciąż dochodzi do zderzeń, a część powierzchni pozostaje stopiona. Znaczna część pierwszej skorupy tworzy się po okresie najintensywniejszego przyrostu, zwykle w ciągu 10–100 mln lat."
+      }
+    },
+    "epistellar": {
+      "name": {
+        "en": "Epistellar",
+        "pl": "Przygwiazdowa"
+      },
+      "description": {
+        "en": "A terrestrial world permanently facing its star, with weather or geology capable of reshaping the surface.",
+        "pl": "Świat typu ziemskiego zwrócony stale tą samą stroną do gwiazdy. Pogoda lub aktywność geologiczna mogą przeobrażać jego powierzchnię."
+      }
+    },
+    "telluric": {
+      "name": {
+        "en": "Telluric",
+        "pl": "Telluryczna"
+      },
+      "description": {
+        "en": "An active world that lacks a sustained water cycle.",
+        "pl": "Aktywny geologicznie świat bez trwałego obiegu wody."
+      },
+      "details": {
+        "en": "Outgassing can establish an extreme greenhouse climate. Resurfacing can be gradual or catastrophic over hundreds of millions of years.",
+        "pl": "Gazy uwalniane z wnętrza mogą wywołać skrajny efekt cieplarniany. W perspektywie setek milionów lat powierzchnia może zmieniać się stopniowo lub w wyniku katastrofalnych zdarzeń."
+      }
+    },
+    "arid": {
+      "name": {
+        "en": "Arid",
+        "pl": "Sucha"
+      },
+      "description": {
+        "en": "A dry world with just enough surface liquid for a persistent hydrological cycle.",
+        "pl": "Suchy świat z ilością cieczy na powierzchni wystarczającą do utrzymania trwałego obiegu hydrologicznego."
+      },
+      "details": {
+        "en": "Geology and carbon cycling can prevent freezing or a runaway greenhouse. Native organisms can contribute to climate stability.",
+        "pl": "Aktywność geologiczna i obieg węgla mogą zapobiec zamarznięciu lub niekontrolowanemu efektowi cieplarnianemu. Miejscowe organizmy mogą pomagać stabilizować klimat."
+      }
+    },
+    "tectonic": {
+      "name": {
+        "en": "Tectonic",
+        "pl": "Tektoniczna"
+      },
+      "description": {
+        "en": "A planet with a continuous water cycle, distinct continental and oceanic crust, and often life.",
+        "pl": "Planeta o ciągłym obiegu wody i odrębnych skorupach oceanicznej i kontynentalnej, często zamieszkana przez żywe organizmy."
+      }
+    },
+    "oceanic": {
+      "name": {
+        "en": "Oceanic",
+        "pl": "Oceaniczna"
+      },
+      "description": {
+        "en": "A planet with a continuous hydrological cycle and a global ocean tens of kilometers deep.",
+        "pl": "Planeta o ciągłym obiegu hydrologicznym i globalnym oceanie głębokim na dziesiątki kilometrów."
+      },
+      "details": {
+        "en": "Many sustain sophisticated marine ecosystems. Their geological cycles are often closer to those of dry or greenhouse worlds than to Earthlike tectonics.",
+        "pl": "Wiele takich planet podtrzymuje złożone ekosystemy morskie. Ich cykle geologiczne często przypominają cykle światów suchych lub cieplarnianych."
+      }
+    },
+    "protolithic": {
+      "name": {
+        "en": "ProtoLithic",
+        "pl": "Protoskalisty"
+      },
+      "description": {
+        "en": "A hot, common silicate protoplanet with a hydrogen-helium atmosphere of variable density.",
+        "pl": "Pospolita gorąca protoplaneta krzemianowa z atmosferą wodorowo-helową o zmiennej gęstości."
+      }
+    },
+    "protocarbonian": {
+      "name": {
+        "en": "ProtoCarbonian",
+        "pl": "Protowęglowy"
+      },
+      "description": {
+        "en": "A hot carbon-rich protoplanet with hydrogen, helium, and primordial methane, often in massive systems.",
+        "pl": "Gorąca protoplaneta bogata w węgiel, z wodorem, helem i pierwotnym metanem. Często występuje w masywnych układach."
+      }
+    },
+    "protogelidic": {
+      "name": {
+        "en": "ProtoGelidic",
+        "pl": "Protolodowy"
+      },
+      "description": {
+        "en": "A forming outer-system planet built largely from water.",
+        "pl": "Formująca się w zewnętrznej części układu planeta złożona głównie z wody."
+      },
+      "details": {
+        "en": "Geological heat can sustain air and surface liquid early on. Volatiles freeze out with time while rock and metal form its core.",
+        "pl": "Na początku ciepło geologiczne może utrzymywać atmosferę i ciecz na powierzchni. Z czasem substancje lotne zamarzają, a skały i metale tworzą jądro."
+      }
+    },
+    "janilithic": {
+      "name": {
+        "en": "JaniLithic",
+        "pl": "Skalisty typu Janusa"
+      },
+      "description": {
+        "en": "A dry, rocky world locked to its star, often with carbon dioxide air and variable geology.",
+        "pl": "Suchy skalisty świat stale zwrócony tą samą stroną do gwiazdy, często z atmosferą z dwutlenku węgla i zmienną aktywnością geologiczną."
+      }
+    },
+    "vesperian": {
+      "name": {
+        "en": "Vesperian",
+        "pl": "Wesperiański"
+      },
+      "description": {
+        "en": "A locked silicate planet with continuing geology and temperatures that may permit life around a cool K or M star.",
+        "pl": "Stale zwrócona tą samą stroną do gwiazdy planeta krzemianowa. Pozostaje aktywna geologicznie i może utrzymać temperatury sprzyjające życiu w pobliżu chłodnej gwiazdy typu K lub M."
+      },
+      "details": {
+        "en": "The necessary conditions are unusual, but such stars are numerous, and oceanic or atmospheric circulation can offset the extreme illumination pattern.",
+        "pl": "Wymagane warunki są rzadkie, lecz takich gwiazd jest wiele. Prądy morskie lub atmosferyczne mogą łagodzić skutki skrajnych różnic w oświetleniu."
+      }
+    },
+    "jani-vesperian": {
+      "name": {
+        "en": "JaniVesperian",
+        "pl": "Janiwesperiański"
+      },
+      "description": {
+        "en": "A marginal habitat short of surface water. Ice or earlier volatile loss leaves most biosphere and liquid near the twilight belt under thick air.",
+        "pl": "Świat na granicy zdatności do zamieszkania, z niedoborem wody na powierzchni. Część wody zamarzła albo świat wcześniej stracił substancje lotne. Większość biosfery i cieczy skupia się w pasie półmroku pod gęstą atmosferą."
+      }
+    },
+    "eu-vesperian": {
+      "name": {
+        "en": "EuVesperian",
+        "pl": "Euwesperiański"
+      },
+      "description": {
+        "en": "A mature world where ocean and air currents distribute heat. A permanent night-side ice cap is possible, with extremes confined near its pole and the point below the sun.",
+        "pl": "Dojrzały świat, w którym prądy powietrzne i morskie rozprowadzają ciepło. Nocną stronę może pokrywać stała czapa lodowa, a skrajne temperatury występują głównie w jej środku i w punkcie, nad którym gwiazda góruje."
+      }
+    },
+    "bathy-vesperian": {
+      "name": {
+        "en": "BathyVesperian",
+        "pl": "Batywesperiański"
+      },
+      "description": {
+        "en": "A hot world with deep oceans, a dense cloudy atmosphere, and no night-side ice cap.",
+        "pl": "Gorący świat o głębokich oceanach i gęstej, zachmurzonej atmosferze, bez czapy lodowej po nocnej stronie."
+      },
+      "details": {
+        "en": "Air and sea distribute heat, though water directly beneath the star can approach 250 °F and lack surface life.",
+        "pl": "Atmosfera i ocean rozprowadzają ciepło, ale woda w punkcie bezpośrednio pod gwiazdą może osiągać około 120°C (250°F) i być pozbawiona życia przy powierzchni."
+      }
+    },
+    "chlori-vesperian": {
+      "name": {
+        "en": "ChloriVesperian",
+        "pl": "Chlorowesperiański"
+      },
+      "description": {
+        "en": "A rare biosphere whose photosynthesis releases chlorine in a world rich in water and hydrogen chloride.",
+        "pl": "Rzadki przypadek biosfery, w której fotosynteza uwalnia chlor. Środowisko jest bogate w wodę i chlorowodór."
+      }
+    },
+    "phosphorian": {
+      "name": {
+        "en": "Phosphorian",
+        "pl": "Fosforiański"
+      },
+      "description": {
+        "en": "An exceptionally hot close-orbit greenhouse world, often with dense yet nearly cloudless air.",
+        "pl": "Wyjątkowo gorący świat cieplarniany na ciasnej orbicie, często z gęstą, lecz niemal bezchmurną atmosferą."
+      }
+    },
+    "cytherean": {
+      "name": {
+        "en": "Cytherean",
+        "pl": "Cyteryjski"
+      },
+      "description": {
+        "en": "Sustained volcanism has built a thick greenhouse atmosphere and driven away early water.",
+        "pl": "Długotrwały wulkanizm utworzył gęstą atmosferę cieplarnianą i doprowadził do utraty wody z wczesnej fazy rozwoju."
+      },
+      "details": {
+        "en": "Thickening crust eventually traps subsurface pressure. Global eruptions can periodically melt and reset the surface.",
+        "pl": "Grubiejąca skorupa utrudnia rozładowanie ciśnienia w głębi planety. Globalne erupcje mogą okresowo stopić i przeobrazić powierzchnię."
+      }
+    },
+    "darwinian": {
+      "name": {
+        "en": "Darwinian",
+        "pl": "Darwinowski"
+      },
+      "description": {
+        "en": "Less than 30% of the surface carries water, and most water can be held by living matter. Plate tectonics is absent.",
+        "pl": "Woda występuje na mniej niż 30% powierzchni, a znaczną jej część mogą wiązać organizmy żywe. Brak tektoniki płyt."
+      }
+    },
+    "saganian": {
+      "name": {
+        "en": "Saganian",
+        "pl": "Saganowski"
+      },
+      "description": {
+        "en": "A dry world's biota rely on a mixture of water and ammonia.",
+        "pl": "Suchy świat, którego organizmy korzystają z mieszaniny wody i amoniaku."
+      }
+    },
+    "asimovian": {
+      "name": {
+        "en": "Asimovian",
+        "pl": "Asimovowski"
+      },
+      "description": {
+        "en": "A cold counterpart with methane chemistry, often orbiting dim M dwarfs.",
+        "pl": "Zimny odpowiednik z chemią opartą na metanie, często krążący wokół słabego karła typu M."
+      }
+    },
+    "gaian": {
+      "name": {
+        "en": "Gaian",
+        "pl": "Gajański"
+      },
+      "description": {
+        "en": "An active silicate planet with a sustained water and geological cycle.",
+        "pl": "Aktywna planeta krzemianowa o trwałym obiegu wody i aktywności geologicznej."
+      },
+      "details": {
+        "en": "It rotates independently of the star. Large moons can stabilize axial tilt, and gas giants may occupy the outskirts. Hosts tend to lie between late F and early K.",
+        "pl": "Obrót planety nie jest zsynchronizowany z jej obiegiem wokół gwiazdy. Duże księżyce mogą stabilizować nachylenie osi, a na obrzeżach układu mogą występować gazowe olbrzymy. Gwiazdy macierzyste należą zwykle do przedziału od późnych typów F do wczesnych K."
+      }
+    },
+    "amunian": {
+      "name": {
+        "en": "Amunian",
+        "pl": "Amuniański"
+      },
+      "description": {
+        "en": "A carbon-rich planet whose biosphere can use liquid ammonia instead of water.",
+        "pl": "Planeta bogata w węgiel. Jej biosfera może wykorzystywać ciekły amoniak zamiast wody."
+      },
+      "details": {
+        "en": "The low temperatures make water rock-hard. Carbides, hydrocarbons, and nitrogen-rich soil dominate. Cool K and M stars favor it because stronger ultraviolet light breaks down ammonia.",
+        "pl": "W niskich temperaturach woda jest twarda jak skała. Dominują węgliki, węglowodory i gleby bogate w azot. Takim światom sprzyjają chłodne gwiazdy typu K i M, ponieważ silniejsze promieniowanie ultrafioletowe rozkłada amoniak."
+      }
+    },
+    "bathy-amunian": {
+      "name": {
+        "en": "BathyAmunian",
+        "pl": "Batyamuniański"
+      },
+      "description": {
+        "en": "An ammonia world heated under a strong greenhouse and a very dense envelope rich in carbon monoxide.",
+        "pl": "Świat amoniakalny ogrzewany silnym efektem cieplarnianym pod bardzo gęstą atmosferą bogatą w tlenek węgla."
+      },
+      "details": {
+        "en": "High pressure keeps ammonia liquid despite heat. Volcanic gases can contribute. Much biomass inhabits the upper air and the deep oceans.",
+        "pl": "Wysokie ciśnienie utrzymuje amoniak w stanie ciekłym mimo gorąca. Gazy wulkaniczne mogą nasilać efekt cieplarniany. Znaczna część biomasy znajduje się w górnych warstwach atmosfery i w głębinach oceanów."
+      }
+    },
+    "eo-gaian": {
+      "name": {
+        "en": "EoGaian",
+        "pl": "Eogajański"
+      },
+      "description": {
+        "en": "A young world about 0.8–3 billion years old. Carbon dioxide and methane support a vigorous water cycle, with an orange hydrocarbon haze overhead.",
+        "pl": "Młody świat liczący około 0,8–3 mld lat. Dwutlenek węgla i metan podtrzymują intensywny obieg wody, a nad powierzchnią unosi się pomarańczowa mgła węglowodorowa."
+      }
+    },
+    "meso-gaian": {
+      "name": {
+        "en": "MesoGaian",
+        "pl": "Mezogajański"
+      },
+      "description": {
+        "en": "A 3–4 billion-year-old world with prominent microbes. Carbon dioxide persists after methane declines, and developing life begins oxygenating the air.",
+        "pl": "Świat w wieku około 3–4 mld lat, z powszechnie występującymi drobnoustrojami. Po spadku zawartości metanu w atmosferze pozostaje dwutlenek węgla, a rozwijające się życie zaczyna wzbogacać powietrze w tlen."
+      }
+    },
+    "eu-gaian": {
+      "name": {
+        "en": "EuGaian",
+        "pl": "Eugajański"
+      },
+      "description": {
+        "en": "A mature world with a sustained geological, water, and biological cycle.",
+        "pl": "Dojrzały świat o trwałej aktywności geologicznej, obiegu wody i cyklach biologicznych."
+      },
+      "details": {
+        "en": "Oxygenating life often diversifies, but it can remain microbial. Its air is generally friendlier to visiting oxygen breathers than the earlier phases.",
+        "pl": "Organizmy produkujące tlen często się różnicują, choć biosfera może pozostać wyłącznie mikrobiologiczna. Atmosfera jest zwykle przyjaźniejsza dla przybyszów oddychających tlenem niż w poprzednich fazach."
+      }
+    },
+    "bathy-gaian": {
+      "name": {
+        "en": "BathyGaian",
+        "pl": "Batygajański"
+      },
+      "description": {
+        "en": "A high-pressure world with a nearly global ocean and dense carbon dioxide clouds.",
+        "pl": "Świat o wysokim ciśnieniu, z oceanem pokrywającym niemal całą powierzchnię i gęstymi chmurami dwutlenku węgla."
+      },
+      "details": {
+        "en": "At 10–100 bar, seawater can remain liquid at roughly 200–400 °F. Complex life may occupy deep water, the anoxic seafloor has its own biome, and continental crust is uncommon.",
+        "pl": "Przy ciśnieniu 10–100 barów woda morska może pozostać w stanie ciekłym w temperaturze około 90–205°C (200–400°F). W głębinach mogą żyć złożone organizmy, a beztlenowe dno ma własny biom. Skorupa kontynentalna jest rzadka."
+      }
+    },
+    "chloritic-gaian": {
+      "name": {
+        "en": "Chloritic Gaian",
+        "pl": "Chlorogajański"
+      },
+      "description": {
+        "en": "Chlorine is integral to the environment and native biota, which are mostly marine.",
+        "pl": "Chlor odgrywa ważną rolę w środowisku i w życiu miejscowych organizmów, przeważnie morskich."
+      },
+      "details": {
+        "en": "Relatively rare near warm G or cool F stars. Greenish clouds and seas contrast with often barren brown land.",
+        "pl": "Typ stosunkowo rzadki, spotykany przy ciepłych gwiazdach G lub chłodnych F. Zielonkawe chmury i morza kontrastują z często jałowymi brunatnymi lądami."
+      }
+    },
+    "amu-gaian": {
+      "name": {
+        "en": "AmuGaian",
+        "pl": "Amugajański"
+      },
+      "description": {
+        "en": "A cold world with methane-rich air and ammonia seawater covering roughly 15–85% of its surface.",
+        "pl": "Zimny świat z atmosferą bogatą w metan i morzami, w których woda z amoniakiem pokrywa około 15–85% powierzchni."
+      },
+      "details": {
+        "en": "The mixture keeps seas liquid around cool K or M stars. Life must adapt to the mixed water-ammonia environment.",
+        "pl": "Taka mieszanina pozostaje ciekła w pobliżu chłodnych gwiazd K lub M. Życie musi się przystosować do środowiska wodno-amoniakalnego."
+      }
+    },
+    "thio-gaian": {
+      "name": {
+        "en": "ThioGaian",
+        "pl": "Tiogajański"
+      },
+      "description": {
+        "en": "A biosphere whose photosynthesis follows a sulfur cycle.",
+        "pl": "Biosfera, której fotosynteza jest częścią obiegu siarki."
+      },
+      "details": {
+        "en": "Biological exchange among sulfur-bearing compounds can sustain atmospheric shielding. Yellow skies and rust-colored ground are possible.",
+        "pl": "Biologiczne przemiany związków siarki mogą podtrzymywać ochronną warstwę atmosfery. Niebo może mieć żółty odcień, a grunt rdzawy."
+      }
+    },
+    "gaian-gelidian": {
+      "name": {
+        "en": "Gaian-Gelidian",
+        "pl": "Gajański zlodowaciały"
+      },
+      "description": {
+        "en": "A formerly or potentially complex world that settled into a frozen climate.",
+        "pl": "Świat, na którym istniało lub mogło powstać złożone życie, zanim utrwalił się mroźny klimat."
+      },
+      "details": {
+        "en": "Life is concentrated below the ice when it survives. Nitrogen-rich, oxygen-poor air and winds dominate land, and old glaciers can dry out.",
+        "pl": "Jeśli życie przetrwało, skupia się pod lodem. Nad lądami wieją wiatry, a atmosfera jest bogata w azot i uboga w tlen. Stare lodowce mogą wysychać."
+      }
+    },
+    "post-gelidian": {
+      "name": {
+        "en": "Post-Gelidian",
+        "pl": "Gajański polodowcowy"
+      },
+      "description": {
+        "en": "A drying Gaian world, often due to its star evolving away from the main sequence.",
+        "pl": "Wysychający świat gajański, często wskutek opuszczenia ciągu głównego przez jego gwiazdę."
+      },
+      "details": {
+        "en": "Early examples have wet cloudy atmospheres and a burst of vegetation. Later examples are deserts with saline lowland seas and hardy microbes.",
+        "pl": "We wczesnej fazie atmosfera jest wilgotna i zachmurzona, a roślinność bujnie się rozwija. W późnej fazie dominują pustynie ze słonymi morzami w obniżeniach terenu i odpornymi drobnoustrojami."
+      }
+    },
+    "xeric-gaian": {
+      "name": {
+        "en": "Xeric Gaian",
+        "pl": "Gajański suchy"
+      },
+      "description": {
+        "en": "At most 15% standing water, major deserts, and life near small basins.",
+        "pl": "Zbiorniki wody zajmują najwyżej 15% powierzchni. Dominują wielkie pustynie, a życie skupia się wokół niewielkich zbiorników."
+      },
+      "details": {
+        "en": "Water scarcity slows plate tectonics and limits carbon dioxide sequestration, warming the planet.",
+        "pl": "Niedobór wody spowalnia tektonikę płyt i ogranicza wiązanie dwutlenku węgla, przez co planeta się ociepla."
+      }
+    },
+    "campian-gaian": {
+      "name": {
+        "en": "Campian Gaian",
+        "pl": "Gajański równinny"
+      },
+      "description": {
+        "en": "Saline seas cover 30–50%. Interiors can be desert with sharp temperature contrasts between latitudes.",
+        "pl": "Słone morza zajmują 30–50% powierzchni. Wnętrza lądów mogą być pustynne, a różnice temperatur między szerokościami geograficznymi znaczne."
+      },
+      "details": {
+        "en": "Sparse water and weak oceanic heat redistribution limit biomass and atmospheric oxygen.",
+        "pl": "Niedobór wody i słaby transport ciepła przez oceany ograniczają biomasę i ilość tlenu w atmosferze."
+      }
+    },
+    "paludial-gaian": {
+      "name": {
+        "en": "Paludial Gaian",
+        "pl": "Gajański bagienny"
+      },
+      "description": {
+        "en": "Water covers 30–50%, with low-relief wetlands, forests, and lakes.",
+        "pl": "Woda zajmuje 30–50% powierzchni. Lądy są mało urozmaicone, z mokradłami, lasami i jeziorami."
+      },
+      "details": {
+        "en": "Open oceans and extensive weather systems moderate temperatures. Polar ice still forms. This geography is common on older, lighter examples with declining activity.",
+        "pl": "Otwarte oceany i rozległe układy pogodowe łagodzą temperatury. Na biegunach nadal tworzy się lód. Taka geografia jest typowa dla starszych, lżejszych światów o słabnącej aktywności geologicznej."
+      }
+    },
+    "continental-gaian": {
+      "name": {
+        "en": "Continental Gaian",
+        "pl": "Gajański kontynentalny"
+      },
+      "description": {
+        "en": "Oceans cover 50–80%, mostly in deep basins. Drifting continents produce varied and changing climates.",
+        "pl": "Oceany zajmują 50–80% powierzchni, głównie w głębokich basenach. Wędrówka kontynentów sprzyja zróżnicowaniu i zmianom klimatu."
+      }
+    },
+    "pelagic-gaian": {
+      "name": {
+        "en": "Pelagic Gaian",
+        "pl": "Gajański pelagiczny"
+      },
+      "description": {
+        "en": "More than 80% water coverage leaves mostly islands and microcontinents near plate boundaries.",
+        "pl": "Woda pokrywa ponad 80% powierzchni. Lądy to głównie wyspy i mikrokontynenty przy granicach płyt tektonicznych."
+      },
+      "details": {
+        "en": "An even climate tends to be temperate, but other conditions can drive it much warmer or colder.",
+        "pl": "Klimat jest wyrównany i zwykle umiarkowany, choć inne czynniki mogą prowadzić do znacznego ocieplenia lub ochłodzenia."
+      }
+    },
+    "eo-amunian": {
+      "name": {
+        "en": "EoAmunian",
+        "pl": "Eoamuniański"
+      },
+      "description": {
+        "en": "A young planet with ammonia, methane, and water droplets in the air.",
+        "pl": "Młoda planeta z amoniakiem, metanem i kroplami wody w atmosferze."
+      },
+      "details": {
+        "en": "Cooling produces nitrogen, carbon monoxide, and hydrocarbon deposits. Condensing ammonia oceans allow the earliest organisms to begin modifying the chemistry.",
+        "pl": "W miarę ochładzania pojawiają się azot, tlenek węgla i osady węglowodorów. Kiedy amoniak skrapla się i tworzy oceany, pierwsze organizmy zaczynają zmieniać skład chemiczny środowiska."
+      }
+    },
+    "meso-amunian": {
+      "name": {
+        "en": "MesoAmunian",
+        "pl": "Mezoamuniański"
+      },
+      "description": {
+        "en": "A cooler ammonia world with nitrogen and carbon monoxide air.",
+        "pl": "Chłodniejszy świat amoniakalny z atmosferą zawierającą azot i tlenek węgla."
+      },
+      "details": {
+        "en": "Primitive organisms add methane through metabolic cycles, allowing renewed warming.",
+        "pl": "Proste organizmy wprowadzają do atmosfery metan jako produkt przemiany materii, co pozwala na ponowne ocieplenie."
+      }
+    },
+    "eu-amunian": {
+      "name": {
+        "en": "EuAmunian",
+        "pl": "Euamuniański"
+      },
+      "description": {
+        "en": "A mature ammonia world with dynamic climate, tectonics, and possible advanced life.",
+        "pl": "Dojrzały świat amoniakalny o zmiennym klimacie i aktywnej tektonice, na którym może rozwinąć się złożone życie."
+      },
+      "details": {
+        "en": "It is colder than an Earthlike world and has dense air rich in nitrogen, methane, and hydrogen. Solid ammonia sinks, so polar ice can sit below the ocean.",
+        "pl": "Jest zimniejszy od świata ziemiopodobnego. Gęsta atmosfera zawiera dużo azotu, metanu i wodoru. Zestalony amoniak tonie, więc lód przy biegunach może zalegać pod oceanem."
+      }
+    },
+    "tartarian": {
+      "name": {
+        "en": "Tartarian",
+        "pl": "Tartarejski"
+      },
+      "description": {
+        "en": "A cold carbon world whose biosphere uses liquid methane. It favors dim hosts or distant orbits.",
+        "pl": "Zimny świat węglowy, którego biosfera wykorzystuje ciekły metan. Sprzyjają mu słabe gwiazdy macierzyste lub odległe orbity."
+      }
+    },
+    "eu-tartarian": {
+      "name": {
+        "en": "EuTartarian",
+        "pl": "Eutartarejski"
+      },
+      "description": {
+        "en": "A mature methane analogue of an Earthlike world, with tectonics, dense nitrogen-methane-hydrogen air, and potentially advanced life.",
+        "pl": "Dojrzały metanowy odpowiednik świata ziemiopodobnego. Ma aktywną tektonikę i gęstą atmosferę z azotem, metanem i wodorem. Może utrzymać złożone życie."
+      }
+    },
+    "pelagic": {
+      "name": {
+        "en": "Pelagic",
+        "pl": "Pelagiczny"
+      },
+      "description": {
+        "en": "A geologically active silicate planet with one global water ocean, often around a warm K or cool F star.",
+        "pl": "Aktywna geologicznie planeta krzemianowa pokryta jednym globalnym oceanem wodnym, często przy ciepłej gwieździe K lub chłodnej F."
+      }
+    },
+    "nunnic": {
+      "name": {
+        "en": "Nunnic",
+        "pl": "Nunijski"
+      },
+      "description": {
+        "en": "An active planet under a global liquid ammonia ocean.",
+        "pl": "Aktywna geologicznie planeta pokryta globalnym oceanem ciekłego amoniaku."
+      }
+    },
+    "teathic": {
+      "name": {
+        "en": "Teathic",
+        "pl": "Teatyjski"
+      },
+      "description": {
+        "en": "An active planet under a global liquid methane ocean.",
+        "pl": "Aktywna geologicznie planeta pokryta globalnym oceanem ciekłego metanu."
+      }
+    },
+    "eu-pelagic": {
+      "name": {
+        "en": "EuPelagic",
+        "pl": "Eupelagiczny"
+      },
+      "description": {
+        "en": "A planet with hundreds of times Earth's surface water and oxygen-rich air, which can exceed 90% oxygen.",
+        "pl": "Planeta z setki razy większym zasobem wody na powierzchni niż Ziemia. W atmosferze może być ponad 90% tlenu."
+      }
+    },
+    "bathy-pelagic": {
+      "name": {
+        "en": "BathyPelagic",
+        "pl": "Batypelagiczny"
+      },
+      "description": {
+        "en": "A hot planet with an ocean tens to hundreds of kilometers deep and immense pressure.",
+        "pl": "Gorąca planeta z oceanem o głębokości od kilkudziesięciu do kilkuset kilometrów i olbrzymim ciśnieniu."
+      },
+      "details": {
+        "en": "Pressure prevents the water from boiling away. Continual evaporation and condensation obscure the boundary between air and sea.",
+        "pl": "Ciśnienie zapobiega wygotowaniu wody. Ciągłe parowanie i skraplanie zacierają granicę między atmosferą a oceanem."
+      }
+    },
+    "pelagic-gelidian": {
+      "name": {
+        "en": "Pelagic-Gelidian",
+        "pl": "Pelagiczny zlodowaciały"
+      },
+      "description": {
+        "en": "A global ocean crusted over with ice, often after its star dims.",
+        "pl": "Globalny ocean przykryty lodem, często po osłabnięciu blasku gwiazdy."
+      },
+      "details": {
+        "en": "Tides or geology crack the ice and replenish thin air. Without that supply it could vanish within millions of years.",
+        "pl": "Pływy lub aktywność geologiczna kruszą lód i uzupełniają rozrzedzoną atmosferę. Bez tego dopływu atmosfera mogłaby zniknąć w ciągu kilku milionów lat."
+      }
+    },
+    "panthalassic": {
+      "name": {
+        "en": "Panthalassic",
+        "pl": "Pantalasyczna"
+      },
+      "description": {
+        "en": "An ocean-covered world that began accreting as an ice-rich giant.",
+        "pl": "Świat pokryty oceanem, który zaczął się formować jako olbrzym bogaty w lód."
+      },
+      "details": {
+        "en": "It migrated across the snowline before reaching giant-planet mass. Most are 3–13 Earth masses, with a deep ocean and a thick water-hydrogen-oxygen atmosphere.",
+        "pl": "Przekroczył linię śniegu w stronę gwiazdy, zanim osiągnął masę olbrzyma. Większość takich światów ma 3–13 mas Ziemi, głęboki ocean i gęstą atmosferę z wodą, wodorem i tlenem."
+      }
+    },
+    "nebulous": {
+      "name": {
+        "en": "Nebulous",
+        "pl": "Mgławicowa"
+      },
+      "description": {
+        "en": "A 3–15 Earth-mass world whose dense envelope supports a layer of compressed volatiles.",
+        "pl": "Świat o masie 3–15 mas Ziemi, którego gęsta otoczka utrzymuje warstwę sprężonych substancji lotnych."
+      }
+    },
+    "geohelian": {
+      "name": {
+        "en": "GeoHelian",
+        "pl": "Geoheliańska"
+      },
+      "description": {
+        "en": "A 3–15 Earth-mass world without a layer of liquid or highly compressed volatiles.",
+        "pl": "Świat o masie 3–15 mas Ziemi, pozbawiony warstwy ciekłych lub silnie sprężonych substancji lotnych."
+      },
+      "details": {
+        "en": "Volatiles were absent or lost. Much terrain is geologically young, while older stable regions can be heavily cratered.",
+        "pl": "Substancje lotne zostały utracone albo nigdy ich tu nie było. Znaczna część powierzchni jest geologicznie młoda. Starsze stabilne obszary mogą być usiane kraterami."
+      }
+    },
+    "geo-nebulous": {
+      "name": {
+        "en": "GeoNebulous",
+        "pl": "Mgławicowy skalisty"
+      },
+      "description": {
+        "en": "A very hot 5–15 Earth-mass silicate world with a thin, highly active crust.",
+        "pl": "Bardzo gorący świat krzemianowy o masie 5–15 mas Ziemi, z cienką i bardzo aktywną skorupą."
+      },
+      "details": {
+        "en": "Magma can form broad seas and overturn the surface within years. Up to around 10% of the mass may be a dense greenhouse envelope.",
+        "pl": "Magma może tworzyć rozległe morza i w ciągu kilku lat przeobrazić powierzchnię. Gęsta atmosfera cieplarniana może stanowić do około 10% masy świata."
+      }
+    },
+    "cryo-nebulous": {
+      "name": {
+        "en": "CryoNebulous",
+        "pl": "Mgławicowy kriogeniczny"
+      },
+      "description": {
+        "en": "An outer-system 4–10 Earth-mass world with similar proportions of ice and rock.",
+        "pl": "Świat o masie 4–10 mas Ziemi w zewnętrznej części układu, z podobnym udziałem lodu i skał."
+      },
+      "details": {
+        "en": "Cryovolcanism smooths its thin crust, and the dense atmosphere can make up about a tenth of the total mass.",
+        "pl": "Kriowulkanizm wygładza cienką skorupę. Na gęstą atmosferę może przypadać około jednej dziesiątej całkowitej masy świata."
+      }
+    },
+    "halcyonic": {
+      "name": {
+        "en": "Halcyonic",
+        "pl": "Halcyjoński"
+      },
+      "description": {
+        "en": "A close-orbit 5–15 Earth-mass silicon-rich world. Volcanic ground is visible through a dense, relatively cloudless atmosphere and a bluish limb haze.",
+        "pl": "Świat bogaty w krzem o masie 5–15 mas Ziemi, na ciasnej orbicie wokół gwiazdy. Wulkaniczny teren widać przez gęstą, dość bezchmurną atmosferę z niebieskawą mgiełką widoczną przy krawędzi tarczy."
+      }
+    },
+    "hyperionic": {
+      "name": {
+        "en": "Hyperionic",
+        "pl": "Hyperionowy"
+      },
+      "description": {
+        "en": "A 5–13 Earth-mass silicate world with severe greenhouse heat and volcanism. Water or yellow acid clouds provide limited cooling.",
+        "pl": "Świat krzemianowy o masie 5–13 mas Ziemi, silnie rozgrzany przez efekt cieplarniany i aktywny wulkanicznie. Chmury wodne lub żółte chmury kwasowe zapewniają niewielkie ochłodzenie."
+      }
+    },
+    "thetusean": {
+      "name": {
+        "en": "Thetusean",
+        "pl": "Tetusejski"
+      },
+      "description": {
+        "en": "A close 5–15 Earth-mass carbon world, heated by volcanism and dark soot clouds that absorb abundant starlight.",
+        "pl": "Świat węglowy o masie 5–15 mas Ziemi na ciasnej orbicie. Ogrzewa go wulkanizm oraz ciemne chmury sadzy, które pochłaniają silne światło gwiazdy."
+      }
+    },
+    "metusean": {
+      "name": {
+        "en": "Metusean",
+        "pl": "Metusejski"
+      },
+      "description": {
+        "en": "A 4–13 Earth-mass carbon-rich greenhouse world, possibly with tar seas.",
+        "pl": "Świat cieplarniany bogaty w węgiel, o masie 4–13 mas Ziemi, na którym mogą istnieć morza smoły."
+      },
+      "details": {
+        "en": "Its clouds can be white water, brown ammonium compounds, or cream ammonia.",
+        "pl": "Może mieć białe chmury wodne, brunatne chmury związków amonowych lub kremowe chmury amoniaku."
+      }
+    },
+    "solarian": {
+      "name": {
+        "en": "Solarian",
+        "pl": "Solariański"
+      },
+      "description": {
+        "en": "A hot 5–15 Earth-mass carbide world in a tight orbit. Dense clear air creates a reddish limb haze over volcanic terrain.",
+        "pl": "Gorący świat bogaty w węgliki, o masie 5–15 mas Ziemi, na ciasnej orbicie. Ponad wulkaniczną powierzchnią rozciąga się gęsta, przejrzysta atmosfera. Przy krawędzi tarczy widać czerwonawą mgiełkę."
+      }
+    },
+    "thean": {
+      "name": {
+        "en": "Thean",
+        "pl": "Tejański"
+      },
+      "description": {
+        "en": "An ice-rich GeoHelian beyond the snowline with a mass of about 3–10 Earth masses.",
+        "pl": "Bogaty w lód świat geoheliański o masie około 3–10 mas Ziemi, położony poza linią śniegu."
+      }
+    },
+    "dwarf-jovian": {
+      "name": {
+        "en": "Dwarf-Jovian",
+        "pl": "Jowiszowa karłowata"
+      },
+      "description": {
+        "en": "A 0.06–0.8 Jupiter-mass gas giant, light enough to puff up when heated.",
+        "pl": "Gazowy olbrzym o masie 0,06–0,8 masy Jowisza. Jest na tyle lekki, że jego atmosfera może się znacznie rozprężyć pod wpływem ciepła."
+      },
+      "details": {
+        "en": "Most mass resides in the envelope. Metallic hydrogen or helium can surround the cores of heavier examples.",
+        "pl": "Większość masy znajduje się w otoczce gazowej. Jądra cięższych światów może otaczać metaliczny wodór lub hel."
+      }
+    },
+    "meso-jovian": {
+      "name": {
+        "en": "MesoJovian",
+        "pl": "Mezojowiszowa"
+      },
+      "description": {
+        "en": "A 0.7–2.5 Jupiter-mass giant with strong gravity at the cloud tops.",
+        "pl": "Olbrzym o masie 0,7–2,5 masy Jowisza, o silnej grawitacji na wysokości wierzchołków chmur."
+      },
+      "details": {
+        "en": "Metallic hydrogen surrounds a planet-sized core of metal, carbon and ice. Cloud layers are generally turbulent and relatively free of haze.",
+        "pl": "Metaliczny wodór otacza jądro wielkości planety złożone z metali, węgla i lodu. Warstwy chmur są zwykle burzliwe i stosunkowo wolne od mgieł."
+      }
+    },
+    "super-jovian": {
+      "name": {
+        "en": "Super-Jovian",
+        "pl": "Superjowiszowa"
+      },
+      "description": {
+        "en": "A 2.5–13 Jupiter-mass giant with a core compressed into electron-degenerate matter.",
+        "pl": "Olbrzym o masie 2,5–13 mas Jowisza, z jądrem sprężonym do stanu materii zdegenerowanej elektronowo."
+      },
+      "details": {
+        "en": "Radii are usually close to Jupiter's unless stellar heating inflates the atmosphere.",
+        "pl": "Promień jest zwykle zbliżony do promienia Jowisza. Ogrzewanie przez gwiazdę może jednak rozprężyć atmosferę i zwiększyć promień."
+      }
+    },
+    "sub-jovian": {
+      "name": {
+        "en": "SubJovian",
+        "pl": "Subjowiszowa"
+      },
+      "description": {
+        "en": "A 0.03–0.48 Jupiter-mass giant whose rock and ice core accounts for a large fraction of its mass.",
+        "pl": "Olbrzym o masie 0,03–0,48 masy Jowisza. Znaczna część masy przypada na skalno-lodowe jądro."
+      },
+      "details": {
+        "en": "The hydrogen-helium atmosphere overlies a mantle that can include highly compressed water.",
+        "pl": "Atmosfera wodorowo-helowa otacza płaszcz, który może zawierać silnie sprężoną wodę."
+      }
+    },
+    "cthonian": {
+      "name": {
+        "en": "Cthonian",
+        "pl": "Chtoniczna"
+      },
+      "description": {
+        "en": "An exposed giant-planet core around 0.015–0.24 Jupiter masses.",
+        "pl": "Odsłonięte jądro olbrzyma o masie około 0,015–0,24 masy Jowisza."
+      },
+      "details": {
+        "en": "Stellar heating or evolution stripped the envelope. This can happen to an old inner gas giant or one strongly affected by stellar expansion.",
+        "pl": "Ogrzewanie przez gwiazdę lub jej ewolucja zerwały otoczkę. Może się to przydarzyć staremu gazowemu olbrzymowi na wewnętrznej orbicie lub olbrzymowi silnie dotkniętemu rozszerzaniem się gwiazdy."
+      }
+    },
+    "osirian": {
+      "name": {
+        "en": "Osirian",
+        "pl": "Ozyrysowy"
+      },
+      "description": {
+        "en": "A close-orbit dwarf giant with silicate clouds. The hottest can lose their upper cloud layers.",
+        "pl": "Karłowaty olbrzym na ciasnej orbicie, z chmurami krzemianowymi. Najgorętsze światy tego typu mogą tracić górne warstwy chmur."
+      }
+    },
+    "brammian": {
+      "name": {
+        "en": "Brammian",
+        "pl": "Brammiański"
+      },
+      "description": {
+        "en": "A dwarf giant inside the snowline, rich in atmospheric water. It can support microorganisms in the clouds.",
+        "pl": "Karłowaty olbrzym wewnątrz linii śniegu, z dużą ilością wody w atmosferze. W chmurach mogą żyć drobnoustroje."
+      }
+    },
+    "khonsonian": {
+      "name": {
+        "en": "Khonsonian",
+        "pl": "Chonsoński"
+      },
+      "description": {
+        "en": "A dwarf giant just beyond the snowline with ammonia-rich, water-poor upper air that can be transformed by native ammonia life.",
+        "pl": "Karłowaty olbrzym tuż poza linią śniegu. Górna atmosfera obfituje w amoniak i zawiera niewiele wody. Mogą ją przeobrazić miejscowe organizmy o biochemii opartej na amoniaku."
+      }
+    },
+    "saturnian": {
+      "name": {
+        "en": "Saturnian",
+        "pl": "Saturnowy"
+      },
+      "description": {
+        "en": "A cold dwarf giant whose dynamic atmosphere can be hidden behind methane and ammonia.",
+        "pl": "Zimny karłowaty olbrzym, którego burzliwą atmosferę mogą przesłaniać metan i amoniak."
+      }
+    },
+    "junic": {
+      "name": {
+        "en": "Junic",
+        "pl": "Junonowy"
+      },
+      "description": {
+        "en": "A close-in mid-mass giant with rocky condensate clouds, or bare upper layers at extreme temperatures.",
+        "pl": "Olbrzym o średniej masie, krążący blisko gwiazdy. Tworzą się na nim chmury ze skroplonych substancji skalnych, chyba że jest na to zbyt gorąco."
+      }
+    },
+    "jovic": {
+      "name": {
+        "en": "Jovic",
+        "pl": "Jowiczny"
+      },
+      "description": {
+        "en": "A mid-mass giant beyond the snowline with an active atmosphere.",
+        "pl": "Olbrzym o średniej masie i burzliwej atmosferze, krążący poza linią śniegu."
+      }
+    },
+    "super-junic": {
+      "name": {
+        "en": "SuperJunic",
+        "pl": "Superjunonowy"
+      },
+      "description": {
+        "en": "A massive close-orbit giant with silicate upper clouds unless heat is too extreme for condensation.",
+        "pl": "Masywny olbrzym na ciasnej orbicie. W górnej atmosferze tworzą się chmury krzemianowe, o ile gorąco nie uniemożliwia ich kondensacji."
+      }
+    },
+    "super-jovic": {
+      "name": {
+        "en": "SuperJovic",
+        "pl": "Superjowiczny"
+      },
+      "description": {
+        "en": "A massive outer-system giant with turbulent air.",
+        "pl": "Masywny olbrzym o burzliwej atmosferze w zewnętrznej części układu."
+      }
+    },
+    "sokarian": {
+      "name": {
+        "en": "Sokarian",
+        "pl": "Sokarowy"
+      },
+      "description": {
+        "en": "A close-orbit low-mass giant, rich in silicate clouds unless exposed to extreme heating.",
+        "pl": "Lekki olbrzym na ciasnej orbicie, zwykle z licznymi chmurami krzemianowymi, o ile nie jest skrajnie rozgrzany."
+      }
+    },
+    "poseidonic": {
+      "name": {
+        "en": "Poseidonic",
+        "pl": "Posejdonowy"
+      },
+      "description": {
+        "en": "An ice-core gas giant inside the snowline with abundant atmospheric water vapor.",
+        "pl": "Gazowy olbrzym z lodowym jądrem, krążący po wewnętrznej stronie linii śniegu. W jego atmosferze jest dużo pary wodnej."
+      }
+    },
+    "neptunian": {
+      "name": {
+        "en": "Neptunian",
+        "pl": "Neptunowy"
+      },
+      "description": {
+        "en": "A cold gas giant with quiet blue-green methane haze above vigorous layers powered by the body's own heat.",
+        "pl": "Zimny gazowy olbrzym ze spokojną, niebieskozieloną mgłą metanową ponad warstwami atmosfery wzburzonymi przez ciepło jego wnętrza."
+      }
+    },
+    "hauhetean": {
+      "name": {
+        "en": "Hauhetean",
+        "pl": "Hauhetańska"
+      },
+      "description": {
+        "en": "A rogue world that retains hydrogen and helium but is too small to keep its interior geologically active.",
+        "pl": "Samotny świat, który zachował wodór i hel, ale jest zbyt mały, by jego wnętrze pozostawało aktywne geologicznie."
+      }
+    },
+    "nyxian": {
+      "name": {
+        "en": "Nyxian",
+        "pl": "Nyksowa"
+      },
+      "description": {
+        "en": "A rogue world that has lost its primordial hydrogen and helium. Rock under sufficient heat may provide a secondary atmosphere through outgassing.",
+        "pl": "Samotny świat, który stracił pierwotny wodór i hel. Przy dostatecznej ilości ciepła skały mogą uwalniać gazy i utworzyć wtórną atmosferę."
+      }
+    },
+    "stevensonian": {
+      "name": {
+        "en": "Stevensonian",
+        "pl": "Stevensonowska"
+      },
+      "description": {
+        "en": "An isolated world whose dense atmosphere traps geological heat and can support habitable pockets or even a globally clement surface.",
+        "pl": "Samotny świat, którego gęsta atmosfera zatrzymuje ciepło geologiczne. Może to dać zdatne do zamieszkania enklawy, a nawet łagodny klimat na całej powierzchni."
+      }
+    },
+    "kauketean": {
+      "name": {
+        "en": "Kauketean",
+        "pl": "Kauketańska"
+      },
+      "description": {
+        "en": "A rogue planet too light to be a gas giant, whose internal heat is trapped so efficiently that the surface is scorching.",
+        "pl": "Samotna planeta zbyt lekka, by być gazowym olbrzymem. Jej ciepło wewnętrzne jest zatrzymywane tak skutecznie, że powierzchnia jest rozpalona."
+      }
+    },
+    "odyssian": {
+      "name": {
+        "en": "Odyssian",
+        "pl": "Odysejska"
+      },
+      "description": {
+        "en": "A gas giant in interstellar space, still cloaked in a massive hydrogen-helium envelope.",
+        "pl": "Gazowy olbrzym w przestrzeni międzygwiezdnej, wciąż otoczony masywną otoczką wodorowo-helową."
+      }
+    }
+  },
+  "tables": {
+    "group": {
+      "rank": "group",
+      "rows": [
+        {
+          "min": 0,
+          "max": 19,
+          "id": "small-body"
+        },
+        {
+          "min": 20,
+          "max": 44,
+          "id": "dwarf-terrestrial"
+        },
+        {
+          "min": 45,
+          "max": 64,
+          "id": "terrestrial"
+        },
+        {
+          "min": 65,
+          "max": 79,
+          "id": "helian"
+        },
+        {
+          "min": 80,
+          "max": 94,
+          "id": "jovian"
+        },
+        {
+          "min": 95,
+          "max": 99,
+          "id": "planemo"
+        }
+      ]
+    },
+    "small-body": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "vulcanoidal"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "asteroidal"
+        },
+        {
+          "min": 67,
+          "max": 80,
+          "id": "passive-comet"
+        },
+        {
+          "min": 81,
+          "max": 94,
+          "id": "active-comet"
+        },
+        {
+          "min": 95,
+          "max": 99,
+          "id": "damocloid-comet"
+        }
+      ],
+      "classes": {
+        "vulcanoidal": "vulcanoidal-class",
+        "asteroidal": "asteroidal-class",
+        "passive-comet": "cometary-class",
+        "active-comet": "cometary-class",
+        "damocloid-comet": "cometary-class"
+      }
+    },
+    "asteroidal": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 0,
+          "max": 20,
+          "id": "metallic"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "id": "silicaceous"
+        },
+        {
+          "min": 41,
+          "max": 60,
+          "id": "carbonaceous"
+        },
+        {
+          "min": 61,
+          "max": 80,
+          "id": "gelidaceous"
+        },
+        {
+          "min": 81,
+          "max": 99,
+          "id": "aggregate"
+        }
+      ]
+    },
+    "passive-comet": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "oort"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "kuiper"
+        },
+        {
+          "min": 67,
+          "max": 99,
+          "id": "centaur"
+        }
+      ]
+    },
+    "active-comet": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "active-brevis"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "active-dirunitus"
+        },
+        {
+          "min": 67,
+          "max": 99,
+          "id": "active-effigia"
+        }
+      ]
+    },
+    "dwarf-terrestrial": {
+      "rank": "class",
+      "rows": [
+        {
+          "min": 0,
+          "max": 20,
+          "id": "protothermic"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "id": "geopassive"
+        },
+        {
+          "min": 41,
+          "max": 60,
+          "id": "geothermic"
+        },
+        {
+          "min": 61,
+          "max": 80,
+          "id": "geotidal"
+        },
+        {
+          "min": 81,
+          "max": 99,
+          "id": "geocyclic"
+        }
+      ]
+    },
+    "protothermic": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 25,
+          "id": "protoferrinian"
+        },
+        {
+          "min": 26,
+          "max": 50,
+          "id": "protolithian"
+        },
+        {
+          "min": 51,
+          "max": 75,
+          "id": "protocarbonic"
+        },
+        {
+          "min": 76,
+          "max": 99,
+          "id": "protogelidian"
+        }
+      ]
+    },
+    "geopassive": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 20,
+          "id": "ferrinian"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "id": "lithic"
+        },
+        {
+          "min": 41,
+          "max": 60,
+          "id": "carbonian"
+        },
+        {
+          "min": 61,
+          "max": 80,
+          "id": "gelidian"
+        },
+        {
+          "min": 81,
+          "max": 99,
+          "id": "stygian"
+        }
+      ]
+    },
+    "lithic": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "id": "janian"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "id": "hermian"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "id": "vestian"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "id": "selenian"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "cerean"
+        }
+      ]
+    },
+    "geothermic": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 25,
+          "id": "phaethonic"
+        },
+        {
+          "min": 26,
+          "max": 50,
+          "id": "apollonian"
+        },
+        {
+          "min": 51,
+          "max": 75,
+          "id": "sethian"
+        },
+        {
+          "min": 76,
+          "max": 99,
+          "id": "erisian"
+        }
+      ]
+    },
+    "geotidal": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 10,
+          "id": "hephaestian"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "id": "hebean"
+        },
+        {
+          "min": 21,
+          "max": 35,
+          "id": "promethean"
+        },
+        {
+          "min": 36,
+          "max": 45,
+          "id": "lokian"
+        },
+        {
+          "min": 46,
+          "max": 55,
+          "id": "idunnian"
+        },
+        {
+          "min": 56,
+          "max": 65,
+          "id": "burian"
+        },
+        {
+          "min": 66,
+          "max": 75,
+          "id": "atlan"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "id": "plutonian"
+        },
+        {
+          "min": 91,
+          "max": 99,
+          "id": "tritonic"
+        }
+      ]
+    },
+    "promethean": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "id": "eo-promethean"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "id": "meso-promethean"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "id": "bathy-promethean"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "id": "amu-promethean"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "thio-promethean"
+        }
+      ]
+    },
+    "plutonian": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 3,
+          "id": "europan"
+        },
+        {
+          "min": 4,
+          "max": 7,
+          "id": "enceladusian"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "iapetean"
+        }
+      ]
+    },
+    "geocyclic": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 40,
+          "id": "arean"
+        },
+        {
+          "min": 41,
+          "max": 59,
+          "id": "utgardian"
+        },
+        {
+          "min": 60,
+          "max": 99,
+          "id": "titanian"
+        }
+      ]
+    },
+    "arean": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 4,
+          "id": "meso-arean"
+        },
+        {
+          "min": 5,
+          "max": 7,
+          "id": "eu-arean"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "arean-lacustric"
+        }
+      ]
+    },
+    "utgardian": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 4,
+          "id": "meso-utgardian"
+        },
+        {
+          "min": 5,
+          "max": 7,
+          "id": "eu-utgardian"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "utgard-lacustric"
+        }
+      ]
+    },
+    "titanian": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 3,
+          "id": "meso-titanian"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "id": "eu-titanian"
+        },
+        {
+          "min": 7,
+          "max": 10,
+          "id": "titan-lacustric"
+        }
+      ]
+    },
+    "terrestrial": {
+      "rank": "class",
+      "rows": [
+        {
+          "min": 0,
+          "max": 10,
+          "id": "protoactive"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "id": "epistellar"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "id": "telluric"
+        },
+        {
+          "min": 41,
+          "max": 60,
+          "id": "arid"
+        },
+        {
+          "min": 61,
+          "max": 80,
+          "id": "tectonic"
+        },
+        {
+          "min": 81,
+          "max": 99,
+          "id": "oceanic"
+        }
+      ]
+    },
+    "protoactive": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "protolithic"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "protocarbonian"
+        },
+        {
+          "min": 67,
+          "max": 99,
+          "id": "protogelidic"
+        }
+      ]
+    },
+    "epistellar": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 50,
+          "id": "janilithic"
+        },
+        {
+          "min": 51,
+          "max": 99,
+          "id": "vesperian"
+        }
+      ]
+    },
+    "vesperian": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 1,
+          "id": "jani-vesperian"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "id": "eu-vesperian"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "id": "bathy-vesperian"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "id": "chlori-vesperian"
+        }
+      ]
+    },
+    "telluric": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 50,
+          "id": "phosphorian"
+        },
+        {
+          "min": 51,
+          "max": 99,
+          "id": "cytherean"
+        }
+      ]
+    },
+    "arid": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "darwinian"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "saganian"
+        },
+        {
+          "min": 67,
+          "max": 99,
+          "id": "asimovian"
+        }
+      ]
+    },
+    "tectonic": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 40,
+          "id": "gaian"
+        },
+        {
+          "min": 41,
+          "max": 80,
+          "id": "amunian"
+        },
+        {
+          "min": 81,
+          "max": 99,
+          "id": "bathy-amunian"
+        }
+      ]
+    },
+    "gaian": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 1,
+          "id": "eo-gaian"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "id": "meso-gaian"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "id": "eu-gaian"
+        },
+        {
+          "min": 5,
+          "max": 5,
+          "id": "bathy-gaian"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "id": "chloritic-gaian"
+        },
+        {
+          "min": 7,
+          "max": 7,
+          "id": "amu-gaian"
+        },
+        {
+          "min": 8,
+          "max": 8,
+          "id": "thio-gaian"
+        },
+        {
+          "min": 9,
+          "max": 9,
+          "id": "gaian-gelidian"
+        },
+        {
+          "min": 10,
+          "max": 10,
+          "id": "post-gelidian"
+        }
+      ]
+    },
+    "eu-gaian": {
+      "rank": "division",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "id": "xeric-gaian"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "id": "campian-gaian"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "id": "paludial-gaian"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "id": "continental-gaian"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "pelagic-gaian"
+        }
+      ]
+    },
+    "amunian": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 3,
+          "id": "eo-amunian"
+        },
+        {
+          "min": 4,
+          "max": 7,
+          "id": "meso-amunian"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "eu-amunian"
+        }
+      ]
+    },
+    "oceanic": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "pelagic"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "nunnic"
+        },
+        {
+          "min": 67,
+          "max": 99,
+          "id": "teathic"
+        }
+      ]
+    },
+    "pelagic": {
+      "rank": "subtype",
+      "rows": [
+        {
+          "min": 1,
+          "max": 3,
+          "id": "eu-pelagic"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "id": "bathy-pelagic"
+        },
+        {
+          "min": 7,
+          "max": 10,
+          "id": "pelagic-gelidian"
+        }
+      ]
+    },
+    "helian": {
+      "rank": "class",
+      "rows": [
+        {
+          "min": 0,
+          "max": 33,
+          "id": "panthalassic"
+        },
+        {
+          "min": 34,
+          "max": 66,
+          "id": "nebulous"
+        },
+        {
+          "min": 67,
+          "max": 99,
+          "id": "geohelian"
+        }
+      ]
+    },
+    "nebulous": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 1,
+          "max": 5,
+          "id": "geo-nebulous"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "id": "cryo-nebulous"
+        }
+      ]
+    },
+    "geohelian": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 1,
+          "max": 2,
+          "id": "halcyonic"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "id": "hyperionic"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "id": "thetusean"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "id": "metusean"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "solarian"
+        }
+      ]
+    },
+    "jovian": {
+      "rank": "class",
+      "rows": [
+        {
+          "min": 0,
+          "max": 22,
+          "id": "dwarf-jovian"
+        },
+        {
+          "min": 23,
+          "max": 44,
+          "id": "meso-jovian"
+        },
+        {
+          "min": 45,
+          "max": 66,
+          "id": "super-jovian"
+        },
+        {
+          "min": 67,
+          "max": 88,
+          "id": "sub-jovian"
+        },
+        {
+          "min": 89,
+          "max": 99,
+          "id": "cthonian"
+        }
+      ]
+    },
+    "dwarf-jovian": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 1,
+          "max": 3,
+          "id": "osirian"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "id": "brammian"
+        },
+        {
+          "min": 6,
+          "max": 7,
+          "id": "khonsonian"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "saturnian"
+        }
+      ]
+    },
+    "meso-jovian": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 1,
+          "max": 5,
+          "id": "junic"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "id": "jovic"
+        }
+      ]
+    },
+    "super-jovian": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 1,
+          "max": 5,
+          "id": "super-junic"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "id": "super-jovic"
+        }
+      ]
+    },
+    "sub-jovian": {
+      "rank": "type",
+      "rows": [
+        {
+          "min": 1,
+          "max": 3,
+          "id": "sokarian"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "id": "poseidonic"
+        },
+        {
+          "min": 7,
+          "max": 10,
+          "id": "neptunian"
+        }
+      ]
+    },
+    "planemo": {
+      "rank": "class",
+      "rows": [
+        {
+          "min": 0,
+          "max": 20,
+          "id": "hauhetean"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "id": "nyxian"
+        },
+        {
+          "min": 41,
+          "max": 60,
+          "id": "stevensonian"
+        },
+        {
+          "min": 61,
+          "max": 80,
+          "id": "kauketean"
+        },
+        {
+          "min": 81,
+          "max": 99,
+          "id": "odyssian"
+        }
+      ]
+    }
+  },
+  "unrolledDescriptions": {
+    "promethean": ["eu-promethean"],
+    "tectonic": ["tartarian", "eu-tartarian"],
+    "geohelian": ["thean"]
+  }
+}

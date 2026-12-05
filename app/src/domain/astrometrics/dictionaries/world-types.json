@@ -1,0 +1,1590 @@
+{
+  "worlds": {
+    "acheronian": {
+      "name": {
+        "en": "Acheronian",
+        "pl": "Acheronowy"
+      },
+      "description": {
+        "en": "Stellar expansion boiled off the oceans and air, leaving a barren scorched terrestrial surface.",
+        "pl": "Rozszerzająca się gwiazda wygotowała oceany i pozbawiła planetę atmosfery. Pozostała jałowa, wypalona powierzchnia."
+      }
+    },
+    "asphodelian": {
+      "name": {
+        "en": "Asphodelian",
+        "pl": "Asfodelowy"
+      },
+      "description": {
+        "en": "An exposed Helian surface after expansion evaporated the atmosphere.",
+        "pl": "Odsłonięta powierzchnia świata heliańskiego, który utracił atmosferę w wyniku rozszerzania się gwiazdy."
+      }
+    },
+    "arid": {
+      "name": {
+        "en": "Arid",
+        "pl": "Sucha"
+      },
+      "description": {
+        "en": "A terrestrial world with limited surface liquid. Geology and a possible biosphere help keep it in balance.",
+        "pl": "Świat typu ziemskiego z niewielką ilością cieczy na powierzchni. Aktywność geologiczna i ewentualna biosfera pomagają utrzymać równowagę."
+      }
+    },
+    "cthonian": {
+      "name": {
+        "en": "Cthonian",
+        "pl": "Chtoniczna"
+      },
+      "description": {
+        "en": "The remnant of a Jovian planet after stellar expansion or prolonged intense heating removed its envelope.",
+        "pl": "Pozostałość po planecie jowiszowej, którą ekspansja gwiazdy lub długotrwałe intensywne ogrzewanie pozbawiły otoczki gazowej."
+      }
+    },
+    "geocyclic": {
+      "name": {
+        "en": "GeoCyclic",
+        "pl": "Geocykliczna"
+      },
+      "description": {
+        "en": "A dwarf with a long quiet build-up, a short wet interval, and a slow return to dry conditions.",
+        "pl": "Świat karłowaty o długiej spokojnej fazie, w której gromadzi się energia. Po niej następuje krótki okres wilgotny, a następnie powolny powrót do suchych warunków."
+      }
+    },
+    "geotidal": {
+      "name": {
+        "en": "GeoTidal",
+        "pl": "Geopływowa"
+      },
+      "description": {
+        "en": "Tidal flexing powers a geological cycle that can sustain surface liquid and a lasting atmosphere.",
+        "pl": "Siły pływowe napędzają cykl geologiczny, który może podtrzymać ciecz na powierzchni i trwałą atmosferę."
+      }
+    },
+    "hebean": {
+      "name": {
+        "en": "Hebean",
+        "pl": "Hebejski"
+      },
+      "description": {
+        "en": "An active tide-driven world with some stable regions. Large examples can hold air and surface liquid.",
+        "pl": "Aktywny świat napędzany siłami pływowymi, z obszarami stabilnej powierzchni. Większe ciała tego typu mogą utrzymać atmosferę i ciecz na powierzchni."
+      }
+    },
+    "helian": {
+      "name": {
+        "en": "Helian",
+        "pl": "Świat heliański"
+      },
+      "description": {
+        "en": "A medium-mass world able to retain helium. The guide groups common rocky and heavily compressed-envelope examples here.",
+        "pl": "Świat o pośredniej masie, zdolny zatrzymać hel. Broszura zalicza tu zarówno typowe światy skaliste, jak i światy o silnie sprężonej otoczce."
+      }
+    },
+    "janilithic": {
+      "name": {
+        "en": "JaniLithic",
+        "pl": "Skalisty typu Janusa"
+      },
+      "description": {
+        "en": "A dry, rocky and active planet permanently facing its star.",
+        "pl": "Sucha, skalista i aktywna planeta stale zwrócona tą samą stroną do gwiazdy."
+      }
+    },
+    "jovian": {
+      "name": {
+        "en": "Jovian",
+        "pl": "Świat jowiszowy"
+      },
+      "description": {
+        "en": "A giant with a compressed core and a hydrogen-helium envelope. The most massive radiate more energy than they intercept.",
+        "pl": "Olbrzym o sprężonym jądrze i otoczce wodorowo-helowej. Najmasywniejsze światy tego typu wypromieniowują więcej energii, niż otrzymują."
+      }
+    },
+    "meltball": {
+      "name": {
+        "en": "Meltball",
+        "pl": "Stopiona kula"
+      },
+      "description": {
+        "en": "An intense close approach or tidal flexing leaves a dwarf's surface wholly or partially molten.",
+        "pl": "Bardzo bliskie przejście przy gwieździe lub silne odkształcenia pływowe pozostawiają powierzchnię świata karłowatego częściowo lub całkowicie stopioną."
+      }
+    },
+    "oceanic": {
+      "name": {
+        "en": "Oceanic",
+        "pl": "Oceaniczna"
+      },
+      "description": {
+        "en": "Deep oceans cycle continuously, sustained by a dense greenhouse envelope or active tectonics.",
+        "pl": "Głębokie oceany pozostają w ciągłym obiegu dzięki gęstej atmosferze cieplarnianej lub aktywnej tektonice."
+      }
+    },
+    "panthalassic": {
+      "name": {
+        "en": "Panthalassic",
+        "pl": "Pantalasyczna"
+      },
+      "description": {
+        "en": "A water- and hydrogen-rich planet that stopped accreting before it became a gas giant.",
+        "pl": "Planeta bogata w wodę i wodór, która przestała przyrastać przed osiągnięciem masy gazowego olbrzyma."
+      }
+    },
+    "rockball": {
+      "name": {
+        "en": "Rockball",
+        "pl": "Skalna kula"
+      },
+      "description": {
+        "en": "A largely inactive dwarf whose terrain mostly dates from the period of formation.",
+        "pl": "W dużej mierze nieaktywny świat karłowaty, którego powierzchnia zachowała się głównie z okresu formowania."
+      }
+    },
+    "small-body": {
+      "name": {
+        "en": "Small body",
+        "pl": "Małe ciało"
+      },
+      "description": {
+        "en": "An asteroid or comet too small for its own gravity to round it. An asteroid belt is the collective form.",
+        "pl": "Asteroida lub kometa o zbyt słabej grawitacji, by nadać sobie zaokrąglony kształt. Skupiska małych ciał występują jako pasy asteroid."
+      }
+    },
+    "snowball": {
+      "name": {
+        "en": "Snowball",
+        "pl": "Lodowa kula"
+      },
+      "description": {
+        "en": "An ice-dominated dwarf ranging from inert and frozen to cryovolcanic with a subsurface ocean.",
+        "pl": "Świat karłowaty zdominowany przez lód. Może być zamarznięty i nieaktywny albo wykazywać kriowulkanizm i mieć ocean pod powierzchnią."
+      }
+    },
+    "stygian": {
+      "name": {
+        "en": "Stygian",
+        "pl": "Styksowy"
+      },
+      "description": {
+        "en": "A dwarf that survived the evolution of its star, leaving a stripped and melted surface.",
+        "pl": "Świat karłowaty, który przetrwał ewolucję gwiazdy z obnażoną i stopioną powierzchnią."
+      }
+    },
+    "tectonic": {
+      "name": {
+        "en": "Tectonic",
+        "pl": "Tektoniczna"
+      },
+      "description": {
+        "en": "Active plates, extensive surface liquid, and long-lived air can favor diverse biospheres.",
+        "pl": "Aktywna tektonika płyt, rozległe zbiorniki cieczy i trwała atmosfera mogą sprzyjać różnorodnym biosferom."
+      }
+    },
+    "telluric": {
+      "name": {
+        "en": "Telluric",
+        "pl": "Telluryczna"
+      },
+      "description": {
+        "en": "Without a continuing water cycle, geological outgassing supports a dense runaway greenhouse.",
+        "pl": "Bez trwałego obiegu wody gazy uwalniane z wnętrza tworzą gęstą atmosferę, w której rozwija się niekontrolowany efekt cieplarniany."
+      }
+    },
+    "vesperian": {
+      "name": {
+        "en": "Vesperian",
+        "pl": "Wesperiański"
+      },
+      "description": {
+        "en": "A world locked to its star with a climate that can still maintain surface liquid and life.",
+        "pl": "Świat stale zwrócony tą samą stroną do gwiazdy, o klimacie pozwalającym utrzymać ciecz na powierzchni i życie."
+      }
+    }
+  },
+  "taxonomy": {
+    "acheronian": {
+      "group": "terrestrial",
+      "class": "telluric",
+      "categoryAsType": true
+    },
+    "asphodelian": {
+      "group": "helian",
+      "class": "geohelian",
+      "categoryAsType": true
+    },
+    "arid": {
+      "group": "terrestrial",
+      "class": "arid"
+    },
+    "cthonian": {
+      "group": "jovian",
+      "class": "cthonian"
+    },
+    "geocyclic": {
+      "group": "dwarf-terrestrial",
+      "class": "geocyclic"
+    },
+    "geotidal": {
+      "group": "dwarf-terrestrial",
+      "class": "geotidal"
+    },
+    "hebean": {
+      "group": "dwarf-terrestrial",
+      "class": "geotidal",
+      "categoryAsType": true
+    },
+    "helian": {
+      "group": "helian"
+    },
+    "janilithic": {
+      "group": "terrestrial",
+      "class": "epistellar",
+      "categoryAsType": true
+    },
+    "jovian": {
+      "group": "jovian",
+      "classWithChemistry": "dwarf-jovian"
+    },
+    "meltball": {
+      "group": "dwarf-terrestrial"
+    },
+    "oceanic": {
+      "group": "terrestrial",
+      "class": "oceanic"
+    },
+    "panthalassic": {
+      "group": "helian",
+      "class": "panthalassic"
+    },
+    "rockball": {
+      "group": "dwarf-terrestrial",
+      "class": "geopassive"
+    },
+    "small-body": {
+      "group": "small-body"
+    },
+    "snowball": {
+      "group": "dwarf-terrestrial"
+    },
+    "stygian": {
+      "group": "dwarf-terrestrial",
+      "class": "geopassive",
+      "categoryAsType": true
+    },
+    "tectonic": {
+      "group": "terrestrial",
+      "class": "tectonic",
+      "parentTypes": {
+        "thio-gaian": "gaian",
+        "chloritic-gaian": "gaian"
+      }
+    },
+    "telluric": {
+      "group": "terrestrial",
+      "class": "telluric"
+    },
+    "vesperian": {
+      "group": "terrestrial",
+      "class": "epistellar",
+      "categoryAsType": true
+    }
+  },
+  "worldRoll": {
+    "dwarf": {
+      "epistellar": [
+        {
+          "min": 1,
+          "max": 5,
+          "id": "rockball"
+        },
+        {
+          "min": 6,
+          "max": 9,
+          "id": "meltball"
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "id": "dwarf-epistellar"
+        }
+      ],
+      "inner": [
+        {
+          "min": 1,
+          "max": 7,
+          "id": "rockball"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "geocyclic"
+        },
+        {
+          "min": 11,
+          "max": 11,
+          "id": "meltball"
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "id": "dwarf-inner"
+        }
+      ],
+      "outer": [
+        {
+          "min": 1,
+          "max": 7,
+          "id": "snowball"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "rockball"
+        },
+        {
+          "min": 11,
+          "max": 11,
+          "id": "meltball"
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "id": "dwarf-outer"
+        }
+      ]
+    },
+    "terrestrial": {
+      "epistellar": [
+        {
+          "min": 1,
+          "max": 6,
+          "id": "janilithic"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "id": "vesperian"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "telluric"
+        }
+      ],
+      "inner": [
+        {
+          "min": 1,
+          "max": 4,
+          "id": "telluric"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "id": "arid"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "id": "oceanic"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "tectonic"
+        }
+      ],
+      "outer": [
+        {
+          "min": 1,
+          "max": 7,
+          "id": "arid"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "tectonic"
+        },
+        {
+          "min": 11,
+          "max": 12,
+          "id": "oceanic"
+        }
+      ]
+    },
+    "helian": {
+      "epistellar": [
+        {
+          "min": 1,
+          "max": 8,
+          "id": "helian"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "asphodelian"
+        }
+      ],
+      "inner": [
+        {
+          "min": 1,
+          "max": 7,
+          "id": "helian"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "id": "panthalassic"
+        }
+      ],
+      "outer": [
+        {
+          "min": 1,
+          "max": 1,
+          "id": "helian"
+        }
+      ]
+    },
+    "jovian": {
+      "epistellar": [
+        {
+          "min": 1,
+          "max": 8,
+          "id": "jovian"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "id": "cthonian"
+        }
+      ],
+      "inner": [
+        {
+          "min": 1,
+          "max": 1,
+          "id": "jovian"
+        }
+      ],
+      "outer": [
+        {
+          "min": 1,
+          "max": 1,
+          "id": "jovian"
+        }
+      ]
+    }
+  },
+  "worldSubtables": {
+    "dwarf-epistellar": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "hebean"
+      },
+      {
+        "min": 6,
+        "max": 10,
+        "id": "geotidal"
+      }
+    ],
+    "dwarf-inner": [
+      {
+        "min": 1,
+        "max": 7,
+        "id": "hebean"
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "id": "geotidal"
+      }
+    ],
+    "dwarf-outer": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "hebean"
+      },
+      {
+        "min": 6,
+        "max": 8,
+        "id": "geocyclic"
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "id": "geotidal"
+      }
+    ]
+  },
+  "chemistry": {
+    "water": {
+      "name": {
+        "en": "Water",
+        "pl": "Woda"
+      },
+      "description": {
+        "en": "Water is the main solvent or environmental liquid in this result.",
+        "pl": "Woda pełni rolę głównego rozpuszczalnika lub głównej cieczy w środowisku."
+      }
+    },
+    "ammonia": {
+      "name": {
+        "en": "Ammonia",
+        "pl": "Amoniak"
+      },
+      "description": {
+        "en": "Ammonia is central to the liquid cycle and potential native life.",
+        "pl": "Amoniak odgrywa główną rolę w obiegu cieczy i w biochemii ewentualnych miejscowych organizmów."
+      }
+    },
+    "methane": {
+      "name": {
+        "en": "Methane",
+        "pl": "Metan"
+      },
+      "description": {
+        "en": "The cold environment supports liquid methane and may support methane-based life.",
+        "pl": "Zimne środowisko pozwala na występowanie ciekłego metanu, a być może także życia opartego na metanie."
+      }
+    },
+    "sulfur": {
+      "name": {
+        "en": "Sulfur",
+        "pl": "Siarka"
+      },
+      "description": {
+        "en": "Sulfur compounds shape this chemistry and possible biological cycles.",
+        "pl": "Związki siarki kształtują chemię środowiska i mogą uczestniczyć w cyklach biologicznych."
+      }
+    },
+    "chlorine": {
+      "name": {
+        "en": "Chlorine",
+        "pl": "Chlor"
+      },
+      "description": {
+        "en": "Chlorine compounds play a central role in the environment or its biosphere.",
+        "pl": "Związki chloru odgrywają główną rolę w środowisku lub w jego biosferze."
+      }
+    }
+  },
+  "chemistryRoll": {
+    "arid": [
+      {
+        "min": 1,
+        "max": 6,
+        "id": "water",
+        "ageModifier": 0,
+        "variants": ["darwinian"]
+      },
+      {
+        "min": 7,
+        "max": 8,
+        "id": "ammonia",
+        "ageModifier": 1,
+        "variants": ["saganian"]
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "id": "methane",
+        "ageModifier": 3,
+        "variants": ["asimovian"]
+      }
+    ],
+    "geocyclic": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "water",
+        "ageModifier": 0,
+        "variants": ["arean"]
+      },
+      {
+        "min": 6,
+        "max": 7,
+        "id": "ammonia",
+        "ageModifier": 1,
+        "variants": ["utgardian"]
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "id": "methane",
+        "ageModifier": 3,
+        "variants": ["titanian"]
+      }
+    ],
+    "geotidal": [
+      {
+        "min": 1,
+        "max": 6,
+        "id": "water",
+        "ageModifier": 0,
+        "variants": ["promethean"]
+      },
+      {
+        "min": 7,
+        "max": 10,
+        "id": "ammonia",
+        "ageModifier": 1,
+        "variants": ["burian"]
+      },
+      {
+        "min": 11,
+        "max": 12,
+        "id": "methane",
+        "ageModifier": 3,
+        "variants": ["atlan"]
+      }
+    ],
+    "jovian": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "water",
+        "ageModifier": 0,
+        "variants": ["brammian"]
+      },
+      {
+        "min": 6,
+        "max": 7,
+        "id": "ammonia",
+        "ageModifier": 0,
+        "variants": ["khonsonian"]
+      }
+    ],
+    "oceanic": [
+      {
+        "min": 1,
+        "max": 9,
+        "id": "water",
+        "ageModifier": 0,
+        "variants": ["pelagic", "bathy-gaian"]
+      },
+      {
+        "min": 10,
+        "max": 11,
+        "id": "ammonia",
+        "ageModifier": 1,
+        "variants": ["nunnic", "bathy-amunian"]
+      },
+      {
+        "min": 12,
+        "max": 14,
+        "id": "methane",
+        "ageModifier": 3,
+        "variants": ["teathic"]
+      }
+    ],
+    "panthalassic": [
+      {
+        "min": 1,
+        "max": 10,
+        "id": "secondary",
+        "ageModifier": 0
+      },
+      {
+        "min": 11,
+        "max": 13,
+        "id": "methane",
+        "ageModifier": 1
+      },
+      {
+        "min": 14,
+        "max": 15,
+        "id": "methane",
+        "ageModifier": 3
+      }
+    ],
+    "panthalassicSecondary": [
+      {
+        "min": 1,
+        "max": 7,
+        "id": "water",
+        "ageModifier": 0
+      },
+      {
+        "min": 8,
+        "max": 9,
+        "id": "sulfur",
+        "ageModifier": 0
+      },
+      {
+        "min": 10,
+        "max": 10,
+        "id": "chlorine",
+        "ageModifier": 0
+      }
+    ],
+    "snowball": [
+      {
+        "min": 1,
+        "max": 10,
+        "id": "water",
+        "ageModifier": 0
+      },
+      {
+        "min": 11,
+        "max": 13,
+        "id": "ammonia",
+        "ageModifier": 1
+      },
+      {
+        "min": 14,
+        "max": 15,
+        "id": "methane",
+        "ageModifier": 3
+      }
+    ],
+    "tectonic": [
+      {
+        "min": 1,
+        "max": 9,
+        "id": "secondary",
+        "ageModifier": 0
+      },
+      {
+        "min": 10,
+        "max": 13,
+        "id": "ammonia",
+        "ageModifier": 1,
+        "variants": ["amunian"]
+      },
+      {
+        "min": 14,
+        "max": 15,
+        "id": "methane",
+        "ageModifier": 3,
+        "variants": ["tartarian"]
+      }
+    ],
+    "tectonicSecondary": [
+      {
+        "min": 3,
+        "max": 8,
+        "id": "water",
+        "ageModifier": 0,
+        "variants": ["gaian"]
+      },
+      {
+        "min": 9,
+        "max": 11,
+        "id": "sulfur",
+        "ageModifier": 0,
+        "variants": ["thio-gaian"]
+      },
+      {
+        "min": 12,
+        "max": 12,
+        "id": "chlorine",
+        "ageModifier": 0,
+        "variants": ["chloritic-gaian"]
+      }
+    ],
+    "vesperian": [
+      {
+        "min": 1,
+        "max": 9,
+        "id": "water",
+        "ageModifier": 0
+      },
+      {
+        "min": 10,
+        "max": 10,
+        "id": "chlorine",
+        "ageModifier": 3
+      }
+    ]
+  },
+  "traitRoll": {
+    "geocyclic-atmosphere": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "1"
+      },
+      {
+        "min": 6,
+        "max": 10,
+        "id": "A"
+      }
+    ],
+    "janilithic-atmosphere": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "1"
+      },
+      {
+        "min": 6,
+        "max": 10,
+        "id": "A"
+      }
+    ],
+    "jovian-life": [
+      {
+        "min": 1,
+        "max": 8,
+        "id": "no-life"
+      },
+      {
+        "min": 9,
+        "max": 13,
+        "id": "possible-life"
+      }
+    ],
+    "helian-hydrosphere": [
+      {
+        "min": 1,
+        "max": 4,
+        "id": "0"
+      },
+      {
+        "min": 5,
+        "max": 7,
+        "id": "variable"
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "id": "X"
+      }
+    ],
+    "oceanic-atmosphere": [
+      {
+        "min": 1,
+        "max": 2,
+        "id": "1"
+      },
+      {
+        "min": 3,
+        "max": 7,
+        "id": "A"
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "id": "C"
+      }
+    ],
+    "snowball-atmosphere": [
+      {
+        "min": 1,
+        "max": 6,
+        "id": "0"
+      },
+      {
+        "min": 7,
+        "max": 10,
+        "id": "1"
+      }
+    ],
+    "snowball-hydrosphere": [
+      {
+        "min": 1,
+        "max": 6,
+        "id": "frozen"
+      },
+      {
+        "min": 7,
+        "max": 10,
+        "id": "subsurface"
+      }
+    ],
+    "telluric-hydrosphere": [
+      {
+        "min": 1,
+        "max": 6,
+        "id": "0"
+      },
+      {
+        "min": 7,
+        "max": 10,
+        "id": "F"
+      }
+    ]
+  },
+  "traitOutcomes": {
+    "no-life": {
+      "name": {
+        "en": "No life",
+        "pl": "Brak życia"
+      },
+      "description": {
+        "en": "The initial viability roll rules out a native biosphere.",
+        "pl": "Wstępny rzut na zdolność podtrzymania życia wyklucza miejscową biosferę."
+      }
+    },
+    "possible-life": {
+      "name": {
+        "en": "Possible life",
+        "pl": "Możliwe życie"
+      },
+      "description": {
+        "en": "The viability roll permits a follow-up check against the system's age.",
+        "pl": "Rzut na zdolność podtrzymania życia pozwala wykonać kolejny test uwzględniający wiek układu."
+      }
+    },
+    "variable": {
+      "name": {
+        "en": "Variable surface liquid",
+        "pl": "Zmienna ilość cieczy na powierzchni"
+      },
+      "description": {
+        "en": "Roll again for the amount of surface liquid.",
+        "pl": "Wykonaj kolejny rzut, by określić ilość cieczy na powierzchni."
+      }
+    },
+    "frozen": {
+      "name": {
+        "en": "Entirely frozen",
+        "pl": "Całkowicie zamarznięta"
+      },
+      "description": {
+        "en": "The frozen inventory covers the surface, and the roll does not give a liquid subsurface ocean.",
+        "pl": "Zamarznięta ciecz pokrywa powierzchnię. Rzut nie daje ciekłego oceanu pod powierzchnią."
+      }
+    },
+    "subsurface": {
+      "name": {
+        "en": "Subsurface oceans",
+        "pl": "Oceany pod powierzchnią"
+      },
+      "description": {
+        "en": "A liquid reservoir lies below the ice. Roll for the coverage code.",
+        "pl": "Pod lodem jest zbiornik cieczy. Rzut określa kod pokrycia."
+      }
+    }
+  },
+  "traits": {
+    "size": {
+      "0": {
+        "name": {
+          "en": "Small body",
+          "pl": "Małe ciało"
+        },
+        "description": {
+          "en": "At most about 800 km across and negligible surface gravity.",
+          "pl": "Średnica nie przekracza około 800 km, a grawitacja powierzchniowa jest pomijalna."
+        }
+      },
+      "1": {
+        "name": {
+          "en": "1,600 km",
+          "pl": "1600 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.05 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,05 g."
+        }
+      },
+      "2": {
+        "name": {
+          "en": "3,200 km",
+          "pl": "3200 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.15 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,15 g."
+        }
+      },
+      "3": {
+        "name": {
+          "en": "4,800 km",
+          "pl": "4800 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.25 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,25 g."
+        }
+      },
+      "4": {
+        "name": {
+          "en": "6,400 km",
+          "pl": "6400 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.35 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,35 g."
+        }
+      },
+      "5": {
+        "name": {
+          "en": "8,000 km",
+          "pl": "8000 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.45 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,45 g."
+        }
+      },
+      "6": {
+        "name": {
+          "en": "9,600 km",
+          "pl": "9600 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.70 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,70 g."
+        }
+      },
+      "7": {
+        "name": {
+          "en": "11,200 km",
+          "pl": "11 200 km"
+        },
+        "description": {
+          "en": "Typical gravity is 0.90 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 0,90 g."
+        }
+      },
+      "8": {
+        "name": {
+          "en": "12,800 km",
+          "pl": "12 800 km"
+        },
+        "description": {
+          "en": "Typical gravity is 1.0 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa jest równa ziemskiej (1 g)."
+        }
+      },
+      "9": {
+        "name": {
+          "en": "14,400 km",
+          "pl": "14 400 km"
+        },
+        "description": {
+          "en": "Typical gravity is 1.25 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi 1,25 g."
+        }
+      },
+      "10": {
+        "name": {
+          "en": "At least 16,000 km",
+          "pl": "Co najmniej 16 000 km"
+        },
+        "description": {
+          "en": "Typical gravity is at least 1.4 Earth gravity.",
+          "pl": "Typowa grawitacja powierzchniowa wynosi co najmniej 1,4 g."
+        }
+      },
+      "11": {
+        "name": {
+          "en": "Helian size",
+          "pl": "Rozmiar heliański"
+        },
+        "description": {
+          "en": "The first of the guide’s four Helian size codes.",
+          "pl": "Pierwszy z czterech kodów rozmiaru światów heliańskich w broszurze."
+        }
+      },
+      "12": {
+        "name": {
+          "en": "Helian size",
+          "pl": "Rozmiar heliański"
+        },
+        "description": {
+          "en": "The second of the guide’s four Helian size codes.",
+          "pl": "Drugi z czterech kodów rozmiaru światów heliańskich w broszurze."
+        }
+      },
+      "13": {
+        "name": {
+          "en": "Helian size",
+          "pl": "Rozmiar heliański"
+        },
+        "description": {
+          "en": "The third of the guide’s four Helian size codes.",
+          "pl": "Trzeci z czterech kodów rozmiaru światów heliańskich w broszurze."
+        }
+      },
+      "14": {
+        "name": {
+          "en": "Helian size",
+          "pl": "Rozmiar heliański"
+        },
+        "description": {
+          "en": "The fourth of the guide’s four Helian size codes.",
+          "pl": "Czwarty z czterech kodów rozmiaru światów heliańskich w broszurze."
+        }
+      },
+      "15": {
+        "name": {
+          "en": "Jovian size",
+          "pl": "Rozmiar jowiszowy"
+        },
+        "description": {
+          "en": "The guide’s size class for a gas giant.",
+          "pl": "Klasa rozmiaru gazowego olbrzyma w broszurze."
+        }
+      },
+      "Y": {
+        "name": {
+          "en": "Asteroid belt",
+          "pl": "Pas asteroid"
+        },
+        "description": {
+          "en": "A collection of small objects; the size code does not describe a single body.",
+          "pl": "Skupisko małych obiektów. Kod rozmiaru odnosi się do całego pasa."
+        }
+      },
+      "G": {
+        "name": {
+          "en": "Giant size",
+          "pl": "Rozmiar olbrzyma"
+        },
+        "description": {
+          "en": "The trait sheet’s shorthand for a gas-giant-sized body, corresponding to size 15.",
+          "pl": "Skrót z tabeli cech dla ciał wielkości gazowego olbrzyma, odpowiadający rozmiarowi 15."
+        }
+      }
+    },
+    "atmosphere": {
+      "0": {
+        "name": {
+          "en": "Vacuum",
+          "pl": "Próżnia"
+        },
+        "description": {
+          "en": "The surface has no substantial atmosphere.",
+          "pl": "Przy powierzchni nie ma atmosfery o istotnej gęstości."
+        }
+      },
+      "1": {
+        "name": {
+          "en": "Trace",
+          "pl": "Śladowa"
+        },
+        "description": {
+          "en": "A very small amount of gas surrounds the body.",
+          "pl": "Ciało otacza bardzo mała ilość gazu."
+        }
+      },
+      "2": {
+        "name": {
+          "en": "Very thin, tainted",
+          "pl": "Bardzo rozrzedzona, zanieczyszczona"
+        },
+        "description": {
+          "en": "Low pressure and harmful impurities prevent ordinary breathing.",
+          "pl": "Niskie ciśnienie i szkodliwe domieszki uniemożliwiają zwykłe oddychanie."
+        }
+      },
+      "3": {
+        "name": {
+          "en": "Very thin, breathable",
+          "pl": "Bardzo rozrzedzona, zdatna do oddychania"
+        },
+        "description": {
+          "en": "The air is breathable under the guide's classification, but very low in pressure.",
+          "pl": "Według klasyfikacji broszury powietrze nadaje się do oddychania mimo bardzo niskiego ciśnienia."
+        }
+      },
+      "4": {
+        "name": {
+          "en": "Thin, tainted",
+          "pl": "Rozrzedzona, zanieczyszczona"
+        },
+        "description": {
+          "en": "A low-pressure atmosphere has harmful constituents.",
+          "pl": "Atmosfera o niskim ciśnieniu zawiera szkodliwe składniki."
+        }
+      },
+      "5": {
+        "name": {
+          "en": "Thin, breathable",
+          "pl": "Rozrzedzona, zdatna do oddychania"
+        },
+        "description": {
+          "en": "The atmosphere is breathable but less dense than Earth's.",
+          "pl": "Atmosfera nadaje się do oddychania i jest rzadsza od ziemskiej."
+        }
+      },
+      "6": {
+        "name": {
+          "en": "Standard, breathable",
+          "pl": "Standardowa, zdatna do oddychania"
+        },
+        "description": {
+          "en": "An atmosphere of ordinary pressure suitable for breathing.",
+          "pl": "Atmosfera o zwykłym ciśnieniu, nadająca się do oddychania."
+        }
+      },
+      "7": {
+        "name": {
+          "en": "Standard, tainted",
+          "pl": "Standardowa, zanieczyszczona"
+        },
+        "description": {
+          "en": "Ordinary pressure with harmful impurities.",
+          "pl": "Atmosfera o zwykłym ciśnieniu ze szkodliwymi domieszkami."
+        }
+      },
+      "8": {
+        "name": {
+          "en": "Dense, breathable",
+          "pl": "Gęsta, zdatna do oddychania"
+        },
+        "description": {
+          "en": "Breathable air at elevated pressure.",
+          "pl": "Powietrze nadaje się do oddychania mimo podwyższonego ciśnienia."
+        }
+      },
+      "9": {
+        "name": {
+          "en": "Dense, tainted",
+          "pl": "Gęsta, zanieczyszczona"
+        },
+        "description": {
+          "en": "High-pressure air with harmful components.",
+          "pl": "Powietrze pod wysokim ciśnieniem zawiera szkodliwe składniki."
+        }
+      },
+      "A": {
+        "name": {
+          "en": "Exotic",
+          "pl": "Egzotyczna"
+        },
+        "description": {
+          "en": "The mixture differs from air that an ordinary oxygen breather can use.",
+          "pl": "Mieszanina gazów ma skład odmienny od atmosfery odpowiedniej dla organizmów oddychających tlenem."
+        }
+      },
+      "B": {
+        "name": {
+          "en": "Corrosive",
+          "pl": "Żrąca"
+        },
+        "description": {
+          "en": "Active chemistry can damage exposed material and biological tissue.",
+          "pl": "Aktywne chemicznie składniki mogą niszczyć nieosłonięte materiały i uszkadzać tkanki."
+        }
+      },
+      "C": {
+        "name": {
+          "en": "Insidious",
+          "pl": "Podstępna"
+        },
+        "description": {
+          "en": "The environment causes severe, potentially persistent atmospheric exposure hazards.",
+          "pl": "Kontakt z atmosferą wiąże się z poważnymi zagrożeniami, których skutki mogą się długo utrzymywać."
+        }
+      },
+      "D": {
+        "name": {
+          "en": "Very high density",
+          "pl": "Bardzo gęsta"
+        },
+        "description": {
+          "en": "An atmosphere considerably denser than the ordinary high-pressure category.",
+          "pl": "Atmosfera znacznie gęstsza niż w zwykłej kategorii wysokiego ciśnienia."
+        }
+      },
+      "G": {
+        "name": {
+          "en": "Gas giant envelope",
+          "pl": "Otoczka gazowego olbrzyma"
+        },
+        "description": {
+          "en": "The deep gaseous exterior of a giant planet.",
+          "pl": "Gruba zewnętrzna warstwa gazowa planety olbrzyma."
+        }
+      }
+    },
+    "hydrosphere": {
+      "0": {
+        "name": {
+          "en": "Trace",
+          "pl": "Śladowa"
+        },
+        "description": {
+          "en": "Up to 5% coverage by surface liquid or ice.",
+          "pl": "Ciecz lub lód pokrywa do 5% powierzchni."
+        }
+      },
+      "1": {
+        "name": {
+          "en": "Dry or tiny ice caps",
+          "pl": "Sucha lub z niewielkimi czapami lodowymi"
+        },
+        "description": {
+          "en": "Up to 15% coverage.",
+          "pl": "Pokrycie do 15% powierzchni."
+        }
+      },
+      "2": {
+        "name": {
+          "en": "Small seas or ice caps",
+          "pl": "Małe morza lub czapy lodowe"
+        },
+        "description": {
+          "en": "Up to 25% coverage.",
+          "pl": "Pokrycie do 25% powierzchni."
+        }
+      },
+      "3": {
+        "name": {
+          "en": "Small oceans or extensive ice caps",
+          "pl": "Małe oceany lub rozległe czapy lodowe"
+        },
+        "description": {
+          "en": "Up to 35% coverage.",
+          "pl": "Pokrycie do 35% powierzchni."
+        }
+      },
+      "4": {
+        "name": {
+          "en": "Wet",
+          "pl": "Wilgotna"
+        },
+        "description": {
+          "en": "Up to 45% coverage.",
+          "pl": "Pokrycie do 45% powierzchni."
+        }
+      },
+      "5": {
+        "name": {
+          "en": "Large oceans",
+          "pl": "Duże oceany"
+        },
+        "description": {
+          "en": "Up to 55% coverage.",
+          "pl": "Pokrycie do 55% powierzchni."
+        }
+      },
+      "6": {
+        "name": {
+          "en": "Broad oceans",
+          "pl": "Rozległe oceany"
+        },
+        "description": {
+          "en": "Up to 65% coverage.",
+          "pl": "Pokrycie do 65% powierzchni."
+        }
+      },
+      "7": {
+        "name": {
+          "en": "Earthlike coverage",
+          "pl": "Pokrycie podobne do ziemskiego"
+        },
+        "description": {
+          "en": "Up to 75% coverage.",
+          "pl": "Pokrycie do 75% powierzchni."
+        }
+      },
+      "8": {
+        "name": {
+          "en": "Water world",
+          "pl": "Świat wodny"
+        },
+        "description": {
+          "en": "Up to 85% coverage.",
+          "pl": "Pokrycie do 85% powierzchni."
+        }
+      },
+      "9": {
+        "name": {
+          "en": "Few or no continents",
+          "pl": "Nieliczne kontynenty lub ich brak"
+        },
+        "description": {
+          "en": "Up to 95% coverage.",
+          "pl": "Pokrycie do 95% powierzchni."
+        }
+      },
+      "10": {
+        "name": {
+          "en": "Global coverage",
+          "pl": "Pokrycie globalne"
+        },
+        "description": {
+          "en": "Up to 100% coverage.",
+          "pl": "Pokrycie do 100% powierzchni."
+        }
+      },
+      "11": {
+        "name": {
+          "en": "Deep oceans",
+          "pl": "Głębokie oceany"
+        },
+        "description": {
+          "en": "Exceptionally deep or dense oceans. The Snowball trait can use this code for an entirely frozen inventory.",
+          "pl": "Wyjątkowo głębokie lub gęste oceany. W tabeli cech lodowej kuli kod może oznaczać całkowicie zamarznięte zasoby cieczy."
+        }
+      },
+      "X": {
+        "name": {
+          "en": "Molten surface",
+          "pl": "Stopiona powierzchnia"
+        },
+        "description": {
+          "en": "Intense volcanism leaves significant molten terrain.",
+          "pl": "Intensywny wulkanizm pozostawia rozległe obszary stopionej powierzchni."
+        }
+      },
+      "G": {
+        "name": {
+          "en": "Giant planet core",
+          "pl": "Jądro planety olbrzyma"
+        },
+        "description": {
+          "en": "The hydrosphere shorthand used for the compressed interior of a giant.",
+          "pl": "Skrót używany w tabeli hydrosfery dla sprężonego wnętrza olbrzyma."
+        }
+      },
+      "F": {
+        "name": {
+          "en": "Telluric code F",
+          "pl": "Kod telluryczny F"
+        },
+        "description": {
+          "en": "The Telluric trait table gives this code without a matching definition in the hydrosphere key.",
+          "pl": "Tabela cech typu tellurycznego podaje ten kod bez odpowiadającej mu definicji w wykazie hydrosfer."
+        }
+      }
+    },
+    "biosphere": {
+      "0": {
+        "name": {
+          "en": "Sterile",
+          "pl": "Jałowa"
+        },
+        "description": {
+          "en": "No native biosphere is present.",
+          "pl": "Brak miejscowej biosfery."
+        }
+      },
+      "1": {
+        "name": {
+          "en": "Biochemical precursors",
+          "pl": "Prekursory biochemiczne"
+        },
+        "description": {
+          "en": "Amino acids or analogous building blocks exist.",
+          "pl": "Występują aminokwasy lub związki pełniące podobną rolę budulcową."
+        }
+      },
+      "2": {
+        "name": {
+          "en": "Single-cell life",
+          "pl": "Życie jednokomórkowe"
+        },
+        "description": {
+          "en": "Simple single-celled organisms are present.",
+          "pl": "Występują proste organizmy jednokomórkowe."
+        }
+      },
+      "3": {
+        "name": {
+          "en": "Primary producers",
+          "pl": "Producenci pierwotni"
+        },
+        "description": {
+          "en": "Organisms are creating or altering the atmosphere.",
+          "pl": "Organizmy tworzą atmosferę lub zmieniają jej skład."
+        }
+      },
+      "4": {
+        "name": {
+          "en": "Multicellular life",
+          "pl": "Życie wielokomórkowe"
+        },
+        "description": {
+          "en": "Multicellular organisms have evolved.",
+          "pl": "Wyewoluowały organizmy wielokomórkowe."
+        }
+      },
+      "5": {
+        "name": {
+          "en": "Complex single-cell life",
+          "pl": "Złożone życie jednokomórkowe"
+        },
+        "description": {
+          "en": "Organisms with nucleated cells or an equivalent have appeared.",
+          "pl": "Pojawiły się organizmy z jądrem komórkowym lub jego odpowiednikiem."
+        }
+      },
+      "6": {
+        "name": {
+          "en": "Microscopic complex multicellular life",
+          "pl": "Mikroskopijne złożone życie wielokomórkowe"
+        },
+        "description": {
+          "en": "Sophisticated multicellular organisms are present at microscopic scales.",
+          "pl": "Występują złożone organizmy wielokomórkowe o mikroskopijnych rozmiarach."
+        }
+      },
+      "7": {
+        "name": {
+          "en": "Small macroscopic life",
+          "pl": "Drobne życie makroskopowe"
+        },
+        "description": {
+          "en": "Life is visible without magnification, but small.",
+          "pl": "Występują małe organizmy dostrzegalne gołym okiem."
+        }
+      },
+      "8": {
+        "name": {
+          "en": "Large macroscopic life",
+          "pl": "Duże życie makroskopowe"
+        },
+        "description": {
+          "en": "Large native organisms populate the environment.",
+          "pl": "Środowisko zasiedlają duże miejscowe organizmy."
+        }
+      },
+      "9": {
+        "name": {
+          "en": "Simple global ecology",
+          "pl": "Prosty ekosystem planetarny"
+        },
+        "description": {
+          "en": "Life has spread across the planet, including land as well as oceans where applicable.",
+          "pl": "Życie rozprzestrzeniło się na całej planecie, także na lądach i w oceanach, jeśli występują."
+        }
+      },
+      "10": {
+        "name": {
+          "en": "Complex global ecology",
+          "pl": "Złożony ekosystem planetarny"
+        },
+        "description": {
+          "en": "Organisms interact in a richly developed planetary ecosystem.",
+          "pl": "Organizmy tworzą sieć zależności w rozwiniętym ekosystemie obejmującym całą planetę."
+        }
+      },
+      "11": {
+        "name": {
+          "en": "Proto-sapience",
+          "pl": "Zaczątki rozumności"
+        },
+        "description": {
+          "en": "Some organisms show the early cognitive traits of sapience.",
+          "pl": "Część organizmów wykazuje pierwsze zdolności poznawcze charakterystyczne dla istot rozumnych."
+        }
+      },
+      "12": {
+        "name": {
+          "en": "Sapience",
+          "pl": "Rozumność"
+        },
+        "description": {
+          "en": "Fully sapient native life is present.",
+          "pl": "Na planecie występują rodzime istoty w pełni rozumne."
+        }
+      },
+      "13": {
+        "name": {
+          "en": "Trans-sapience",
+          "pl": "Ponadrozumność"
+        },
+        "description": {
+          "en": "Native sapience reaches the advanced level envisioned by the guide's setting.",
+          "pl": "Rodzime istoty osiągnęły zaawansowany poziom rozumności przewidziany w realiach broszury."
+        }
+      }
+    }
+  }
+}

@@ -55,7 +55,7 @@ describe('SitemapService', () => {
     await expect(service.createXml()).resolves.toBe(
       [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        '<urlset xmlns="http://www.sitemaps.org/types/sitemap/0.9">',
         '  <url><loc>https://forseti.pl/pages/en/index.html</loc></url>',
         '  <url><loc>https://forseti.pl/pages/pl/index.html</loc></url>',
         '</urlset>',

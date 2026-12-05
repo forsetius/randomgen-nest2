@@ -5,6 +5,7 @@ import { SecurityModule } from '@forsetius/glitnir-security';
 import { ValidationModule } from '@forsetius/glitnir-validation';
 import { AppController } from './AppController';
 import { AppService } from './services/AppService';
+import { AstrometricsModule } from '../domain/astrometrics/AstrometricsModule';
 import { TechnobabbleModule } from '../domain/technobabble/TechnobabbleModule';
 import { CmsModule } from '../cms/CmsModule';
 import { SeoModule } from '../seo/SeoModule';
@@ -18,6 +19,7 @@ import { configBindings } from './ConfigBindings';
     SecurityModule,
     CmsModule,
     SeoModule,
+    AstrometricsModule,
     TechnobabbleModule,
   ],
   controllers: [AppController],

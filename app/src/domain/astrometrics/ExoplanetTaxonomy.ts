@@ -1,0 +1,68 @@
+import type { Lang } from '../../shared/types/Lang';
+import type { DiceSession } from './AstrometricsDice';
+import exoplanets from './dictionaries/exoplanets.json';
+import { describeEntry, drawRow, type TableRow } from './RollTable';
+
+interface ClassificationTable {
+  readonly rank: string;
+  readonly rows: readonly TableRow[];
+  readonly classes?: Readonly<Record<string, string>>;
+}
+
+interface ClassificationChoice {
+  readonly rank: string;
+  readonly id: string;
+}
+
+const tables: Readonly<Record<string, ClassificationTable>> = exoplanets.tables;
+
+export function describeExoplanetTaxon(id: string, lang: Lang) {
+  return describeEntry('exoplanets', exoplanets.entries, id, lang);
+}
+
+/** Lists the printed types in a known group and class without rolling a new class. */
+export function listedExoplanetTypes(
+  group: string,
+  worldClass: string | undefined,
+): string[] {
+  if (!worldClass) {
+    return [];
+  }
+  const groupTable = tables[group];
+  if (groupTable?.rank === 'type') {
+    // The small-body table puts the class and type into the same roll.
+    return groupTable.rows
+      .filter(({ id }) => groupTable.classes?.[id] === worldClass)
+      .map(({ id }) => id);
+  }
+
+  const classTable = tables[worldClass];
+  return classTable?.rank === 'type' &&
+    groupTable?.rows.some(({ id }) => id === worldClass)
+    ? classTable.rows.map(({ id }) => id)
+    : [];
+}
+
+/** Follows the tables from the supplied entry until there is no eligible child table. */
+export function rollExoplanetTaxonomy(
+  dice: DiceSession,
+  step: string,
+  start: string,
+  ranks?: readonly string[],
+): ClassificationChoice[] {
+  const choices: ClassificationChoice[] = [];
+  let tableId = start;
+  let table = tables[tableId];
+
+  while (table && (ranks === undefined || ranks.includes(table.rank))) {
+    const row = drawRow(dice, `${step}.${tableId}`, table.rows);
+    const classId = table.classes?.[row.id];
+    if (classId !== undefined) {
+      choices.push({ rank: 'class', id: classId });
+    }
+    choices.push({ rank: table.rank, id: row.id });
+    tableId = row.id;
+    table = tables[tableId];
+  }
+  return choices;
+}

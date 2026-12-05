@@ -1,0 +1,41 @@
+import { Injectable } from '@nestjs/common';
+import { Lang } from '../../../shared/types/Lang';
+import { AstrometricsDice, DiceSession } from '../AstrometricsDice';
+import exoplanets from '../dictionaries/exoplanets.json';
+import {
+  describeExoplanetTaxon,
+  rollExoplanetTaxonomy,
+} from '../ExoplanetTaxonomy';
+
+const unrolledDescriptions: Readonly<Record<string, readonly string[]>> =
+  exoplanets.unrolledDescriptions;
+
+@Injectable()
+export class ExoplanetGenerator {
+  public constructor(private readonly dice: AstrometricsDice) {}
+
+  /** Resolves the selected classification from group down to the deepest applicable division. */
+  public generate(lang: Lang = Lang.PL) {
+    const dice = new DiceSession(this.dice, lang);
+    const classification = rollExoplanetTaxonomy(
+      dice,
+      'classification',
+      'group',
+    ).map(({ id, rank }) => this.describe(id, rank, lang));
+
+    return { classification, rolls: dice.rolls };
+  }
+
+  private describe(id: string, rank: string, lang: Lang) {
+    const variants = unrolledDescriptions[id];
+    return {
+      rank,
+      ...describeExoplanetTaxon(id, lang),
+      ...(variants && {
+        variantsWithoutRoll: variants.map((variant) =>
+          describeExoplanetTaxon(variant, lang),
+        ),
+      }),
+    };
+  }
+}

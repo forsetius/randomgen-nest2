@@ -12,6 +12,21 @@ describe('RollableCollection', () => {
     jest.resetAllMocks();
   });
 
+  it('stores a sole numeric item instead of treating it as an array length', () => {
+    rollMock.mockReturnValue(1);
+    const collection = new RollableCollection([7]);
+
+    expect(collection).toHaveLength(1);
+    expect(collection.getRandom()).toBe(7);
+  });
+
+  it('supports array methods that construct a result from a length', () => {
+    const collection = new RollableCollection([3, 5]);
+
+    expect(collection.map((item) => item * 2)).toEqual([6, 10]);
+    expect(collection.filter((item) => item > 3)).toEqual([5]);
+  });
+
   describe('getRandom', () => {
     it.each([
       ['a', 1],
