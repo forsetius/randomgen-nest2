@@ -5,6 +5,7 @@
 
 <section class="astrometrics-exoplanet" lang="{{ lang | escape }}">
   <h2>{{ labels.exoplanet | escape }}</h2>
+  <img class="astrometrics-detail-image" src="{{ imageUrl | escape }}" alt="" width="1280" height="720">
   <ol>
     {% for entry in classification %}
       <li>

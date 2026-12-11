@@ -1,7 +1,9 @@
+import { randomBytes } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
 import { Lang } from '../../../shared/types/Lang';
 import { AstrometricsDice, DiceSession } from '../AstrometricsDice';
 import stellar from '../dictionaries/stellar-systems.json';
+import worldTypes from '../dictionaries/world-types.json';
 import { drawRow, findRow, type TableRow } from '../RollTable';
 import type { Orbital } from '../types/Orbital';
 import type { PlanetarySystem } from '../types/PlanetarySystem';
@@ -39,22 +41,56 @@ export class SystemGenerator {
     private readonly worldGenerator: WorldGenerator,
   ) {}
 
-  /** Places every star once in the planetary system tree rooted at the primary. */
-  public generate(lang: Lang = Lang.PL): StellarSystem {
-    const dice = new DiceSession(this.dice, lang);
+  /**
+   * Generates one planetary system tree. The same seed replays all its rolls
+   * under the same generation rules. A missing seed is generated and returned.
+   */
+  public generate(
+    lang: Lang = Lang.PL,
+    seed = randomBytes(8).toString('hex'),
+  ): StellarSystem {
+    const dice = new DiceSession(this.dice.withSeed(seed), lang);
     const { multiplicity, ageBillionYears, primary, companions } =
       this.stellarGenerator.generate(dice);
+    const planetarySystem = this.planetarySystem(
+      dice,
+      primary,
+      ageBillionYears,
+      companions,
+    );
+    this.populateBelts(dice, planetarySystem);
 
     return {
+      seed,
       multiplicity,
       age: ageBillionYears,
-      planetarySystem: this.planetarySystem(
-        dice,
-        primary,
-        ageBillionYears,
-        companions,
-      ),
+      planetarySystem,
     };
+  }
+
+  /** Rolls belt populations after all orbital rolls to preserve existing seeded layouts. */
+  private populateBelts(dice: DiceSession, planetarySystem: PlanetarySystem) {
+    const beltSize = worldTypes.traits.size.Y.name[dice.lang];
+    for (
+      let system: PlanetarySystem | null = planetarySystem;
+      system;
+      system = system.zones.distant
+    ) {
+      for (const zone of ['epistellar', 'inner', 'outer'] as const) {
+        for (const object of system.zones[zone]) {
+          if (
+            'mainBody' in object &&
+            object.mainBody.group.id === 'small-body' &&
+            object.mainBody.size === beltSize
+          ) {
+            object.typicalBeltBody = this.worldGenerator.generateTypicalBeltBody(
+              dice,
+              zone,
+            );
+          }
+        }
+      }
+    }
   }
 
   private planetarySystem(

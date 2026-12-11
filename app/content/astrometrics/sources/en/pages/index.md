@@ -3,7 +3,7 @@ template: astrometrics
 title: Stellar system generator
 excerpt: Generate a stellar system with planets, moons and distant subsystems.
 lead: Generate a system and select a star, planet or moon to see its details.
-headerImage: bodies/star-G-dwarf.jpg
+headerImage: bodies/star-g-v.avif
 langs:
   pl: index
 blocks:

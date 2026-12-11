@@ -7,3 +7,11 @@ export const AstrometricsRequestSchema = z.object({
 });
 
 export type AstrometricsRequestDto = z.infer<typeof AstrometricsRequestSchema>;
+
+export const StellarSystemRequestSchema = AstrometricsRequestSchema.extend({
+  seed: z.string().trim().min(1).max(128).optional(),
+});
+
+export type StellarSystemRequestDto = z.infer<
+  typeof StellarSystemRequestSchema
+>;

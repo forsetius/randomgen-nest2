@@ -15,7 +15,7 @@ import {
   findRow,
 } from '../RollTable';
 import type { Star } from '../types/Star';
-import type { World } from '../types/World';
+import type { World, WorldClassification } from '../types/World';
 import type { WorldTaxonomy } from '../types/WorldTaxonomy';
 import { WorldTraits, type WorldContext } from './WorldTraits';
 
@@ -41,10 +41,6 @@ const ranksByCategory: Readonly<Record<WorldType, WorldRanks>> =
   catalog.taxonomy;
 
 type TaxonEntry = DescribedEntry & { readonly id: string };
-type WorldHierarchy = Pick<
-  World,
-  'group' | 'class' | 'type' | 'subtype' | 'subdivision'
->;
 
 function describeTaxonomy(
   entry: TaxonEntry,
@@ -102,13 +98,38 @@ export class WorldGenerator {
     };
   }
 
+  /** Rolls a representative asteroid classification using the host's orbital zone. */
+  public generateTypicalBeltBody(
+    dice: DiceSession,
+    zone: Zone,
+  ): WorldClassification {
+    const { id } = drawRow(
+      dice,
+      `beltPopulation.${zone}`,
+      catalog.beltPopulationRoll[zone],
+    );
+    const { lang } = dice;
+    const vulcanoidal = id === 'vulcanoidal';
+    const classId = vulcanoidal ? 'vulcanoidal-class' : 'asteroidal-class';
+    const typeId = vulcanoidal ? id : 'asteroidal';
+    return {
+      group: describeTaxonomy(describeExoplanetTaxon('small-body', lang)),
+      class: describeTaxonomy(describeExoplanetTaxon(classId, lang)),
+      type: describeTaxonomy(describeExoplanetTaxon(typeId, lang)),
+      subtype: vulcanoidal
+        ? null
+        : describeTaxonomy(describeExoplanetTaxon(id, lang)),
+      subdivision: null,
+    };
+  }
+
   /** Refines only the ranks below the type selected by the system tables. */
   private taxonomy(
     dice: DiceSession,
     step: string,
     id: WorldType,
     variants: readonly TaxonEntry[],
-  ): WorldHierarchy {
+  ): WorldClassification {
     const { lang } = dice;
     const category = describeEntry('world type', catalog.worlds, id, lang);
     const ranks = ranksByCategory[id];

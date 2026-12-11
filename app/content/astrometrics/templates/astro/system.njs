@@ -13,9 +13,9 @@
   </button>
 {% endmacro %}
 
-{% macro moonButtons(moons, labels, currentId = '') %}
+{% macro moonButtons(moons, groupLabel, currentId = '') %}
   {% if moons.length %}
-    <div class="astrometrics-moons" role="group" aria-label="{{ labels.moons | escape }}">
+    <div class="astrometrics-moons" role="group" aria-label="{{ groupLabel | escape }}">
       {% for moon in moons %}
         {{ bodyButton(moon, 'moon', currentId) }}
       {% endfor %}
@@ -38,7 +38,7 @@
           {% for row in zone.rows %}
             <li class="astrometrics-orbit">
               {{ bodyButton(row.preview, 'main') }}
-              {{ moonButtons(row.moons, labels) }}
+              {{ moonButtons(row.moons, row.moonsLabel) }}
             </li>
           {% endfor %}
         </ul>
@@ -51,8 +51,12 @@
 {% endif %}
 {% endmacro %}
 
-<section class="astrometrics-system" lang="{{ lang | escape }}" data-astro-system>
-  <h2 tabindex="-1" data-astro-result-heading>{{ labels.system | escape }} {{ systemName | escape }}</h2>
+<section class="astrometrics-system" lang="{{ lang | escape }}"
+         data-astro-system data-astro-seed="{{ seed | escape }}">
+  <h2 tabindex="-1" data-astro-result-heading>
+    <span>{{ labels.system | escape }} {{ systemName | escape }}</span>
+    <span class="astrometrics-seed">{{ labels.seed | escape }} {{ seed | escape }}</span>
+  </h2>
   <div class="astrometrics-system-tree">
     {{ systemBranch(tree, labels, labels.primarySystem) }}
   </div>
@@ -63,9 +67,9 @@
     <template data-astro-detail="{{ detail.preview.id | escape }}">
       <header class="astrometrics-dialog-header">
         {% if detail.family %}
-          <nav class="astrometrics-family" aria-label="{{ labels.family | escape }}">
+          <nav class="astrometrics-family" aria-label="{{ detail.family.label | escape }}">
             {{ bodyButton(detail.family.planet, 'parent', detail.preview.id) }}
-            {{ moonButtons(detail.family.moons, labels, detail.preview.id) }}
+            {{ moonButtons(detail.family.moons, detail.family.moonsLabel, detail.preview.id) }}
           </nav>
         {% endif %}
         <button type="button" class="astrometrics-close" data-astro-close aria-label="{{ labels.close | escape }}" autofocus>
@@ -78,14 +82,16 @@
         {% if detail.taxonomy.length %}
           <p class="astrometrics-taxonomy">{{ detail.taxonomy | join(' / ') | escape }}</p>
         {% endif %}
-        <dl class="astrometrics-characteristics">
-          {% for characteristic in detail.characteristics %}
-            <div>
-              <dt>{{ characteristic.label | escape }}</dt>
-              <dd>{{ characteristic.value | escape }}</dd>
-            </div>
-          {% endfor %}
-        </dl>
+        {% if detail.characteristics.length %}
+          <dl class="astrometrics-characteristics">
+            {% for characteristic in detail.characteristics %}
+              <div>
+                <dt>{{ characteristic.label | escape }}</dt>
+                <dd>{{ characteristic.value | escape }}</dd>
+              </div>
+            {% endfor %}
+          </dl>
+        {% endif %}
         <h4>{{ labels.description | escape }}</h4>
         {% for description in detail.descriptions %}
           <p>{{ description | escape }}</p>

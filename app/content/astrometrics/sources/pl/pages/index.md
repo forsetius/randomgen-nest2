@@ -3,7 +3,7 @@ template: astrometrics
 title: Generator układów gwiezdnych
 excerpt: Wylosuj układ gwiezdny z planetami, księżycami i odległymi podukładami.
 lead: Wylosuj układ i wybierz gwiazdę, planetę lub księżyc, żeby zobaczyć jego szczegóły.
-headerImage: bodies/star-G-dwarf.jpg
+headerImage: bodies/star-g-v.avif
 langs:
   en: index
 blocks:

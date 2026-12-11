@@ -56,7 +56,39 @@ document.addEventListener('htmx:afterRequest', (event) => {
 });
 
 document.addEventListener('htmx:afterSwap', (event) => {
-  if (event.target.id === 'astrometrics-result') {
-    event.target.querySelector('[data-astro-result-heading]')?.focus();
+  const result = event.detail.target;
+  if (result.id !== 'astrometrics-result') {
+    return;
   }
+
+  const seed = result.querySelector('[data-astro-system]')?.dataset.astroSeed;
+  if (seed !== undefined) {
+    const currentUrl = new URL(window.location.href);
+    currentUrl.searchParams.set('seed', seed);
+    window.history.replaceState(window.history.state, '', currentUrl);
+
+    for (const link of document.querySelectorAll('.topbar__lang-switch a')) {
+      const languageUrl = new URL(link.href);
+      languageUrl.searchParams.set('seed', seed);
+      link.href = languageUrl.href;
+    }
+  }
+  result.querySelector('[data-astro-result-heading]')?.focus();
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+  const seed = new URLSearchParams(window.location.search).get('seed');
+  const button = document.querySelector('[data-astro-generate]');
+  if (seed === null || !button) {
+    return;
+  }
+
+  button.addEventListener(
+    'htmx:configRequest',
+    (event) => {
+      event.detail.parameters.seed = seed;
+    },
+    { once: true },
+  );
+  button.click();
 });

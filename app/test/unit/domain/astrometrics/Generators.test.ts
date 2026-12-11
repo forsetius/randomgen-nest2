@@ -32,6 +32,7 @@ function scriptedDice(
     }
     return value;
   });
+  jest.spyOn(dice, 'withSeed').mockReturnValue(dice);
   return dice;
 }
 
@@ -127,7 +128,20 @@ describe(SystemGenerator, () => {
     ]);
     expect(zones.distant).toMatchObject({
       star: { id: 'companion-2', spectralType: { id: 'K' } },
-      zones: { epistellar: [{ mainBody: { size: 'Asteroid belt' } }] },
+      zones: {
+        epistellar: [
+          {
+            mainBody: { size: 'Asteroid belt' },
+            satelliteCount: 0,
+            satellites: [],
+            typicalBeltBody: {
+              group: { id: 'small-body' },
+              type: { id: 'vulcanoidal' },
+              subtype: null,
+            },
+          },
+        ],
+      },
     });
     expect(planetarySystem.orbitCount).toBe(0);
     expect(zones.distant?.orbitCount).toBe(1);
@@ -382,6 +396,29 @@ describe(SystemGenerator, () => {
     });
     expect(result.age).toBe(13.5);
   });
+});
+
+describe(WorldGenerator, () => {
+  it.each([
+    ['epistellar', 6, 'vulcanoidal-class', 'vulcanoidal', undefined],
+    ['epistellar', 7, 'asteroidal-class', 'asteroidal', 'metallic'],
+    ['inner', 2, 'asteroidal-class', 'asteroidal', 'silicaceous'],
+    ['inner', 6, 'asteroidal-class', 'asteroidal', 'carbonaceous'],
+    ['inner', 9, 'asteroidal-class', 'asteroidal', 'aggregate'],
+    ['outer', 10, 'asteroidal-class', 'asteroidal', 'gelidaceous'],
+  ] as const)(
+    'classifies a typical belt body in %s on a roll of %i',
+    (zone, roll, classId, typeId, subtypeId) => {
+      const dice = new DiceSession(scriptedDice([roll]));
+      const result = new WorldGenerator().generateTypicalBeltBody(dice, zone);
+
+      expect(result.group.id).toBe('small-body');
+      expect(result.class.id).toBe(classId);
+      expect(result.type?.id).toBe(typeId);
+      expect(result.subtype?.id).toBe(subtypeId);
+      expect(dice.rolls).toMatchObject([{ sides: 10, value: roll }]);
+    },
+  );
 });
 
 describe(WorldTraits, () => {

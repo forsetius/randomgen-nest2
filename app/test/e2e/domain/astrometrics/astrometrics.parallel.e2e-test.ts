@@ -41,12 +41,14 @@ const star = z.strictObject({
   luminosity: describedStarProperty.nullable(),
   mass: z.number().positive(),
 });
-const world = z.strictObject({
+const classification = z.strictObject({
   group: taxonomy,
   class: taxonomy,
   type: taxonomy.nullable(),
   subtype: taxonomy.nullable(),
   subdivision: taxonomy.nullable(),
+});
+const world = classification.extend({
   size: z.string().min(1),
   atmosphere: z.string().min(1),
   hydrosphere: z.string().min(1),
@@ -58,6 +60,7 @@ const orbital = z
     ring: z.enum(Ring).nullable(),
     satelliteCount: z.number().int().nonnegative(),
     satellites: z.array(world),
+    typicalBeltBody: classification.exactOptional(),
   })
   .refine(
     ({ satelliteCount, satellites }) => satelliteCount === satellites.length,
@@ -75,6 +78,7 @@ const planetarySystem: z.ZodType<PlanetarySystem> = z.strictObject({
   }),
 });
 const system: z.ZodType<StellarSystem> = z.strictObject({
+  seed: z.string().min(1),
   multiplicity: z.strictObject({
     ...description,
     count: z.number().int().positive(),
@@ -145,7 +149,7 @@ describe('AstrometricsController (e2e)', () => {
       expect(page.text).toContain('footer__navigation');
       expect(page.text).toContain('/ui/decors-sf.css');
       expect(page.text).toMatch(
-        /id="hero-image"[^>]+src="\/astro\/media\/bodies\/star-G-dwarf\.jpg"/u,
+        /id="hero-image"[^>]+src="\/astro\/media\/bodies\/star-g-v\.avif"/u,
       );
       expect(page.text).toMatch(
         new RegExp(
@@ -161,9 +165,9 @@ describe('AstrometricsController (e2e)', () => {
         .expect('Content-Type', /text\/css/u);
       expect(css.text).toContain('aspect-ratio: 16 / 9');
       await client
-        .get('/astro/media/bodies/star-G-dwarf.jpg')
+        .get('/astro/media/bodies/star-g-v.avif')
         .expect(200)
-        .expect('Content-Type', /image\/jpeg/u);
+        .expect('Content-Type', /image\/avif/u);
     },
   );
 
@@ -187,6 +191,19 @@ describe('AstrometricsController (e2e)', () => {
       expect(response.text).toContain('<dialog');
     },
   );
+
+  it('serves the AVIF selected by the exoplanet view', async () => {
+    const client = supertest(getBaseUrl());
+    const { text } = await client.get('/astro/exoplanet').expect(200);
+    const imagePath =
+      /<img[^>]+src="(\/astro\/media\/bodies\/[^"/]+\.avif)"/u.exec(text)?.[1];
+
+    expect(imagePath).toBeDefined();
+    await client
+      .get(imagePath!)
+      .expect(200)
+      .expect('Content-Type', /image\/avif/u);
+  });
 
   it.each(languageCases)(
     'returns exoplanet JSON in $lang for $query',
@@ -245,6 +262,122 @@ describe('AstrometricsController (e2e)', () => {
       );
     },
   );
+
+  it('replays seeded systems independently across concurrent requests', async () => {
+    const client = supertest(getBaseUrl());
+    const generate = async (seed: string) => {
+      const response = await client
+        .get('/astro/system')
+        .query({ seed, format: 'json' })
+        .expect(200);
+      return system.parse(response.body);
+    };
+    const [first, different, replay] = await Promise.all([
+      generate('Andromeda 12'),
+      generate('Orion 12'),
+      generate('Andromeda 12'),
+    ]);
+
+    expect(first.seed).toBe('Andromeda 12');
+    const { distant, epistellar, inner, outer } = first.planetarySystem.zones;
+    expect(distant).not.toBeNull();
+    expect(
+      [...epistellar, ...inner, ...outer].some(
+        (body) => 'satelliteCount' in body && body.satelliteCount > 0,
+      ),
+    ).toBe(true);
+    expect(replay).toEqual(first);
+    expect(different.planetarySystem).not.toEqual(first.planetarySystem);
+  });
+
+  it('provides a reusable seed when the request omits it', async () => {
+    const client = supertest(getBaseUrl());
+    const generated = await client
+      .get('/astro/system')
+      .query({ format: 'json' })
+      .expect(200);
+    const result = system.parse(generated.body);
+    const replay = await client
+      .get('/astro/system')
+      .query({ seed: result.seed, format: 'json' })
+      .expect(200);
+
+    expect(result.seed).toMatch(/^[a-f0-9]{16}$/u);
+    expect(system.parse(replay.body)).toEqual(result);
+  });
+
+  it('renders the same bodies for a seed in both languages', async () => {
+    const client = supertest(getBaseUrl());
+    const seed = 'Andromeda 12';
+    const [polish, english] = await Promise.all([
+      client.get('/astro/system').query({ seed }).expect(200),
+      client.get('/astro/system').query({ seed, lang: Lang.EN }).expect(200),
+    ]);
+
+    const bodyPreviews = (html: string) =>
+      Array.from(
+        html.matchAll(/data-astro-body="([^"]+)"[^>]*>\s*<img src="([^"]+)"/gu),
+        ([, id, image]) => [id!, image!] as const,
+      );
+    const bodies = bodyPreviews(polish.text);
+    expect(bodies.length).toBeGreaterThan(1);
+    expect(bodyPreviews(english.text)).toEqual(bodies);
+    const images = new Set(bodies.map(([, image]) => image));
+    expect(images).toContain('/astro/media/bodies/star-m-ve.avif');
+    expect(images).toContain('/astro/media/bodies/small-asteroid-belt.avif');
+    expect(images).toContain('/astro/media/bodies/placeholder.avif');
+    const beltRepresentatives = bodies.filter(([id]) => id.endsWith(' typical'));
+    expect(beltRepresentatives.length).toBeGreaterThan(0);
+    for (const [id, image] of beltRepresentatives) {
+      expect(image).toMatch(/\/small-(?!asteroid-belt)[^/]+\.avif$/u);
+      expect(polish.text).toContain(`data-astro-detail="${id}"`);
+      expect(english.text).toContain(`data-astro-detail="${id}"`);
+    }
+    expect(polish.text).toContain('Typowe ciała');
+    expect(polish.text).toContain(
+      'Ta klasyfikacja opisuje typowe małe ciała w tym pasie asteroid.',
+    );
+    expect(english.text).toContain('Typical bodies');
+    expect(english.text).toContain(
+      'This classification describes the typical small bodies in this asteroid belt.',
+    );
+    await Promise.all(
+      Array.from(images, (image) =>
+        client
+          .get(image)
+          .expect(200)
+          .expect('Content-Type', /image\/avif/u),
+      ),
+    );
+    expect(polish.text).toContain(`data-astro-seed="${seed}"`);
+    expect(english.text).toContain(`data-astro-seed="${seed}"`);
+    expect(polish.text).toContain('System gwiezdny');
+    expect(english.text).toContain('Stellar system');
+  });
+
+  it.each([
+    [Lang.PL, 'ziarno'],
+    [Lang.EN, 'seed'],
+  ])('displays the escaped seed in %s HTML', async (lang, label) => {
+    const { text } = await supertest(getBaseUrl())
+      .get('/astro/system')
+      .query({ lang, seed: '<Orion>' })
+      .expect(200);
+
+    expect(text).toContain(
+      `<span class="astrometrics-seed">${label} &lt;Orion&gt;</span>`,
+    );
+  });
+
+  it('rejects empty, repeated or oversized seeds', async () => {
+    const client = supertest(getBaseUrl());
+    await client.get('/astro/system?seed=').expect(400);
+    await client.get('/astro/system?seed=first&seed=second').expect(400);
+    await client
+      .get('/astro/system')
+      .query({ seed: 'x'.repeat(129) })
+      .expect(400);
+  });
 
   it.each(['/astro/exoplanet', '/astro/system'])(
     'rejects unsupported languages for %s',

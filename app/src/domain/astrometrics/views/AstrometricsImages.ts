@@ -1,62 +1,81 @@
 import type { Star } from '../types/Star';
 
-const starImages: Readonly<Record<string, string>> = {
-  O: 'star-O-supergiant.jpg',
-  B: 'star-B-giant.jpg',
-  A: 'star-A-giant.jpg',
-  F: 'star-F-dwarf.jpg',
-  G: 'star-G-dwarf.jpg',
-  K: 'star-K-dwarf.jpg',
-  M: 'star-M-dwarf.jpg',
-  L: 'star-L.jpg',
-  T: 'star-T.jpg',
-  C: 'star-M-giant.jpg',
-  S: 'star-M-giant.jpg',
-  D: 'star-D.jpg',
-  N: 'star-D.jpg',
-  'black-hole': 'star-D-disk.jpg',
-  exotic: 'star-D-disk.jpg',
-};
-
-const evolvedStarImages: Readonly<Record<string, string>> = {
-  G: 'star-G-giant.jpg',
-  K: 'star-K-giant.jpg',
-  M: 'star-M-giant.jpg',
-};
-
-const worldImages: Readonly<Record<string, string>> = {
-  'small-body': 'planet-rocky-ceres-4.jpg',
-  'dwarf-terrestrial': 'planet-rocky-moon-1.jpg',
-  terrestrial: 'planet-rocky-mars-1.jpg',
-  helian: 'planet-ice-giant-hot-neptune-2.jpg',
-  jovian: 'planet-gas-giant-jupiter-4.jpg',
-  tectonic: 'planet-water-1.jpg',
-  oceanic: 'planet-water-1.jpg',
-  panthalassic: 'planet-water-1.jpg',
-  snowball: 'planet-icy-snowball-1.jpg',
-  europan: 'planet-icy-europa-1.jpg',
-  meltball: 'planet-rocky-lava-2.jpg',
-  telluric: 'planet-rocky-venus-1.jpg',
-};
-
 const mediaPath = '/astro/media/bodies';
+const placeholder = `${mediaPath}/placeholder.avif`;
 
-export function starImage(star: Star): string {
-  const spectralType = star.spectralType.id;
-  const evolved =
-    star.luminosity &&
-    ['0', 'Ia', 'Iab', 'Ib', 'II', 'III'].includes(star.luminosity.id);
-  const giant = evolved ? evolvedStarImages[spectralType] : undefined;
-  return `${mediaPath}/${giant ?? starImages[spectralType] ?? 'star-G-dwarf.jpg'}`;
+const illustratedStarTypes = new Set([
+  'a-v',
+  'b-ib',
+  'black-hole',
+  'c',
+  'd',
+  'exotic',
+  'f-iv',
+  'f-v',
+  'g-iv',
+  'g-v',
+  'k-iii',
+  'k-iv',
+  'k-v',
+  'm-ib',
+  'm-iii',
+  'm-v',
+  'm-ve',
+  'n',
+  'o-ia',
+  'o-ib',
+  's',
+  't',
+]);
+
+const worldImages = new Map([
+  ['small-body/active-brevis', 'small-active-Brevis.avif'],
+  ['small-body/active-dirunitus', 'small-active-Dirunitus.avif'],
+  ['small-body/aggregate', 'small-rubble-pile.avif'],
+  ['small-body/asteroid-belt', 'small-asteroid-belt.avif'],
+  ['small-body/carbonaceous', 'small-carbonaceous.avif'],
+  ['small-body/centaur', 'small-Centaur.avif'],
+  ['small-body/damocloid-comet', 'small-Damocloid.avif'],
+  ['small-body/gelidaceous', 'small-Gelidaceous.avif'],
+  ['small-body/kuiper', 'small-Kuiper.avif'],
+  ['small-body/metallic', 'small-metallic.avif'],
+  ['small-body/oort', 'small-Oort.avif'],
+  ['small-body/silicaceous', 'small-silicate.avif'],
+  ['small-body/vulcanoidal', 'small-Vulcanoidal.avif'],
+  ['jovian/cthonian', 'jovian-chtonian.avif'],
+  ['jovian/dwarf-jovian/brammian', 'jovian-dwafjovian-brammian.avif'],
+  ['jovian/dwarf-jovian/khonsonian', 'jovian-dwafjovian-khonsonian.avif'],
+  ['jovian/dwarf-jovian/osirian', 'jovian-dwafjovian-osirian.avif'],
+  ['jovian/dwarf-jovian/saturnian', 'jovian-dwafjovian-saturnian.avif'],
+  ['jovian/jovian', 'jovian-jovian.avif'],
+  ['jovian/sub-jovian/neptunian', 'jovian-subjovian-neptunic.avif'],
+  ['jovian/sub-jovian/poseidonic', 'jovian-subjovian-poseidonic.avif'],
+  ['jovian/sub-jovian/sokarian', 'jovian-subjovian-sokarian.avif'],
+  ['jovian/super-jovian/super-jovic', 'jovian-superjovian-superjovic.avif'],
+  ['jovian/super-jovian/super-junic', 'jovian-superjovian-superjunic.avif'],
+  ['planemo/hauhetean', 'planemo-hauhetean.avif'],
+  ['planemo/kauketean', 'planemo-kauketean.avif'],
+  ['planemo/nyxian', 'planemo-nyxian.avif'],
+  ['planemo/odyssian', 'planemo-odyssian.avif'],
+  ['planemo/stevensonian', 'planemo-stevensonian.avif'],
+]);
+
+export function starImage({ spectralType, luminosity }: Star): string {
+  const type = (
+    luminosity ? `${spectralType.id}-${luminosity.id}` : spectralType.id
+  ).toLowerCase();
+  return illustratedStarTypes.has(type)
+    ? `${mediaPath}/star-${type}.avif`
+    : placeholder;
 }
 
-export function worldImage(
-  taxonomyIds: readonly string[],
-  ringed: boolean,
-): string {
-  if (ringed) {
-    return `${mediaPath}/planet-gas-giant-jupiter-ring-1.jpg`;
-  }
-  const image = taxonomyIds.map((id) => worldImages[id]).findLast(Boolean);
-  return `${mediaPath}/${image ?? 'planet-rocky-mars-1.jpg'}`;
+export function worldImage(taxonomyIds: readonly string[]): string {
+  const group = taxonomyIds[0];
+  const leaf = taxonomyIds.at(-1);
+  const key =
+    group === 'small-body' && leaf !== undefined
+      ? `${group}/${leaf}`
+      : taxonomyIds.join('/');
+  const image = worldImages.get(key);
+  return image === undefined ? placeholder : `${mediaPath}/${image}`;
 }

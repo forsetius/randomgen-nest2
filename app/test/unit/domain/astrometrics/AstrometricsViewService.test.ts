@@ -1,6 +1,7 @@
 import { TemplatingService } from '@forsetius/glitnir-templating';
 import { resolveTemplatingModuleConfig } from '../../../../src/app/config/templatingModuleConfig';
 import type { PlanetarySystem } from '../../../../src/domain/astrometrics/types/PlanetarySystem';
+import { Ring } from '../../../../src/domain/astrometrics/types/Ring';
 import type { Star } from '../../../../src/domain/astrometrics/types/Star';
 import { AstrometricsViewService } from '../../../../src/domain/astrometrics/views/AstrometricsViewService';
 import { Lang } from '../../../../src/shared/types/Lang';
@@ -10,7 +11,7 @@ const primary: Star = {
   role: 'primary',
   mass: 1,
   spectralType: { id: 'G', name: 'Typ G', description: 'Żółta gwiazda' },
-  luminosity: null,
+  luminosity: { id: 'IV', name: 'Podolbrzym', description: 'Klasa IV' },
 };
 const heavierCompanion: Star = {
   ...primary,
@@ -64,6 +65,7 @@ describe(AstrometricsViewService, () => {
     ({ local, remote, mainHeading, distantHeading, heavierLetter }) => {
       const html = views.renderSystem(
         {
+          seed: 'test',
           age: 5,
           multiplicity: {
             id: 'triple',
@@ -85,6 +87,8 @@ describe(AstrometricsViewService, () => {
       );
       expect(html).toContain(`<strong>${heavierLetter} · Typ K</strong>`);
       expect(html).toContain(`data-astro-detail="${heavierLetter}"`);
+      expect(html).toContain('/astro/media/bodies/star-g-iv.avif');
+      expect(html).toContain('/astro/media/bodies/placeholder.avif');
     },
   );
 
@@ -114,7 +118,7 @@ describe(AstrometricsViewService, () => {
             hydrosphere: 'None',
             biosphere: 'Sterile',
           },
-          ring: null,
+          ring: Ring.complex,
           satelliteCount: 0,
           satellites: [],
         },
@@ -122,6 +126,7 @@ describe(AstrometricsViewService, () => {
 
       const html = views.renderSystem(
         {
+          seed: 'test',
           age: 5,
           multiplicity: {
             id: 'single',
@@ -134,6 +139,7 @@ describe(AstrometricsViewService, () => {
         lang,
       );
 
+      expect(html).toContain('/astro/media/bodies/jovian-jovian.avif');
       expect(html).toMatch(
         new RegExp(`<dt>${label}</dt>\\s*<dd>${expected}</dd>`, 'u'),
       );

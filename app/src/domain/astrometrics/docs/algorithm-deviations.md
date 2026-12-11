@@ -29,6 +29,18 @@ The model uses categorical separations. The optional physical distances and the 
 - The system generator uses the orbital world tables on pp. 29–36 to select a category and roll traits. It then matches the resulting `group`, `class`, and `type` to the shared exoplanet tables (pp. 3, 5, 12, 18, 20, and 22). When that branch has a subtype or subdivision roll, the generator follows it. A chemistry result can resolve a type or subtype before this step. For example, the Oceanic class uses the Pelagic variant of water chemistry. A Gaian world that rolls the EuGaian subtype also rolls for one of its subdivisions. The extra taxonomy rolls leave the already rolled traits as they are.
 - System-specific categories such as Meltball and Asphodelian are kept. Unresolved ranks such as `type`, `subtype`, or `subdivision` can be `null`. Each populated rank has a `description` array with the relevant descriptions drawn from pp. 2–22, including longer explanations where available. The generator also retains system category context where applicable. See [WorldGenerator](../generators/WorldGenerator.ts) and the [shared taxonomy traversal](../ExoplanetTaxonomy.ts).
 
+## Typical bodies in asteroid belts
+
+The system generator adds one `d10` roll per asteroid belt, including belts around distant companions. The belt's orbital zone sets the weights, using the booklet's Small Body taxonomy (p. 3). The result represents the belt's typical small bodies.
+
+| Orbital zone | `d10` result                                                          |
+| ------------ | --------------------------------------------------------------------- |
+| Epistellar   | `1–6` Vulcanoidal, `7–8` Metallic, `9–10` Silicaceous                 |
+| Inner        | `1` Metallic, `2–5` Silicaceous, `6–8` Carbonaceous, `9–10` Aggregate |
+| Outer        | `1–3` Carbonaceous, `4–5` Aggregate, `6–10` Gelidaceous               |
+
+Vulcanoidal is a type. The other results are subtypes of Asteroidal. The generator rolls these classifications after building the full system tree, preserving the existing orbital and satellite results for a given seed. In the HTML view, **Typical bodies** appears beside the belt in the same layout as satellites. Selecting it opens the illustration and explains which population the classification represents. See the [belt roll table](../dictionaries/world-types.json) and [SystemGenerator](../generators/SystemGenerator.ts).
+
 ## Interpretations of the printed tables
 
 ### Exoplanet classification (pp. 2–22)
@@ -53,6 +65,6 @@ The model uses categorical separations. The optional physical distances and the 
 ## JSON representation
 
 - `GET /astro/system` returns a `StellarSystem` tree. A star exposes its final spectral type, luminosity class if defined, and present-day mass. `orbitCount` counts the planetary orbitals belonging to that host, including belts. Stars and orbitals in nested systems are outside that count.
-- An asteroid belt is represented as one Small Body orbital. Its `satellites` list contains the individually rolled dwarf members. For every orbital, `satelliteCount` is the length of `satellites`. Jovian orbitals include the rolled ring category, and other orbitals return `ring: null`.
+- An asteroid belt is represented as one Small Body orbital. Its `satellites` list contains the individually rolled dwarf members. The belt's `typicalBeltBody` field contains the representative classification. For every orbital, `satelliteCount` is the length of `satellites`. Jovian orbitals include the rolled ring category, and other orbitals return `ring: null`.
 - `GET /astro/exoplanet` returns the selected taxonomy in `classification` and the generation trace in `rolls`. Described variants outside the rolled path appear under `variantsWithoutRoll` on their parent entry.
 - The `World` fields `size`, `atmosphere`, `hydrosphere`, and `biosphere` contain the characteristic names. Both endpoints localize labels and descriptions using `lang=en` or `lang=pl`, with Polish as the default. Dictionary identifiers and roll rules are shared across languages. See the [system response type](../types/StellarSystem.ts) and the [request schema](../dto/AstrometricsRequestDto.ts).

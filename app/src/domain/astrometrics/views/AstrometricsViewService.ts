@@ -8,7 +8,7 @@ import type { PlanetarySystem } from '../types/PlanetarySystem';
 import { Ring } from '../types/Ring';
 import type { Star } from '../types/Star';
 import type { StellarSystem } from '../types/StellarSystem';
-import type { World } from '../types/World';
+import type { World, WorldClassification } from '../types/World';
 import { starImage, worldImage } from './AstrometricsImages';
 import { viewLabels } from './AstrometricsViewLabels';
 
@@ -28,13 +28,16 @@ interface BodyDetail {
 }
 
 interface BodyFamily {
+  readonly label: string;
   readonly planet: BodyPreview;
   readonly moons: readonly BodyPreview[];
+  readonly moonsLabel: string;
 }
 
 interface BodyRow {
   readonly preview: BodyPreview;
   readonly moons: readonly BodyPreview[];
+  readonly moonsLabel?: string;
 }
 
 interface SystemTree {
@@ -85,6 +88,7 @@ export class AstrometricsViewService {
     return this.templates.render('astro/system', {
       lang,
       labels,
+      seed: system.seed,
       systemName: systemNames.join('-'),
       tree,
       details,
@@ -99,6 +103,7 @@ export class AstrometricsViewService {
       ...result,
       lang,
       labels: viewLabels[lang],
+      imageUrl: worldImage(result.classification.map(({ id }) => id)),
     });
   }
 }
@@ -109,6 +114,7 @@ function describeSystem(
   details: DetailEntry[],
   firstStarIndex = 0,
 ): SystemTree {
+  const labels = viewLabels[lang];
   const host = describeStar(system.star, lang, firstStarIndex);
   const companions = zones
     .flatMap((zone) =>
@@ -151,15 +157,27 @@ function describeSystem(
           const label = String.fromCharCode(97 + index);
           return describeWorld(moon, `${id} ${label}`, label, lang);
         });
+        if (object.typicalBeltBody) {
+          moons.unshift(
+            describeTypicalBeltBody(object.typicalBeltBody, id, lang),
+          );
+        }
+        const isBelt = isAsteroidBelt(object.mainBody, lang);
+        const moonsLabel = isBelt ? labels.beltMembers : labels.moons;
         const moonPreviews = moons.map(({ preview }) => preview);
         const family = moons.length
-          ? { planet: planet.preview, moons: moonPreviews }
+          ? {
+              label: isBelt ? labels.beltFamily : labels.family,
+              planet: planet.preview,
+              moons: moonPreviews,
+              moonsLabel,
+            }
           : null;
         details.push(
           { ...planet, family },
           ...moons.map((moon) => ({ ...moon, family })),
         );
-        return { preview: planet.preview, moons: moonPreviews };
+        return { preview: planet.preview, moons: moonPreviews, moonsLabel };
       });
       return rows.length
         ? [{ id: zone, name: stellarSystems.zones[zone].name[lang], rows }]
@@ -218,24 +236,19 @@ function describeWorld(
   const size = Object.values(worldTypes.traits.size).find(
     (entry) => entry.name[lang] === world.size,
   );
-  const taxonomy = [
-    world.group,
-    world.class,
-    world.type,
-    world.subtype,
-    world.subdivision,
-  ].filter((entry) => entry !== null);
-  const leaf = taxonomy.at(-1)?.name ?? world.group.name;
+  const taxonomy = worldTaxa(world);
+  const isBelt = isAsteroidBelt(world, lang);
+  const leaf = isBelt ? world.size : (taxonomy.at(-1)?.name ?? world.group.name);
+  const imageTaxonomy = isBelt
+    ? ['small-body', 'asteroid-belt']
+    : taxonomy.map(({ id }) => id);
   return {
     preview: {
       id,
       name,
       title: `${id} · ${leaf}`,
       leaf,
-      imageUrl: worldImage(
-        taxonomy.map((entry) => entry.id),
-        ring !== null,
-      ),
+      imageUrl: worldImage(imageTaxonomy),
     },
     taxonomy: taxonomy.map((entry) => entry.name),
     characteristics: [
@@ -257,5 +270,49 @@ function describeWorld(
         : []),
     ],
     descriptions: [...new Set(taxonomy.flatMap((entry) => entry.description))],
+  };
+}
+
+function isAsteroidBelt(world: World, lang: Lang): boolean {
+  return (
+    world.group.id === 'small-body' &&
+    world.size === worldTypes.traits.size.Y.name[lang]
+  );
+}
+
+function worldTaxa({
+  group,
+  class: worldClass,
+  type,
+  subtype,
+  subdivision,
+}: WorldClassification) {
+  return [group, worldClass, type, subtype, subdivision].filter(
+    (entry) => entry !== null,
+  );
+}
+
+function describeTypicalBeltBody(
+  world: WorldClassification,
+  beltId: string,
+  lang: Lang,
+): BodyDetail {
+  const labels = viewLabels[lang];
+  const taxonomy = worldTaxa(world);
+  const leaf = taxonomy.at(-1)?.name ?? world.group.name;
+  return {
+    preview: {
+      id: `${beltId} typical`,
+      name: labels.typicalBeltBodies,
+      title: `${labels.typicalBeltBodies} · ${leaf}`,
+      leaf,
+      imageUrl: worldImage(taxonomy.map(({ id }) => id)),
+    },
+    taxonomy: taxonomy.map(({ name }) => name),
+    characteristics: [],
+    descriptions: [
+      labels.typicalBeltBodyDescription,
+      ...new Set(taxonomy.flatMap(({ description }) => description)),
+    ],
   };
 }

@@ -5,6 +5,8 @@ import { AstrometricsViewService } from './views/AstrometricsViewService';
 import {
   type AstrometricsRequestDto,
   AstrometricsRequestSchema,
+  type StellarSystemRequestDto,
+  StellarSystemRequestSchema,
 } from './dto/AstrometricsRequestDto';
 import { ExoplanetGenerator } from './generators/ExoplanetGenerator';
 import { SystemGenerator } from './generators/SystemGenerator';
@@ -35,11 +37,12 @@ export class AstrometricsController {
 
   @Get('system')
   @Header('Cache-Control', 'no-store')
+  @ZodSchema({ query: StellarSystemRequestSchema })
   public generateSystem(
-    @ParsedArgs() { lang, format }: AstrometricsRequestDto,
+    @ParsedArgs() { lang, format, seed }: StellarSystemRequestDto,
     @Res({ passthrough: true }) response: Response,
   ): StellarSystem | string {
-    const result = this.systems.generate(lang);
+    const result = this.systems.generate(lang, seed);
     if (format === 'json') {
       return result;
     }

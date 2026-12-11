@@ -3,12 +3,18 @@ import type { Lang } from '../../../shared/types/Lang';
 export const viewLabels = {
   pl: {
     system: 'System gwiezdny',
+    seed: 'ziarno',
     primarySystem: 'Układ główny',
     distantSystem: 'Odległy układ',
     exoplanet: 'Wylosowana egzoplaneta',
     details: 'Szczegóły ciała',
     family: 'Planeta i jej księżyce',
     moons: 'Księżyce',
+    beltFamily: 'Pas asteroid i jego składniki',
+    beltMembers: 'Ciała w pasie',
+    typicalBeltBodies: 'Typowe ciała',
+    typicalBeltBodyDescription:
+      'Ta klasyfikacja opisuje typowe małe ciała w tym pasie asteroid.',
     close: 'Zamknij szczegóły',
     description: 'Opis',
     centralStar: 'Gwiazda centralna',
@@ -28,12 +34,18 @@ export const viewLabels = {
   },
   en: {
     system: 'Stellar system',
+    seed: 'seed',
     primarySystem: 'Main system',
     distantSystem: 'Distant system',
     exoplanet: 'Generated exoplanet',
     details: 'Body details',
     family: 'Planet and its moons',
     moons: 'Moons',
+    beltFamily: 'Asteroid belt and its members',
+    beltMembers: 'Belt members',
+    typicalBeltBodies: 'Typical bodies',
+    typicalBeltBodyDescription:
+      'This classification describes the typical small bodies in this asteroid belt.',
     close: 'Close details',
     description: 'Description',
     centralStar: 'Central star',

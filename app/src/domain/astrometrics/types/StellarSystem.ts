@@ -1,6 +1,7 @@
 import { PlanetarySystem } from './PlanetarySystem';
 
 export interface StellarSystem {
+  seed: string;
   multiplicity: {
     id: string;
     name: string;

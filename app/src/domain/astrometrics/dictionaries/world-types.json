@@ -289,6 +289,24 @@
       "categoryAsType": true
     }
   },
+  "beltPopulationRoll": {
+    "epistellar": [
+      { "min": 1, "max": 6, "id": "vulcanoidal" },
+      { "min": 7, "max": 8, "id": "metallic" },
+      { "min": 9, "max": 10, "id": "silicaceous" }
+    ],
+    "inner": [
+      { "min": 1, "max": 1, "id": "metallic" },
+      { "min": 2, "max": 5, "id": "silicaceous" },
+      { "min": 6, "max": 8, "id": "carbonaceous" },
+      { "min": 9, "max": 10, "id": "aggregate" }
+    ],
+    "outer": [
+      { "min": 1, "max": 3, "id": "carbonaceous" },
+      { "min": 4, "max": 5, "id": "aggregate" },
+      { "min": 6, "max": 10, "id": "gelidaceous" }
+    ]
+  },
   "worldRoll": {
     "dwarf": {
       "epistellar": [
