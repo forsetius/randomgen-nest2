@@ -255,21 +255,47 @@ describe('configBindings', () => {
           supported: [ENGLISH_LANGUAGE, POLISH_LANGUAGE],
           default: POLISH_LANGUAGE,
         },
-        paths: {
-          sourceDir: path.join(APP_ROOT, 'test/e2e/cms/_fixtures', 'sources'),
-          outputDir: path.join(
-            APP_ROOT,
-            'test/e2e/cms/_fixtures',
-            'static',
-            'pages',
-          ),
-          mediaDir: path.join(
-            APP_ROOT,
-            'test/e2e/cms/_fixtures',
-            'static',
-            'media',
-          ),
-          uiDir: path.join(APP_ROOT, 'test/e2e/cms/_fixtures', 'static', 'ui'),
+        defaultNamespace: 'pages',
+        namespaces: {
+          pages: {
+            paths: {
+              sourceDirs: [
+                path.join(APP_ROOT, 'test/e2e/cms/_fixtures', 'sources'),
+              ],
+              outputDir: path.join(
+                APP_ROOT,
+                'test/e2e/cms/_fixtures',
+                'static',
+                'pages',
+              ),
+              mediaDir: path.join(
+                APP_ROOT,
+                'test/e2e/cms/_fixtures',
+                'static',
+                'media',
+              ),
+              uiDir: path.join(
+                APP_ROOT,
+                'test/e2e/cms/_fixtures',
+                'static',
+                'ui',
+              ),
+            },
+          },
+          astro: {
+            paths: {
+              sourceDirs: [path.join(APP_ROOT, 'content/astrometrics/sources')],
+              outputDir: path.join(
+                APP_ROOT,
+                'content/astrometrics/static/pages',
+              ),
+              mediaDir: path.join(
+                APP_ROOT,
+                'content/astrometrics/static/media',
+              ),
+              uiDir: path.join(APP_ROOT, 'content/astrometrics/static/ui'),
+            },
+          },
         },
         defaults: {
           headerImage: 'index-head.jpg',
@@ -462,7 +488,10 @@ describe('configBindings', () => {
       });
 
       expect(config.templating).toEqual({
-        paths: [path.join(APP_ROOT, 'content', 'cms', 'templates')],
+        paths: [
+          path.join(APP_ROOT, 'content', 'cms', 'templates'),
+          path.join(APP_ROOT, 'content', 'astrometrics', 'templates'),
+        ],
         options: {
           autoescape: false,
           throwOnUndefined: true,

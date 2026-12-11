@@ -90,12 +90,110 @@ describe('AstrometricsController (e2e)', () => {
     { query: { lang: Lang.EN }, lang: Lang.EN },
   ];
 
+  it.each([
+    ['/astro/system', 'System gwiezdny A', 'Stellar system A'],
+    ['/astro/exoplanet', 'Wylosowana egzoplaneta', 'Generated exoplanet'],
+  ])(
+    'returns HTML from %s by default and with format=html',
+    async (route, polish, english) => {
+      const client = supertest(getBaseUrl());
+      const implicit = await client
+        .get(route)
+        .expect(200)
+        .expect('Content-Type', /text\/html/u);
+      expect(implicit.text).toContain(polish);
+      expect(implicit.headers['cache-control']).toBe('no-store');
+      const explicit = await client
+        .get(route)
+        .query({ lang: 'en', format: 'html' })
+        .expect(200)
+        .expect('Content-Type', /text\/html/u);
+      expect(explicit.text).toContain(english);
+      await client.get(route).query({ format: 'csv' }).expect(400);
+    },
+  );
+
+  it.each([
+    ['pl', 'O Astrometrics', 'Mephita Jamesa'],
+    ['en', 'About Astrometrics', 'Mephit James'],
+  ])(
+    'publishes the %s generator in the site layout with scoped assets',
+    async (lang, attributionHeading, author) => {
+      const client = supertest(getBaseUrl());
+      const page = await client
+        .get(`/astro/${lang}/index.html`)
+        .expect(200)
+        .expect('Content-Type', /text\/html/u);
+      expect(page.text).toMatch(
+        new RegExp(`hx-get=["']?/astro/system\\?lang=${lang}`, 'u'),
+      );
+      expect(page.text).toContain('id="main-navigation"');
+      expect(page.text).not.toContain('id="aside-left"');
+      const sidebar = /<aside id="aside-right"[^>]*>(.*?)<\/aside>/su.exec(
+        page.text,
+      )?.[1];
+      expect(sidebar).toContain(attributionHeading);
+      expect(sidebar).toContain(author);
+      expect(sidebar).toContain(
+        'https://mephitjamesblog.wordpress.com/wp-content/uploads/2016/04/astrometrics-a-gms-guide-to-exoplanets1.pdf',
+      );
+      expect(sidebar).toContain(
+        'https://mephitjamesblog.wordpress.com/2016/04/19/exoplanets/',
+      );
+      expect(sidebar).toContain('https://eclipsephase.com/ep1-resources/');
+      expect(page.text).toContain(`/pages/${lang}/search.html`);
+      expect(page.text).toContain('footer__navigation');
+      expect(page.text).toContain('/ui/decors-sf.css');
+      expect(page.text).toMatch(
+        /id="hero-image"[^>]+src="\/astro\/media\/bodies\/star-G-dwarf\.jpg"/u,
+      );
+      expect(page.text).toMatch(
+        new RegExp(
+          `rel="canonical" href="[^"]+/astro/${lang}/index\\.html"`,
+          'u',
+        ),
+      );
+      expect(page.text).toContain('/astro/ui/astrometrics.css');
+      expect(page.text).toContain('/astro/ui/astrometrics.js');
+      const css = await client
+        .get('/astro/ui/astrometrics.css')
+        .expect(200)
+        .expect('Content-Type', /text\/css/u);
+      expect(css.text).toContain('aspect-ratio: 16 / 9');
+      await client
+        .get('/astro/media/bodies/star-G-dwarf.jpg')
+        .expect(200)
+        .expect('Content-Type', /image\/jpeg/u);
+    },
+  );
+
+  it.each([
+    ['pl', 'Gwiazda centralna'],
+    ['en', 'Central star'],
+  ])(
+    'renders the %s host star with a heading and details',
+    async (lang, heading) => {
+      const response = await supertest(getBaseUrl())
+        .get('/astro/system')
+        .query({ lang })
+        .expect(200);
+      expect(response.text).toContain('data-astro-system');
+      expect(response.text).toContain('class="astrometrics-system-grid"');
+      expect(response.text).toContain(
+        `<h4 class="astrometrics-zone-name">${heading}</h4>`,
+      );
+      expect(response.text).toContain('data-astro-body="A"');
+      expect(response.text).toContain('data-astro-detail="A"');
+      expect(response.text).toContain('<dialog');
+    },
+  );
+
   it.each(languageCases)(
     'returns exoplanet JSON in $lang for $query',
     async ({ query, lang }) => {
       const response = await supertest(getBaseUrl())
         .get('/astro/exoplanet')
-        .query(query)
+        .query({ ...query, format: 'json' })
         .expect(200)
         .expect('Content-Type', /application\/json/u);
 
@@ -118,7 +216,7 @@ describe('AstrometricsController (e2e)', () => {
     async ({ query, lang }) => {
       const response = await supertest(getBaseUrl())
         .get('/astro/system')
-        .query(query)
+        .query({ ...query, format: 'json' })
         .expect(200)
         .expect('Content-Type', /application\/json/u);
 

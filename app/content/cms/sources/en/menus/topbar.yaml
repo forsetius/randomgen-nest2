@@ -24,6 +24,10 @@ menu:
             url: '@{en/generator-technobabble}'
           - title: 'Technicalities'
             url: '@{en/generator-technobabble-technical}'
+      - title: Astrometrics
+        items:
+          - title: Stellar system generator
+            url: /astro/en/index.html
 
 #  - title: RPG
 #    columns:

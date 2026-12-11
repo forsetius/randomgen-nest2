@@ -38,5 +38,7 @@ lerna-debug.log*
 .env
 /content/cms/static/pages/*
 !/content/cms/static/pages/.gitkeep
+/content/astrometrics/static/pages/*
+!/content/astrometrics/static/pages/.gitkeep
 /test/e2e/cms/_fixtures/static/pages/*
 /test/e2e/.tmp/

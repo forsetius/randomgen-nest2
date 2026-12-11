@@ -1,0 +1,261 @@
+import { TemplatingService } from '@forsetius/glitnir-templating';
+import { Injectable } from '@nestjs/common';
+import type { Lang } from '../../../shared/types/Lang';
+import stellarSystems from '../dictionaries/stellar-systems.json';
+import worldTypes from '../dictionaries/world-types.json';
+import type { ExoplanetGenerator } from '../generators/ExoplanetGenerator';
+import type { PlanetarySystem } from '../types/PlanetarySystem';
+import { Ring } from '../types/Ring';
+import type { Star } from '../types/Star';
+import type { StellarSystem } from '../types/StellarSystem';
+import type { World } from '../types/World';
+import { starImage, worldImage } from './AstrometricsImages';
+import { viewLabels } from './AstrometricsViewLabels';
+
+interface BodyPreview {
+  readonly id: string;
+  readonly name: string;
+  readonly title: string;
+  readonly leaf: string;
+  readonly imageUrl: string;
+}
+
+interface BodyDetail {
+  readonly preview: BodyPreview;
+  readonly taxonomy: readonly string[];
+  readonly characteristics: readonly { label: string; value: string }[];
+  readonly descriptions: readonly string[];
+}
+
+interface BodyFamily {
+  readonly planet: BodyPreview;
+  readonly moons: readonly BodyPreview[];
+}
+
+interface BodyRow {
+  readonly preview: BodyPreview;
+  readonly moons: readonly BodyPreview[];
+}
+
+interface SystemTree {
+  readonly name: string;
+  readonly star: BodyPreview;
+  readonly zones: readonly {
+    id: (typeof zones)[number];
+    name: string;
+    rows: readonly BodyRow[];
+  }[];
+  readonly distant: SystemTree | null;
+}
+
+type DetailEntry = BodyDetail & { readonly family: BodyFamily | null };
+
+const zones = ['epistellar', 'inner', 'outer'] as const;
+const romanOrbits = [
+  'I',
+  'II',
+  'III',
+  'IV',
+  'V',
+  'VI',
+  'VII',
+  'VIII',
+  'IX',
+  'X',
+  'XI',
+  'XII',
+];
+
+@Injectable()
+export class AstrometricsViewService {
+  public constructor(private readonly templates: TemplatingService) {}
+
+  public renderSystem(system: StellarSystem, lang: Lang): string {
+    const labels = viewLabels[lang];
+    const details: DetailEntry[] = [];
+    const tree = describeSystem(system.planetarySystem, lang, details);
+    const systemNames = [];
+    for (
+      let branch: SystemTree | null = tree;
+      branch;
+      branch = branch.distant
+    ) {
+      systemNames.push(branch.name);
+    }
+    return this.templates.render('astro/system', {
+      lang,
+      labels,
+      systemName: systemNames.join('-'),
+      tree,
+      details,
+    });
+  }
+
+  public renderExoplanet(
+    result: ReturnType<ExoplanetGenerator['generate']>,
+    lang: Lang,
+  ): string {
+    return this.templates.render('astro/exoplanet', {
+      ...result,
+      lang,
+      labels: viewLabels[lang],
+    });
+  }
+}
+
+function describeSystem(
+  system: PlanetarySystem,
+  lang: Lang,
+  details: DetailEntry[],
+  firstStarIndex = 0,
+): SystemTree {
+  const host = describeStar(system.star, lang, firstStarIndex);
+  const companions = zones
+    .flatMap((zone) =>
+      system.zones[zone].filter((body) => 'spectralType' in body),
+    )
+    .sort((first, second) => second.mass - first.mass);
+  const companionDetails = new Map(
+    companions.map((star, index) => [
+      star.id,
+      describeStar(star, lang, firstStarIndex + index + 1),
+    ]),
+  );
+  const starLetters = [
+    host.preview.id,
+    ...Array.from(companionDetails.values(), ({ preview }) => preview.id),
+  ];
+  details.push({ ...host, family: null });
+  let orbit = 0;
+  return {
+    name: starLetters.join('-'),
+    star: host.preview,
+    zones: zones.flatMap((zone) => {
+      const rows = system.zones[zone].map((object): BodyRow => {
+        if ('spectralType' in object) {
+          const companion = companionDetails.get(object.id)!;
+          details.push({ ...companion, family: null });
+          return { preview: companion.preview, moons: [] };
+        }
+
+        orbit += 1;
+        const id = `${host.preview.id}-${romanOrbits[orbit - 1] ?? orbit.toString()}`;
+        const planet = describeWorld(
+          object.mainBody,
+          id,
+          id,
+          lang,
+          object.ring,
+        );
+        const moons = object.satellites.map((moon, index) => {
+          const label = String.fromCharCode(97 + index);
+          return describeWorld(moon, `${id} ${label}`, label, lang);
+        });
+        const moonPreviews = moons.map(({ preview }) => preview);
+        const family = moons.length
+          ? { planet: planet.preview, moons: moonPreviews }
+          : null;
+        details.push(
+          { ...planet, family },
+          ...moons.map((moon) => ({ ...moon, family })),
+        );
+        return { preview: planet.preview, moons: moonPreviews };
+      });
+      return rows.length
+        ? [{ id: zone, name: stellarSystems.zones[zone].name[lang], rows }]
+        : [];
+    }),
+    distant: system.zones.distant
+      ? describeSystem(
+          system.zones.distant,
+          lang,
+          details,
+          firstStarIndex + starLetters.length,
+        )
+      : null,
+  };
+}
+
+function describeStar(star: Star, lang: Lang, index: number): BodyDetail {
+  const id = String.fromCharCode(65 + index);
+  const { spectralType, luminosity } = star;
+  const labels = viewLabels[lang];
+  const mass = new Intl.NumberFormat(lang, {
+    maximumSignificantDigits: 4,
+  }).format(star.mass);
+  const title = `${id} · ${spectralType.name}`;
+
+  return {
+    preview: { id, name: title, title, leaf: '', imageUrl: starImage(star) },
+    taxonomy: [],
+    characteristics: [
+      { label: labels.spectralType, value: spectralType.id },
+      ...(luminosity
+        ? [
+            {
+              label: labels.luminosity,
+              value: `${luminosity.id} · ${luminosity.name}`,
+            },
+          ]
+        : []),
+      { label: labels.mass, value: `${mass} ${labels.solarMassUnit}` },
+    ],
+    descriptions: [
+      spectralType.description,
+      ...(luminosity ? [luminosity.description] : []),
+    ],
+  };
+}
+
+function describeWorld(
+  world: World,
+  id: string,
+  name: string,
+  lang: Lang,
+  ring: Ring | null = null,
+): BodyDetail {
+  const labels = viewLabels[lang];
+  const size = Object.values(worldTypes.traits.size).find(
+    (entry) => entry.name[lang] === world.size,
+  );
+  const taxonomy = [
+    world.group,
+    world.class,
+    world.type,
+    world.subtype,
+    world.subdivision,
+  ].filter((entry) => entry !== null);
+  const leaf = taxonomy.at(-1)?.name ?? world.group.name;
+  return {
+    preview: {
+      id,
+      name,
+      title: `${id} · ${leaf}`,
+      leaf,
+      imageUrl: worldImage(
+        taxonomy.map((entry) => entry.id),
+        ring !== null,
+      ),
+    },
+    taxonomy: taxonomy.map((entry) => entry.name),
+    characteristics: [
+      {
+        label: labels.size,
+        value: size && 'shortName' in size ? size.shortName[lang] : world.size,
+      },
+      { label: labels.atmosphere, value: world.atmosphere },
+      { label: labels.hydrosphere, value: world.hydrosphere },
+      { label: labels.biosphere, value: world.biosphere },
+      ...(ring !== null
+        ? [
+            {
+              label: labels.rings,
+              value:
+                ring === Ring.minor ? labels.minorRings : labels.complexRings,
+            },
+          ]
+        : []),
+    ],
+    descriptions: [...new Set(taxonomy.flatMap((entry) => entry.description))],
+  };
+}

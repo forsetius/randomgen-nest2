@@ -32,7 +32,7 @@
             
             <div class="col-lg-7 py-lg-4">
                 <figure class="hero__figure mb-0">
-                    <img id="hero-image" class="img-fluid" src="/media/{{ headerImage }}" loading="eager">
+                    <img id="hero-image" class="img-fluid" src="/{{ assetPrefixes.media }}/{{ headerImage }}" loading="eager">
                 </figure>
             </div>
         </div>

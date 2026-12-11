@@ -1,0 +1,9 @@
+{
+  "astroGenerate": "Generate a system",
+  "astroLoading": "Generating a system…",
+  "astroRequestError": "The system could not be generated. Try again.",
+  "length": "Length",
+  "readingTime": "min of reading time",
+  "search": "Search",
+  "searchLabel": "Search in the site"
+}

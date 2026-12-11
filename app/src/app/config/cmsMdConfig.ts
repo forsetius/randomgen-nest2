@@ -1,12 +1,14 @@
 import path from 'node:path';
 import type { CmsMdConfig } from '@forsetius/glitnir-cms-md';
+import { ASTROMETRICS_CONTENT_DIR } from '../../appConstants';
 import { normalizeAppOrigin } from '../../shared/util/url';
 import type { ExternalConfigData } from '../ExternalConfigData';
 
 interface CmsMdConfigOverrides {
   readonly appOrigin: CmsMdConfig['appOrigin'];
   readonly brand: CmsMdConfig['brand'];
-  readonly paths: CmsMdConfig['paths'];
+  readonly defaultNamespace: CmsMdConfig['defaultNamespace'];
+  readonly namespaces: CmsMdConfig['namespaces'];
   readonly templates: Omit<CmsMdConfig['templates'], 'blocks'> & {
     readonly blocks: Omit<CmsMdConfig['templates']['blocks'], 'cardGallery'>;
   };
@@ -33,6 +35,7 @@ export function resolveCmsMdConfig(
         'noaside-fantasy': 'page/noaside-fantasy',
         'noaside-sf': 'page/noaside-sf',
         'noaside-urban': 'page/noaside-urban',
+        astrometrics: 'astro/page',
       },
       menu: {
         main: 'menu/topbar',
@@ -55,6 +58,7 @@ export function resolveCmsMdConfig(
         apiCall: {
           default: 'block/plain',
           'form-technobabble': 'block/form-technobabble',
+          'form-astrometrics': 'astro/generator',
         },
         mediaGallery: {
           gallery: { lightbox: 'media-gallery/lightbox' },
@@ -78,11 +82,24 @@ export function resolveCmsMdConfig(
       },
       rss: { feed: 'feed/rss' },
     },
-    paths: {
-      sourceDir: path.join(configData.CMS_SOURCE_DIR, 'sources'),
-      outputDir: path.join(configData.CMS_SOURCE_DIR, 'static', 'pages'),
-      mediaDir: path.join(configData.CMS_SOURCE_DIR, 'static', 'media'),
-      uiDir: path.join(configData.CMS_SOURCE_DIR, 'static', 'ui'),
+    defaultNamespace: 'pages',
+    namespaces: {
+      pages: {
+        paths: {
+          sourceDirs: [path.join(configData.CMS_SOURCE_DIR, 'sources')],
+          outputDir: path.join(configData.CMS_SOURCE_DIR, 'static', 'pages'),
+          mediaDir: path.join(configData.CMS_SOURCE_DIR, 'static', 'media'),
+          uiDir: path.join(configData.CMS_SOURCE_DIR, 'static', 'ui'),
+        },
+      },
+      astro: {
+        paths: {
+          sourceDirs: [path.join(ASTROMETRICS_CONTENT_DIR, 'sources')],
+          outputDir: configData.ASTROMETRICS_OUTPUT_DIR,
+          mediaDir: path.join(ASTROMETRICS_CONTENT_DIR, 'static', 'media'),
+          uiDir: path.join(ASTROMETRICS_CONTENT_DIR, 'static', 'ui'),
+        },
+      },
     },
   };
 }

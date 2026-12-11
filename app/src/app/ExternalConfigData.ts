@@ -39,6 +39,14 @@ const SharedExternalConfigDataSchema = z.object({
       },
       { error: 'No such directory' },
     ),
+  ASTROMETRICS_OUTPUT_DIR: z
+    .string()
+    .min(1)
+    .transform((rawPath) => resolveAppRelativePath(APP_ROOT, rawPath))
+    .refine((absolutePath) => isInsideProject(APP_ROOT, absolutePath), {
+      error: 'Directory must be inside project root',
+    })
+    .prefault('content/astrometrics/static/pages'),
 });
 
 const MailConfigDataSchema = z.discriminatedUnion('MAIL_PROVIDER', [

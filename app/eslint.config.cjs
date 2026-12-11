@@ -90,7 +90,7 @@ module.exports = defineConfig([
 
   // Browser JS assets
   {
-    files: ['content/cms/static/**/*.js'],
+    files: ['content/{cms,astrometrics}/static/**/*.js'],
     languageOptions: {
       ecmaVersion: 2022,
       sourceType: 'script',

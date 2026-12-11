@@ -1,5 +1,7 @@
 import { ParsedArgs, ZodSchema } from '@forsetius/glitnir-validation';
-import { Controller, Get } from '@nestjs/common';
+import { Controller, Get, Header, Res } from '@nestjs/common';
+import type { Response } from 'express';
+import { AstrometricsViewService } from './views/AstrometricsViewService';
 import {
   type AstrometricsRequestDto,
   AstrometricsRequestSchema,
@@ -14,19 +16,34 @@ export class AstrometricsController {
   public constructor(
     private readonly exoplanets: ExoplanetGenerator,
     private readonly systems: SystemGenerator,
+    private readonly views: AstrometricsViewService,
   ) {}
 
   @Get('exoplanet')
+  @Header('Cache-Control', 'no-store')
   public generateExoplanet(
-    @ParsedArgs() { lang }: AstrometricsRequestDto,
-  ): ReturnType<ExoplanetGenerator['generate']> {
-    return this.exoplanets.generate(lang);
+    @ParsedArgs() { lang, format }: AstrometricsRequestDto,
+    @Res({ passthrough: true }) response: Response,
+  ): ReturnType<ExoplanetGenerator['generate']> | string {
+    const result = this.exoplanets.generate(lang);
+    if (format === 'json') {
+      return result;
+    }
+    response.type('html');
+    return this.views.renderExoplanet(result, lang);
   }
 
   @Get('system')
+  @Header('Cache-Control', 'no-store')
   public generateSystem(
-    @ParsedArgs() { lang }: AstrometricsRequestDto,
-  ): StellarSystem {
-    return this.systems.generate(lang);
+    @ParsedArgs() { lang, format }: AstrometricsRequestDto,
+    @Res({ passthrough: true }) response: Response,
+  ): StellarSystem | string {
+    const result = this.systems.generate(lang);
+    if (format === 'json') {
+      return result;
+    }
+    response.type('html');
+    return this.views.renderSystem(result, lang);
   }
 }

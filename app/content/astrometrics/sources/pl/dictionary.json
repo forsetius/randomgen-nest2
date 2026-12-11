@@ -1,0 +1,9 @@
+{
+  "astroGenerate": "Wylosuj układ",
+  "astroLoading": "Losowanie układu…",
+  "astroRequestError": "Nie udało się wylosować układu. Spróbuj ponownie.",
+  "length": "Długość",
+  "readingTime": "min czytania",
+  "search": "Szukaj",
+  "searchLabel": "Szukaj w serwisie"
+}

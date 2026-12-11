@@ -1,0 +1,19 @@
+template: main
+menu:
+  - title: Blog
+    url: /pages/en/blog.html
+
+  - separator: '|'
+
+  - title: Generators
+    columns:
+      - title: Technobabble
+        items:
+          - title: Technobabble generator
+            url: /pages/en/generator-technobabble.html
+          - title: 'Technicalities'
+            url: /pages/en/generator-technobabble-technical.html
+      - title: Astrometrics
+        items:
+          - title: Stellar system generator
+            url: /astro/en/index.html

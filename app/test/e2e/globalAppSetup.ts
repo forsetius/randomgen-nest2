@@ -45,6 +45,7 @@ function createTemporaryCmsFixtureDirectory(): string {
   fs.mkdirSync(path.join(cmsFixtureDirectory, 'static', 'pages'), {
     recursive: true,
   });
+  fs.mkdirSync(path.join(cmsFixtureDirectory, 'astrometrics-pages'));
 
   return cmsFixtureDirectory;
 }
@@ -56,6 +57,11 @@ export default async function globalAppCreate(): Promise<void> {
     APP_ROOT,
     cmsFixtureDirectory,
   );
+  process.env[`${APP_CONFIG_ENV_PREFIX}ASTROMETRICS_OUTPUT_DIR`] =
+    path.relative(
+      APP_ROOT,
+      path.join(cmsFixtureDirectory, 'astrometrics-pages'),
+    );
   getE2eGlobalRegistry().__randomgenE2eCmsFixtureDirectory__ =
     cmsFixtureDirectory;
 

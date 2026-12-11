@@ -1074,6 +1074,10 @@
           "en": "Helian size",
           "pl": "Rozmiar heliański"
         },
+        "shortName": {
+          "en": "Helian",
+          "pl": "Heliański"
+        },
         "description": {
           "en": "The first of the guide’s four Helian size codes.",
           "pl": "Pierwszy z czterech kodów rozmiaru światów heliańskich w broszurze."
@@ -1083,6 +1087,10 @@
         "name": {
           "en": "Helian size",
           "pl": "Rozmiar heliański"
+        },
+        "shortName": {
+          "en": "Helian",
+          "pl": "Heliański"
         },
         "description": {
           "en": "The second of the guide’s four Helian size codes.",
@@ -1094,6 +1102,10 @@
           "en": "Helian size",
           "pl": "Rozmiar heliański"
         },
+        "shortName": {
+          "en": "Helian",
+          "pl": "Heliański"
+        },
         "description": {
           "en": "The third of the guide’s four Helian size codes.",
           "pl": "Trzeci z czterech kodów rozmiaru światów heliańskich w broszurze."
@@ -1104,6 +1116,10 @@
           "en": "Helian size",
           "pl": "Rozmiar heliański"
         },
+        "shortName": {
+          "en": "Helian",
+          "pl": "Heliański"
+        },
         "description": {
           "en": "The fourth of the guide’s four Helian size codes.",
           "pl": "Czwarty z czterech kodów rozmiaru światów heliańskich w broszurze."
@@ -1113,6 +1129,10 @@
         "name": {
           "en": "Jovian size",
           "pl": "Rozmiar jowiszowy"
+        },
+        "shortName": {
+          "en": "Jovian",
+          "pl": "Jowiszowy"
         },
         "description": {
           "en": "The guide’s size class for a gas giant.",
@@ -1133,6 +1153,10 @@
         "name": {
           "en": "Giant size",
           "pl": "Rozmiar olbrzyma"
+        },
+        "shortName": {
+          "en": "Giant",
+          "pl": "Olbrzym"
         },
         "description": {
           "en": "The trait sheet’s shorthand for a gas-giant-sized body, corresponding to size 15.",

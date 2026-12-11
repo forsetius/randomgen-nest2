@@ -8,10 +8,7 @@ import { Module } from '@nestjs/common';
 import type { MiddlewareConsumer, NestModule } from '@nestjs/common';
 import { RequestMethod } from '@nestjs/common';
 import { CmsMdAdminModule } from '@forsetius/glitnir-cms-md-admin';
-import {
-  APP_CONFIG_ENV_PREFIX,
-  CMS_PUBLIC_ROUTE_PREFIX,
-} from '../appConstants';
+import { APP_CONFIG_ENV_PREFIX } from '../appConstants';
 import { Env } from '../shared/types/Env';
 import { CmsContactController } from './CmsContactController';
 import { CmsContentSecurityPolicyContributor } from './CmsContentSecurityPolicyContributor';
@@ -33,8 +30,11 @@ const cmsAdminImports = shouldRegisterCmsAdmin(
 @Module({
   imports: [
     CmsMdModule.forRoot({
-      apiPrefix: CMS_PUBLIC_ROUTE_PREFIX,
       publicRoutes: true,
+      namespaces: {
+        pages: { assetPrefixes: { media: 'media', ui: 'ui' } },
+        astro: {},
+      },
     }),
     ...cmsAdminImports,
     SpamCheckModule,

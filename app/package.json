@@ -35,8 +35,8 @@
     "pre-push": "node --import tsx ./scripts/pre-push.ts"
   },
   "dependencies": {
-    "@forsetius/glitnir-cms-md": "^0.10.3",
-    "@forsetius/glitnir-cms-md-admin": "^0.4.3",
+    "@forsetius/glitnir-cms-md": "^0.11.0",
+    "@forsetius/glitnir-cms-md-admin": "^0.4.4",
     "@forsetius/glitnir-config": "^0.8.2",
     "@forsetius/glitnir-mail": "^0.3.5",
     "@forsetius/glitnir-markdown": "^0.3.1",
