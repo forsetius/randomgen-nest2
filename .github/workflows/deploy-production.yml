@@ -83,8 +83,8 @@ jobs:
           const currentReleasePath = path.join(applicationBase, 'current-release');
 
           const nodeMajorVersion = Number(process.versions.node.split('.')[0]);
-          if (nodeMajorVersion !== 24) {
-            throw new Error(`Expected Node 24 runtime, got ${process.version}`);
+          if (nodeMajorVersion !== 26) {
+            throw new Error(`Expected Node 26 runtime, got ${process.version}`);
           }
 
           Object.assign(process.env, parseEnv(fs.readFileSync(runtimeEnvironmentPath, 'utf8')));

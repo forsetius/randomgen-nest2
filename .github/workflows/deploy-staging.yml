@@ -159,8 +159,8 @@ jobs:
           const currentReleasePath = path.join(applicationBase, 'current-release');
 
           const nodeMajorVersion = Number(process.versions.node.split('.')[0]);
-          if (nodeMajorVersion !== 24) {
-            throw new Error(`Expected Node 24 runtime, got ${process.version}`);
+          if (nodeMajorVersion !== 26) {
+            throw new Error(`Expected Node 26 runtime, got ${process.version}`);
           }
 
           Object.assign(process.env, parseEnv(fs.readFileSync(runtimeEnvironmentPath, 'utf8')));
@@ -173,7 +173,7 @@ jobs:
           APPJS
 
           cd "$release_dir"
-          npm24 ci --omit=dev
+          npm26 ci --omit=dev
 
           printf '%s\n' "$RELEASE_ID" > "$app_base/current-release.tmp"
           mv "$app_base/current-release.tmp" "$app_base/current-release"
