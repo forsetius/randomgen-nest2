@@ -1,9 +1,17 @@
+{% from "astro/picture.njs" import thumbnailPicture, previewPicture with context %}
+
 {% macro bodyButton(body, kind, currentId = '') %}
   <button type="button" class="astrometrics-body astrometrics-body--{{ kind }}"
           data-astro-body="{{ body.id | escape }}"
           {% if kind == 'moon' %}aria-label="{{ body.title | escape }}"{% endif %}
           {% if currentId %}aria-pressed="{{ 'true' if body.id == currentId else 'false' }}"{% else %}aria-haspopup="dialog"{% endif %}>
-    <img src="{{ body.imageUrl | escape }}" alt="" width="72" height="72" loading="lazy">
+    {% set sizes = 'clamp(3rem, 11vw, 4.5rem)' %}
+    {% if kind == 'moon' %}
+      {% set sizes = '1.75rem' if currentId else '2rem' %}
+    {% elif kind == 'parent' %}
+      {% set sizes = '2.5rem' %}
+    {% endif %}
+    {{ thumbnailPicture(thumbnails[body.imageSource], sizes) }}
     <span class="astrometrics-body-text">
       <strong>{{ body.name | escape }}</strong>
       {% if kind != 'moon' and body.leaf %}
@@ -77,7 +85,7 @@
         </button>
       </header>
       <article class="astrometrics-detail">
-        <img class="astrometrics-detail-image" src="{{ detail.preview.imageUrl | escape }}" alt="" width="1280" height="720">
+        {{ previewPicture(previews[detail.preview.imageSource], previewSizes) }}
         <h3 id="astrometrics-current-body">{{ detail.preview.title | escape }}</h3>
         {% if detail.taxonomy.length %}
           <p class="astrometrics-taxonomy">{{ detail.taxonomy | join(' / ') | escape }}</p>

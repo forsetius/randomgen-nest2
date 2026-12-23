@@ -1,7 +1,8 @@
-import type { Star } from '../types/Star';
+export const astrometricsImagePlaceholder = 'bodies/placeholder.avif';
 
-const mediaPath = '/astro/media/bodies';
-const placeholder = `${mediaPath}/placeholder.avif`;
+export function astrometricsOriginalUrl(source: string): string {
+  return `/astro/media/${source}`;
+}
 
 const illustratedStarTypes = new Set([
   'a-v',
@@ -60,13 +61,13 @@ const worldImages = new Map([
   ['planemo/stevensonian', 'planemo-stevensonian.avif'],
 ]);
 
-export function starImage({ spectralType, luminosity }: Star): string {
+export function starImage(spectralType: string, luminosity?: string): string {
   const type = (
-    luminosity ? `${spectralType.id}-${luminosity.id}` : spectralType.id
+    luminosity ? `${spectralType}-${luminosity}` : spectralType
   ).toLowerCase();
   return illustratedStarTypes.has(type)
-    ? `${mediaPath}/star-${type}.avif`
-    : placeholder;
+    ? `bodies/star-${type}.avif`
+    : astrometricsImagePlaceholder;
 }
 
 export function worldImage(taxonomyIds: readonly string[]): string {
@@ -77,5 +78,5 @@ export function worldImage(taxonomyIds: readonly string[]): string {
       ? `${group}/${leaf}`
       : taxonomyIds.join('/');
   const image = worldImages.get(key);
-  return image === undefined ? placeholder : `${mediaPath}/${image}`;
+  return image === undefined ? astrometricsImagePlaceholder : `bodies/${image}`;
 }

@@ -4,6 +4,7 @@ import { AstrometricsDice, DiceSession } from '../AstrometricsDice';
 import exoplanets from '../dictionaries/exoplanets.json';
 import {
   describeExoplanetTaxon,
+  exoplanetClassificationTable,
   rollExoplanetTaxonomy,
 } from '../ExoplanetTaxonomy';
 
@@ -20,7 +21,7 @@ export class ExoplanetGenerator {
     const classification = rollExoplanetTaxonomy(
       dice,
       'classification',
-      'group',
+      exoplanetClassificationTable,
     ).map(({ id, rank }) => this.describe(id, rank, lang));
 
     return { classification, rolls: dice.rolls };

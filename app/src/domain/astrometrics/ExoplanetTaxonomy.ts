@@ -14,6 +14,8 @@ interface ClassificationChoice {
   readonly id: string;
 }
 
+export const exoplanetClassificationTable = 'group';
+
 const tables: Readonly<Record<string, ClassificationTable>> = exoplanets.tables;
 
 export function describeExoplanetTaxon(id: string, lang: Lang) {
@@ -65,4 +67,19 @@ export function rollExoplanetTaxonomy(
     table = tables[tableId];
   }
   return choices;
+}
+
+/** Enumerates complete paths through the same classification tables used for rolls. */
+export function exoplanetTaxonomyPaths(
+  start: string = exoplanetClassificationTable,
+): string[][] {
+  const table = tables[start];
+  if (!table) {
+    return [[]];
+  }
+  return table.rows.flatMap(({ id }) => {
+    const worldClass = table.classes?.[id];
+    const prefix = worldClass === undefined ? [id] : [worldClass, id];
+    return exoplanetTaxonomyPaths(id).map((child) => [...prefix, ...child]);
+  });
 }

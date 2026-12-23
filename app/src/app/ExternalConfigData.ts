@@ -39,6 +39,15 @@ const SharedExternalConfigDataSchema = z.object({
       },
       { error: 'No such directory' },
     ),
+  CMS_OUTPUT_DIR: z.string().min(1).optional(),
+  CMS_IMAGE_DATA_DIR: z.string().min(1).optional(),
+  CMS_IMAGE_MODE: z.enum(['background', 'prepared']).optional(),
+  CMS_IMAGE_RELEASE_ID: z
+    .string()
+    .regex(/^[a-z0-9][a-z0-9-]{0,62}$/u)
+    .optional(),
+  CMS_IMAGE_MAGICK_COMMAND: z.enum(['convert', 'magick']).optional(),
+  CMS_IMAGE_ENCODER_REVISION: z.string().trim().min(1).optional(),
   ASTROMETRICS_OUTPUT_DIR: z
     .string()
     .min(1)

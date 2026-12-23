@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: staging
       url: ${{ vars.APP_URL }}
@@ -48,12 +48,53 @@ jobs:
           npm run build
           npm test
 
+      - name: Install and verify the AVIF encoder
+        id: encoder
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends imagemagick libheif-plugin-aomdec libheif-plugin-aomenc
+          encoder=convert
+          if command -v magick >/dev/null; then encoder=magick; fi
+          "$encoder" -version
+          probe="$RUNNER_TEMP/randomgen-encoder-probe.avif"
+          "$encoder" -size 32x32 xc:black "$probe"
+          test "$(file -b --mime-type "$probe")" = image/avif
+          revision="$({ "$encoder" -version; dpkg-query -W imagemagick libheif1 libheif-plugin-aomdec libheif-plugin-aomenc libaom3; } | sha256sum | cut -d' ' -f1)"
+          echo "command=$encoder" >> "$GITHUB_OUTPUT"
+          echo "revision=ubuntu24-avif-$revision" >> "$GITHUB_OUTPUT"
+
+      - name: Restore image cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/randomgen-image-cache
+          key: randomgen-images-${{ steps.encoder.outputs.revision }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: randomgen-images-${{ steps.encoder.outputs.revision }}-
+
       - name: Prepare artifact
         id: release
+        env:
+          FORSETI_PL_ENV: stage
+          FORSETI_PL_APP_HOST: ${{ vars.APP_URL }}
+          FORSETI_PL_APP_PORT: '3000'
+          FORSETI_PL_AKISMET_KEY: unused-during-release-preparation
+          FORSETI_PL_MAIL_PROVIDER: dummy
+          FORSETI_PL_MAIL_SENDER_NAME: Randomgen
+          FORSETI_PL_MAIL_SENDER_EMAIL: release@example.com
+          FORSETI_PL_CMS_SOURCE_DIR: content/cms
+          FORSETI_PL_CMS_OUTPUT_DIR: runtime/prepare/pages
+          FORSETI_PL_ASTROMETRICS_OUTPUT_DIR: runtime/prepare/astro
+          FORSETI_PL_CMS_IMAGE_DATA_DIR: ${{ runner.temp }}/randomgen-image-cache
+          FORSETI_PL_CMS_IMAGE_MODE: prepared
+          FORSETI_PL_CMS_IMAGE_MAGICK_COMMAND: ${{ steps.encoder.outputs.command }}
+          FORSETI_PL_CMS_IMAGE_ENCODER_REVISION: ${{ steps.encoder.outputs.revision }}
         run: |
+          set -euo pipefail
           release_id="$(date -u +'%Y-%m-%d_%H-%M-%S')-${GITHUB_SHA::7}"
+          export FORSETI_PL_CMS_IMAGE_RELEASE_ID="${release_id//_/-}"
+          (cd app && npm run prepare:release-images)
+          tar -czf "rpg-$release_id.tar.gz" -C app dist package.json package-lock.json .npmrc content .cms-images
           echo "release_id=$release_id" >> "$GITHUB_OUTPUT"
-          tar -czf "rpg-$release_id.tar.gz" -C app dist package.json package-lock.json .npmrc content
 
       - name: Configure SSH
         env:

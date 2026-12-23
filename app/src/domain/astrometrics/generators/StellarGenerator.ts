@@ -42,8 +42,12 @@ export class StellarGenerator {
       dice.lang,
     );
     const primaryRoll = dice.roll('stellar.primary.spectralClass', 100);
-    const primaryType = this.spectralType(dice, 'stellar.primary', primaryRoll);
-    const ageBillionYears = this.age(dice, primaryType, multiplicity.count - 1);
+    const primaryType = rollSpectralType(dice, 'stellar.primary', primaryRoll);
+    const ageBillionYears = stellarAge(
+      dice.roll('stellar.age'),
+      primaryType,
+      multiplicity.count - 1,
+    );
     const referenceStar = this.star(
       dice,
       'primary',
@@ -61,7 +65,7 @@ export class StellarGenerator {
           2,
           primaryRoll,
         );
-        const spectralType = this.spectralType(dice, step, spectralRoll);
+        const spectralType = rollSpectralType(dice, step, spectralRoll);
         const orbit = drawRow(
           dice,
           `${step}.orbit`,
@@ -107,49 +111,13 @@ export class StellarGenerator {
     return { multiplicity, ageBillionYears, primary, companions };
   }
 
-  private spectralType(dice: DiceSession, step: string, value: number): string {
-    // Companion modifiers can exceed the last percentile. Retain the adjusted roll in the trace.
-    const { id } = findRow(
-      'spectral class',
-      stellar.spectralRoll,
-      Math.min(100, value),
-    );
-    const choices = spectralChoices[id];
-    return choices
-      ? choices[dice.roll(`${step}.spectralType`, choices.length) - 1]!
-      : id;
-  }
-
-  private age(
-    dice: DiceSession,
-    primaryType: string,
-    companions: number,
-  ): number {
-    const ageRoll = dice.roll('stellar.age');
-    if (stellar.ages.hot.includes(primaryType)) {
-      return ageRoll / 2;
-    }
-    if (primaryType === 'M') {
-      return Math.min(ageRoll + companions * 2, stellar.ages.maximum);
-    }
-    if (stellar.ages.variable.includes(primaryType)) {
-      return ageRoll;
-    }
-    const ageModifier = stellar.ages.solar.includes(primaryType) ? 3 : 5;
-    return Math.min(ageRoll + ageModifier, stellar.ages.maximum);
-  }
-
   private star(
     dice: DiceSession,
     id: string,
     progenitorType: string,
     age: number,
   ): StellarCandidate {
-    const phases = evolution[progenitorType];
-    // Integer-billion-year bands include half-step ages up to the next band.
-    const outcomes = phases
-      ? findRow('stellar evolution', phases, Math.floor(age)).outcomes
-      : undefined;
+    const outcomes = stellarEvolutionOutcomes(progenitorType, age);
     const final =
       outcomes &&
       (outcomes.length === 1
@@ -175,4 +143,53 @@ export class StellarGenerator {
         : null,
     };
   }
+}
+
+function rollSpectralType(
+  dice: DiceSession,
+  step: string,
+  value: number,
+): string {
+  const id = spectralClass(value);
+  const choices = spectralChoices[id];
+  return choices
+    ? choices[dice.roll(`${step}.spectralType`, choices.length) - 1]!
+    : id;
+}
+
+function spectralClass(value: number): string {
+  // Companion modifiers can exceed the last percentile.
+  return findRow('spectral class', stellar.spectralRoll, Math.min(100, value))
+    .id;
+}
+
+export function stellarSpectralChoices(value: number): readonly string[] {
+  const id = spectralClass(value);
+  return spectralChoices[id] ?? [id];
+}
+
+export function stellarAge(
+  ageRoll: number,
+  primaryType: string,
+  companions: number,
+): number {
+  if (stellar.ages.hot.includes(primaryType)) {
+    return ageRoll / 2;
+  }
+  if (primaryType === 'M') {
+    return Math.min(ageRoll + companions * 2, stellar.ages.maximum);
+  }
+  if (stellar.ages.variable.includes(primaryType)) {
+    return ageRoll;
+  }
+  const ageModifier = stellar.ages.solar.includes(primaryType) ? 3 : 5;
+  return Math.min(ageRoll + ageModifier, stellar.ages.maximum);
+}
+
+export function stellarEvolutionOutcomes(progenitorType: string, age: number) {
+  const phases = evolution[progenitorType];
+  // Integer-billion-year bands include half-step ages up to the next band.
+  return phases
+    ? findRow('stellar evolution', phases, Math.floor(age)).outcomes
+    : undefined;
 }

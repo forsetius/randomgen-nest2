@@ -31,6 +31,7 @@ const cmsAdminImports = shouldRegisterCmsAdmin(
   imports: [
     CmsMdModule.forRoot({
       publicRoutes: true,
+      features: { responsiveImages: true },
       namespaces: {
         pages: { assetPrefixes: { media: 'media', ui: 'ui' } },
         astro: {},

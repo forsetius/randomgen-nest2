@@ -26,7 +26,7 @@ export class AstrometricsController {
   public generateExoplanet(
     @ParsedArgs() { lang, format }: AstrometricsRequestDto,
     @Res({ passthrough: true }) response: Response,
-  ): ReturnType<ExoplanetGenerator['generate']> | string {
+  ): ReturnType<ExoplanetGenerator['generate']> | Promise<string> {
     const result = this.exoplanets.generate(lang);
     if (format === 'json') {
       return result;
@@ -41,7 +41,7 @@ export class AstrometricsController {
   public generateSystem(
     @ParsedArgs() { lang, format, seed }: StellarSystemRequestDto,
     @Res({ passthrough: true }) response: Response,
-  ): StellarSystem | string {
+  ): StellarSystem | Promise<string> {
     const result = this.systems.generate(lang, seed);
     if (format === 'json') {
       return result;
