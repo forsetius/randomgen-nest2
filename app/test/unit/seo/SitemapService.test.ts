@@ -1,6 +1,7 @@
 import * as fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import type { CmsMdConfig } from '@forsetius/glitnir-cms-md';
 import { SitemapService } from '../../../src/seo/SitemapService';
 import { Lang } from '../../../src/shared/types/Lang';
 import { Env } from '../../../src/shared/types/Env';
@@ -40,7 +41,7 @@ describe('SitemapService', () => {
           charset: 'utf-8',
         },
       },
-      { paths: createCmsPaths(outputDirectory) },
+      createCmsConfig(outputDirectory),
       {
         legacyRedirects: [
           {
@@ -55,7 +56,7 @@ describe('SitemapService', () => {
     await expect(service.createXml()).resolves.toBe(
       [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        '<urlset xmlns="http://www.sitemaps.org/types/sitemap/0.9">',
         '  <url><loc>https://forseti.pl/pages/en/index.html</loc></url>',
         '  <url><loc>https://forseti.pl/pages/pl/index.html</loc></url>',
         '</urlset>',
@@ -83,7 +84,7 @@ describe('SitemapService', () => {
           charset: 'utf-8',
         },
       },
-      { paths: createCmsPaths(outputDirectory) },
+      createCmsConfig(outputDirectory),
       { legacyRedirects: [] },
     );
 
@@ -106,7 +107,7 @@ describe('SitemapService', () => {
           charset: 'utf-8',
         },
       },
-      { paths: createCmsPaths(outputDirectory) },
+      createCmsConfig(outputDirectory),
       { legacyRedirects: [] },
     );
 
@@ -117,12 +118,21 @@ describe('SitemapService', () => {
   });
 });
 
-function createCmsPaths(outputDirectory: string) {
+function createCmsConfig(
+  outputDirectory: string,
+): Pick<CmsMdConfig, 'defaultNamespace' | 'namespaces'> {
   return {
-    sourceDir: outputDirectory,
-    outputDir: outputDirectory,
-    mediaDir: outputDirectory,
-    uiDir: outputDirectory,
+    defaultNamespace: 'pages',
+    namespaces: {
+      pages: {
+        paths: {
+          sourceDirs: [outputDirectory],
+          outputDir: outputDirectory,
+          mediaDir: outputDirectory,
+          uiDir: outputDirectory,
+        },
+      },
+    },
   };
 }
 

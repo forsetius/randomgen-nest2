@@ -1,0 +1,25 @@
+template: footer
+menu:
+  - title: Kontakt
+    items:
+      - title: Formularz kontaktowy
+        url: /pages/pl/kontakt.html
+
+      - title: Zasubskrybuj RSS
+        url: /pages/pl/rss.xml
+
+  - title: Linki
+    items:
+      - title: Forseti.pl
+        url: https://forseti.pl
+
+      - title: GitHub
+        url: https://github.com/forsetius
+
+      - title: LinkedIn
+        url: https://www.linkedin.com/in/marcin-paździora-09a94625a
+
+  - title: Blurby
+    items:
+      - title: Polityka prywatności
+        url: /pages/pl/polityka-prywatnosci.html

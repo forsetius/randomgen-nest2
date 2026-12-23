@@ -1,0 +1,1173 @@
+{
+  "starCount": {
+    "single": {
+      "name": {
+        "en": "Single",
+        "pl": "Układ pojedynczy"
+      },
+      "description": {
+        "en": "One star hosts the system.",
+        "pl": "Układ ma jedną gwiazdę."
+      },
+      "count": 1
+    },
+    "binary": {
+      "name": {
+        "en": "Binary",
+        "pl": "Układ podwójny"
+      },
+      "description": {
+        "en": "One primary and one companion orbit their shared center of mass.",
+        "pl": "Gwiazda główna i jej towarzysz krążą wokół wspólnego środka masy."
+      },
+      "count": 2
+    },
+    "trinary": {
+      "name": {
+        "en": "Trinary",
+        "pl": "Układ potrójny"
+      },
+      "description": {
+        "en": "One primary and two companions form the stellar system.",
+        "pl": "Układ tworzą gwiazda główna i dwóch towarzyszy."
+      },
+      "count": 3
+    }
+  },
+  "starCountRoll": [
+    {
+      "min": 1,
+      "max": 50,
+      "id": "single"
+    },
+    {
+      "min": 51,
+      "max": 80,
+      "id": "binary"
+    },
+    {
+      "min": 81,
+      "max": 100,
+      "id": "trinary"
+    }
+  ],
+  "spectralTypes": {
+    "O": {
+      "name": {
+        "en": "O-type star",
+        "pl": "Gwiazda typu O"
+      },
+      "description": {
+        "en": "A very hot, brilliant star. Its strong ultraviolet output and rapid evolution make nearby worlds harsh.",
+        "pl": "Bardzo gorąca, jasna gwiazda. Silne promieniowanie ultrafioletowe i szybka ewolucja sprawiają, że na pobliskich światach panują surowe warunki."
+      }
+    },
+    "B": {
+      "name": {
+        "en": "B-type star",
+        "pl": "Gwiazda typu B"
+      },
+      "description": {
+        "en": "A hot blue star with powerful ultraviolet output and a short lifetime.",
+        "pl": "Gorąca, niebieska gwiazda, która silnie promieniuje w ultrafiolecie i żyje krótko."
+      },
+      "details": {
+        "en": "Many examples are supergiants. Such short-lived stars are often still near their birth regions.",
+        "pl": "Wiele takich gwiazd to nadolbrzymy. Ze względu na krótki czas życia często pozostają w pobliżu miejsca powstania."
+      }
+    },
+    "A": {
+      "name": {
+        "en": "A-type star",
+        "pl": "Gwiazda typu A"
+      },
+      "description": {
+        "en": "A young blue-white star, hot and radiant even on the main sequence.",
+        "pl": "Młoda, niebieskobiała gwiazda, gorąca i jasna już na ciągu głównym."
+      }
+    },
+    "F": {
+      "name": {
+        "en": "F-type star",
+        "pl": "Gwiazda typu F"
+      },
+      "description": {
+        "en": "A hot white-yellow star with weaker radiation than earlier types. Planet surfaces can still call for substantial shielding.",
+        "pl": "Gorąca, żółtobiała gwiazda o słabszym promieniowaniu niż gwiazdy wcześniejszych typów. Na powierzchni jej planet nadal mogą być potrzebne solidne osłony przed promieniowaniem."
+      }
+    },
+    "G": {
+      "name": {
+        "en": "G-type star",
+        "pl": "Gwiazda typu G"
+      },
+      "description": {
+        "en": "A yellow Sun-like star whose moderate radiation and longer lifetime give planetary environments time to develop.",
+        "pl": "Żółta gwiazda podobna do Słońca. Umiarkowane promieniowanie i dłuższy czas życia dają środowiskom planetarnym czas na rozwój."
+      }
+    },
+    "K": {
+      "name": {
+        "en": "K-type star",
+        "pl": "Gwiazda typu K"
+      },
+      "description": {
+        "en": "An orange star whose illumination resembles permanent late afternoon. The guide distinguishes stable giant stages from comparatively short transitions.",
+        "pl": "Pomarańczowa gwiazda, której światło przypomina niekończące się późne popołudnie. Broszura rozróżnia stabilne etapy ewolucji olbrzyma i stosunkowo krótkie fazy przejściowe."
+      }
+    },
+    "M": {
+      "name": {
+        "en": "M-type star",
+        "pl": "Gwiazda typu M"
+      },
+      "description": {
+        "en": "A cool red star. The common dwarfs are dim, while giants can be bright because of their large surface area.",
+        "pl": "Chłodna, czerwona gwiazda. Pospolite karły są słabe, a olbrzymy mogą być jasne dzięki dużej powierzchni."
+      },
+      "details": {
+        "en": "Late expansion can thaw distant worlds while scorching or engulfing inner worlds.",
+        "pl": "Rozszerzanie się gwiazdy w późnych fazach ewolucji może rozmrozić odległe światy, a bliższe wypalić lub pochłonąć."
+      }
+    },
+    "L": {
+      "name": {
+        "en": "L-type star",
+        "pl": "Gwiazda typu L"
+      },
+      "description": {
+        "en": "A cool, faint dwarf or substellar body, the warmer of the two brown-dwarf classes used here. Metal-bearing compounds shape its spectrum.",
+        "pl": "Chłodny, słaby karzeł lub obiekt podgwiazdowy, należący do cieplejszej z dwóch uwzględnionych tu klas brązowych karłów. Na jego widmo wpływają związki metali."
+      }
+    },
+    "T": {
+      "name": {
+        "en": "T-type star",
+        "pl": "Gwiazda typu T"
+      },
+      "description": {
+        "en": "A colder methane-bearing brown dwarf. Its planets receive very little light or heat even on close orbits.",
+        "pl": "Chłodniejszy brązowy karzeł z metanem w atmosferze. Jego planety dostają bardzo mało światła i ciepła nawet na ciasnych orbitach."
+      }
+    },
+    "C": {
+      "name": {
+        "en": "Carbon star",
+        "pl": "Gwiazda węglowa"
+      },
+      "description": {
+        "en": "An old red giant with a carbon-rich atmosphere and deep red light.",
+        "pl": "Stary czerwony olbrzym o atmosferze bogatej w węgiel, świecący ciemnoczerwono."
+      },
+      "details": {
+        "en": "As the star contracts and dims, nearby worlds that were baked during expansion can start freezing.",
+        "pl": "Gdy gwiazda się kurczy i przygasa, pobliskie światy, które rozgrzała w fazie ekspansji, mogą zacząć zamarzać."
+      }
+    },
+    "S": {
+      "name": {
+        "en": "S-type star",
+        "pl": "Gwiazda typu S"
+      },
+      "description": {
+        "en": "A cool evolved giant with zirconium-bearing spectral features and lighter red light than a typical carbon star. The system dims as the giant retracts.",
+        "pl": "Chłodny olbrzym w późnej fazie ewolucji, z cechami widmowymi związków cyrkonu. Świeci jaśniejszą czerwienią niż typowa gwiazda węglowa. Kurczenie się olbrzyma ogranicza ilość światła docierającego do reszty układu."
+      }
+    },
+    "D": {
+      "name": {
+        "en": "White dwarf",
+        "pl": "Biały karzeł"
+      },
+      "description": {
+        "en": "A hot, compact remnant that can light and heat its closest worlds. Energy falls away rapidly with distance.",
+        "pl": "Gorąca, zwarta pozostałość po gwieździe, która może oświetlać i ogrzewać najbliższe światy. Ilość docierającej do nich energii szybko maleje z odległością."
+      }
+    },
+    "N": {
+      "name": {
+        "en": "Neutron star",
+        "pl": "Gwiazda neutronowa"
+      },
+      "description": {
+        "en": "A compact stellar remnant supported at extreme density. Aligned radiation beams can be detected as a pulsar as the star rotates.",
+        "pl": "Zwarta pozostałość po gwieździe, stabilna mimo skrajnie dużej gęstości. Jeżeli wiązki promieniowania omiatają obserwatora podczas obrotu, obiekt można wykryć jako pulsar."
+      }
+    },
+    "black-hole": {
+      "name": {
+        "en": "Black hole",
+        "pl": "Czarna dziura"
+      },
+      "description": {
+        "en": "A collapsed object with an event horizon from which even light cannot escape.",
+        "pl": "Zapadnięty obiekt otoczony horyzontem zdarzeń, spod którego nie ucieka nawet światło."
+      }
+    },
+    "exotic": {
+      "name": {
+        "en": "Exotic star",
+        "pl": "Gwiazda egzotyczna"
+      },
+      "description": {
+        "en": "A hypothetical compact object sustained by unusual matter, such as a quark or preon star. The guide also considers antimatter examples.",
+        "pl": "Hipotetyczny zwarty obiekt z nietypowej materii, na przykład gwiazda kwarkowa lub preonowa. Broszura uwzględnia też przykłady z antymaterii."
+      }
+    }
+  },
+  "spectralRoll": [
+    {
+      "min": 1,
+      "max": 6,
+      "id": "hot"
+    },
+    {
+      "min": 7,
+      "max": 13,
+      "id": "F"
+    },
+    {
+      "min": 14,
+      "max": 20,
+      "id": "G"
+    },
+    {
+      "min": 21,
+      "max": 30,
+      "id": "K"
+    },
+    {
+      "min": 31,
+      "max": 75,
+      "id": "M"
+    },
+    {
+      "min": 76,
+      "max": 90,
+      "id": "brown"
+    },
+    {
+      "min": 91,
+      "max": 91,
+      "id": "cool-giant"
+    },
+    {
+      "min": 92,
+      "max": 97,
+      "id": "D"
+    },
+    {
+      "min": 98,
+      "max": 98,
+      "id": "N"
+    },
+    {
+      "min": 99,
+      "max": 99,
+      "id": "black-hole"
+    },
+    {
+      "min": 100,
+      "max": 100,
+      "id": "exotic"
+    }
+  ],
+  "spectralChoices": {
+    "hot": ["O", "B", "A"],
+    "brown": ["L", "T"],
+    "cool-giant": ["C", "S"]
+  },
+  "luminosity": {
+    "0": {
+      "name": {
+        "en": "Extremely luminous supergiant",
+        "pl": "Skrajnie jasny nadolbrzym"
+      },
+      "description": {
+        "en": "The most luminous supergiant category, also written Ia+.",
+        "pl": "Najjaśniejsza klasa nadolbrzymów, oznaczana także symbolem Ia+."
+      }
+    },
+    "Ia": {
+      "name": {
+        "en": "Luminous supergiant",
+        "pl": "Jasny nadolbrzym"
+      },
+      "description": {
+        "en": "A high-luminosity supergiant.",
+        "pl": "Nadolbrzym o dużej jasności."
+      }
+    },
+    "Iab": {
+      "name": {
+        "en": "Intermediate supergiant",
+        "pl": "Nadolbrzym o jasności pośredniej"
+      },
+      "description": {
+        "en": "Luminosity falls between the Ia and Ib supergiant classes.",
+        "pl": "Jasność pośrednia między klasami nadolbrzymów Ia i Ib."
+      }
+    },
+    "Ib": {
+      "name": {
+        "en": "Lower-luminosity supergiant",
+        "pl": "Nadolbrzym o mniejszej jasności"
+      },
+      "description": {
+        "en": "A supergiant at the lower end of that luminosity range.",
+        "pl": "Nadolbrzym z dolnego krańca zakresu jasności tych gwiazd."
+      }
+    },
+    "II": {
+      "name": {
+        "en": "Bright giant",
+        "pl": "Jasny olbrzym"
+      },
+      "description": {
+        "en": "A star between a typical giant and a supergiant in luminosity.",
+        "pl": "Gwiazda o jasności między typowym olbrzymem a nadolbrzymem."
+      }
+    },
+    "III": {
+      "name": {
+        "en": "Giant",
+        "pl": "Olbrzym"
+      },
+      "description": {
+        "en": "An evolved giant with a large, bright envelope.",
+        "pl": "Gwiazda w późniejszym stadium ewolucji, o rozległej i jasnej otoczce."
+      }
+    },
+    "IV": {
+      "name": {
+        "en": "Subgiant",
+        "pl": "Podolbrzym"
+      },
+      "description": {
+        "en": "A transitional star between the main sequence and the giant branch.",
+        "pl": "Gwiazda w fazie przejściowej między ciągiem głównym a gałęzią olbrzymów."
+      }
+    },
+    "V": {
+      "name": {
+        "en": "Main-sequence star",
+        "pl": "Gwiazda ciągu głównego"
+      },
+      "description": {
+        "en": "A star sustained by hydrogen fusion in its core.",
+        "pl": "Gwiazda czerpiąca energię z syntezy jądrowej wodoru w jądrze."
+      }
+    },
+    "Ve": {
+      "name": {
+        "en": "Emission-line main-sequence star",
+        "pl": "Gwiazda ciągu głównego z liniami emisyjnymi"
+      },
+      "description": {
+        "en": "In this table, a hotter and brighter red main-sequence star with hydrogen emission lines.",
+        "pl": "W tej tabeli jaśniejsza i gorętsza czerwona gwiazda ciągu głównego z liniami emisyjnymi wodoru."
+      }
+    }
+  },
+  "ages": {
+    "hot": ["O", "B", "A"],
+    "solar": ["G", "K"],
+    "variable": ["F", "M"],
+    "maximum": 13.5
+  },
+  "evolution": {
+    "O": [
+      {
+        "min": 0,
+        "max": 1,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "O",
+            "luminosity": "Ia"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "spectralType": "O",
+            "luminosity": "Ib"
+          }
+        ]
+      },
+      {
+        "min": 2,
+        "max": 2,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "B",
+            "luminosity": "Ib"
+          }
+        ]
+      },
+      {
+        "min": 3,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "M",
+            "luminosity": "Ib"
+          }
+        ]
+      }
+    ],
+    "A": [
+      {
+        "min": 0,
+        "max": 2,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "A",
+            "luminosity": "V"
+          }
+        ]
+      },
+      {
+        "min": 3,
+        "max": 3,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 3,
+            "spectralType": "F",
+            "luminosity": "IV"
+          },
+          {
+            "min": 4,
+            "max": 5,
+            "spectralType": "K",
+            "luminosity": "III"
+          },
+          {
+            "min": 6,
+            "max": 10,
+            "spectralType": "D"
+          }
+        ]
+      },
+      {
+        "min": 4,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "D"
+          }
+        ]
+      }
+    ],
+    "F": [
+      {
+        "min": 0,
+        "max": 5,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "F",
+            "luminosity": "V"
+          }
+        ]
+      },
+      {
+        "min": 6,
+        "max": 6,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 5,
+            "spectralType": "G",
+            "luminosity": "IV"
+          },
+          {
+            "min": 6,
+            "max": 10,
+            "spectralType": "M",
+            "luminosity": "III"
+          }
+        ]
+      },
+      {
+        "min": 7,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "D"
+          }
+        ]
+      }
+    ],
+    "G": [
+      {
+        "min": 0,
+        "max": 8,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "G",
+            "luminosity": "V"
+          }
+        ]
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 3,
+            "spectralType": "K",
+            "luminosity": "IV"
+          },
+          {
+            "min": 4,
+            "max": 10,
+            "spectralType": "M",
+            "luminosity": "III"
+          }
+        ]
+      },
+      {
+        "min": 11,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "D"
+          }
+        ]
+      }
+    ],
+    "K": [
+      {
+        "min": 0,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "K",
+            "luminosity": "V"
+          }
+        ]
+      }
+    ],
+    "M": [
+      {
+        "min": 0,
+        "max": 7,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "M",
+            "luminosity": "V"
+          }
+        ]
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "M",
+            "luminosity": "Ve"
+          }
+        ]
+      },
+      {
+        "min": 11,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "L"
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "min": 0,
+        "max": 1,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "O",
+            "luminosity": "Ia"
+          },
+          {
+            "min": 2,
+            "max": 2,
+            "spectralType": "O",
+            "luminosity": "Ib"
+          }
+        ]
+      },
+      {
+        "min": 2,
+        "max": 2,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "B",
+            "luminosity": "Ib"
+          }
+        ]
+      },
+      {
+        "min": 3,
+        "max": 13,
+        "outcomes": [
+          {
+            "min": 1,
+            "max": 1,
+            "spectralType": "M",
+            "luminosity": "Ib"
+          }
+        ]
+      }
+    ]
+  },
+  "companionOrbits": {
+    "tight": {
+      "name": {
+        "en": "Tight orbit",
+        "pl": "Ciasna orbita"
+      },
+      "description": {
+        "en": "The companion clears the primary's epistellar zone.",
+        "pl": "Towarzysz opróżnia strefę przygwiazdową gwiazdy głównej."
+      },
+      "details": {
+        "en": "The primary can pull material from a sufficiently close, unequal companion and form an accretion disk.",
+        "pl": "Jeśli gwiazdy są dostatecznie blisko i różnią się masą, gwiazda główna może ściągać materię z towarzysza i utworzyć dysk akrecyjny."
+      }
+    },
+    "close": {
+      "name": {
+        "en": "Close orbit",
+        "pl": "Bliska orbita"
+      },
+      "description": {
+        "en": "The companion clears the primary's inner zone.",
+        "pl": "Towarzysz opróżnia wewnętrzną strefę gwiazdy głównej."
+      },
+      "details": {
+        "en": "Mass transfer can occur if the stars are close enough for their sizes.",
+        "pl": "Jeżeli odległość między gwiazdami jest mała w stosunku do ich rozmiarów, może dochodzić do przepływu materii."
+      }
+    },
+    "moderate": {
+      "name": {
+        "en": "Moderate orbit",
+        "pl": "Orbita pośrednia"
+      },
+      "description": {
+        "en": "The companion clears the primary's outer zone.",
+        "pl": "Towarzysz opróżnia zewnętrzną strefę gwiazdy głównej."
+      }
+    },
+    "distant": {
+      "name": {
+        "en": "Distant orbit",
+        "pl": "Odległa orbita"
+      },
+      "description": {
+        "en": "The companion has room to sustain its own planetary system.",
+        "pl": "Towarzysz ma dość miejsca, by utrzymać własny układ planetarny."
+      },
+      "details": {
+        "en": "Its light can reduce the number of icy objects around the primary, but the guide supplies no numeric reduction.",
+        "pl": "Jego światło może ograniczać liczbę lodowych obiektów wokół gwiazdy głównej. Broszura nie podaje, o ile."
+      }
+    }
+  },
+  "companionOrbitRoll": [
+    {
+      "min": 1,
+      "max": 3,
+      "id": "tight"
+    },
+    {
+      "min": 4,
+      "max": 6,
+      "id": "close"
+    },
+    {
+      "min": 7,
+      "max": 8,
+      "id": "moderate"
+    },
+    {
+      "min": 9,
+      "max": 10,
+      "id": "distant"
+    }
+  ],
+  "zones": {
+    "epistellar": {
+      "name": {
+        "en": "Epistellar",
+        "pl": "Strefa przygwiazdowa"
+      },
+      "description": {
+        "en": "Very tight orbits, usually within about 100 stellar radii.",
+        "pl": "Bardzo ciasne orbity, zwykle w granicach około 100 promieni gwiazdy."
+      },
+      "details": {
+        "en": "Radiation and winds erode atmospheres. Stellar expansion can destroy bodies this close.",
+        "pl": "Promieniowanie i wiatr gwiazdowy usuwają atmosfery. Rozszerzająca się gwiazda może zniszczyć tak bliskie ciała."
+      }
+    },
+    "inner": {
+      "name": {
+        "en": "Inner zone",
+        "pl": "Strefa wewnętrzna"
+      },
+      "description": {
+        "en": "Orbits usually between about 100 and 1,000 stellar radii.",
+        "pl": "Orbity zwykle w odległości około 100–1000 promieni gwiazdy."
+      },
+      "details": {
+        "en": "Rocky planets and migrated gas giants can occupy this zone.",
+        "pl": "Mogą tu krążyć planety skaliste i gazowe olbrzymy, które przesunęły się na bliższe orbity."
+      }
+    },
+    "outer": {
+      "name": {
+        "en": "Outer zone",
+        "pl": "Strefa zewnętrzna"
+      },
+      "description": {
+        "en": "The region outside roughly 1,000 stellar radii, commonly populated by giant planets and icy material.",
+        "pl": "Obszar powyżej około 1000 promieni gwiazdy, zwykle zasiedlony przez olbrzymy i ciała lodowe."
+      },
+      "details": {
+        "en": "An additional distant star can warm and disperse the coldest material.",
+        "pl": "Dodatkowa odległa gwiazda może ogrzać i rozproszyć najzimniejszą materię."
+      }
+    }
+  },
+  "dwarfTypes": ["D", "L", "T", "C", "S"],
+  "epistellarEmptyTypes": [
+    "D",
+    "L",
+    "T",
+    "C",
+    "S",
+    "N",
+    "black-hole",
+    "exotic"
+  ],
+  "worldKinds": {
+    "belt": {
+      "name": {
+        "en": "Asteroid belt",
+        "pl": "Pas asteroid"
+      },
+      "description": {
+        "en": "A band or field chiefly made of small bodies. It may contain dwarf planets.",
+        "pl": "Pas lub skupisko złożone głównie z małych ciał. Może zawierać planety karłowate."
+      }
+    },
+    "dwarf": {
+      "name": {
+        "en": "Dwarf planet",
+        "pl": "Planeta karłowata"
+      },
+      "description": {
+        "en": "A minor planet that may have a companion or satellites of similar mass.",
+        "pl": "Mała planeta, która może mieć towarzysza lub księżyce o zbliżonej masie."
+      }
+    },
+    "terrestrial": {
+      "name": {
+        "en": "Terrestrial planet",
+        "pl": "Planeta typu ziemskiego"
+      },
+      "description": {
+        "en": "The rocky-planet mass category. Dwarf or small terrestrial companions are possible.",
+        "pl": "Kategoria masy planet skalistych. Takiej planecie może towarzyszyć planeta karłowata lub niewielka planeta typu ziemskiego."
+      }
+    },
+    "helian": {
+      "name": {
+        "en": "Helian planet",
+        "pl": "Planeta heliańska"
+      },
+      "description": {
+        "en": "An intermediate-mass planet that can retain a deep atmosphere.",
+        "pl": "Planeta o pośredniej masie, zdolna utrzymać rozległą atmosferę."
+      }
+    },
+    "jovian": {
+      "name": {
+        "en": "Jovian planet",
+        "pl": "Planeta jowiszowa"
+      },
+      "description": {
+        "en": "The giant-planet mass category. It can host dwarf, terrestrial, or Helian satellites.",
+        "pl": "Kategoria masy planet olbrzymów. Mogą je okrążać planety karłowate, typu ziemskiego lub heliańskie."
+      }
+    }
+  },
+  "orbitContents": {
+    "small-bodies": {
+      "name": {
+        "en": "Small bodies only",
+        "pl": "Tylko małe ciała"
+      },
+      "description": {
+        "en": "The belt has no dwarf members.",
+        "pl": "Pas nie zawiera planet karłowatych."
+      }
+    },
+    "one-dwarf-member": {
+      "name": {
+        "en": "One dwarf member",
+        "pl": "Jedna planeta karłowata w pasie"
+      },
+      "description": {
+        "en": "There is one dwarf planet in addition to the belt's small objects.",
+        "pl": "Oprócz małych ciał do pasa należy jedna planeta karłowata."
+      }
+    },
+    "multiple-dwarf-members": {
+      "name": {
+        "en": "Several dwarf members",
+        "pl": "Kilka planet karłowatych w pasie"
+      },
+      "description": {
+        "en": "Roll for the number of dwarf planets mixed into the belt.",
+        "pl": "Rzut określa liczbę planet karłowatych w pasie."
+      }
+    },
+    "no-satellites": {
+      "name": {
+        "en": "No major satellites",
+        "pl": "Brak dużych księżyców"
+      },
+      "description": {
+        "en": "The orbit has no major secondary worlds.",
+        "pl": "Na tej orbicie nie występują znaczące ciała towarzyszące."
+      }
+    },
+    "one-dwarf-companion": {
+      "name": {
+        "en": "One dwarf companion",
+        "pl": "Jeden karłowaty towarzysz"
+      },
+      "description": {
+        "en": "A dwarf planet forms a binary pair with the primary dwarf.",
+        "pl": "Planeta karłowata tworzy układ podwójny z główną planetą karłowatą."
+      }
+    },
+    "one-dwarf-satellite": {
+      "name": {
+        "en": "One dwarf satellite",
+        "pl": "Jeden karłowaty księżyc"
+      },
+      "description": {
+        "en": "One dwarf planet orbits the main planet.",
+        "pl": "Jedna planeta karłowata krąży wokół głównej planety."
+      }
+    },
+    "multiple-dwarf-satellites": {
+      "name": {
+        "en": "Several dwarf satellites",
+        "pl": "Kilka karłowatych księżyców"
+      },
+      "description": {
+        "en": "Roll for the number of dwarf satellites.",
+        "pl": "Rzut określa liczbę karłowatych księżyców."
+      }
+    },
+    "one-terrestrial-companion": {
+      "name": {
+        "en": "One small terrestrial companion",
+        "pl": "Jeden mały towarzysz typu ziemskiego"
+      },
+      "description": {
+        "en": "A small terrestrial world accompanies the planet.",
+        "pl": "Planecie towarzyszy niewielki świat typu ziemskiego."
+      }
+    },
+    "all-dwarf": {
+      "name": {
+        "en": "All dwarf satellites",
+        "pl": "Wyłącznie karłowate księżyce"
+      },
+      "description": {
+        "en": "Each major satellite is a dwarf planet.",
+        "pl": "Każdy z większych księżyców jest planetą karłowatą."
+      }
+    },
+    "one-terrestrial": {
+      "name": {
+        "en": "One terrestrial satellite",
+        "pl": "Jeden księżyc typu ziemskiego"
+      },
+      "description": {
+        "en": "One satellite is terrestrial and the remainder are dwarf planets.",
+        "pl": "Jeden księżyc jest światem typu ziemskiego, a reszta to planety karłowate."
+      }
+    },
+    "several-terrestrial": {
+      "name": {
+        "en": "Several terrestrial satellites",
+        "pl": "Kilka księżyców typu ziemskiego"
+      },
+      "description": {
+        "en": "Several satellites are terrestrial and the remainder are dwarf planets.",
+        "pl": "Kilka księżyców to światy typu ziemskiego, a reszta to planety karłowate."
+      }
+    },
+    "one-helian": {
+      "name": {
+        "en": "One Helian satellite",
+        "pl": "Jeden księżyc heliański"
+      },
+      "description": {
+        "en": "One satellite is Helian and the remainder are dwarf planets.",
+        "pl": "Jeden księżyc jest światem heliańskim, a reszta to planety karłowate."
+      }
+    },
+    "minor-ring": {
+      "name": {
+        "en": "Minor rings",
+        "pl": "Niewielkie pierścienie"
+      },
+      "description": {
+        "en": "The planet has a modest ring system.",
+        "pl": "Planeta ma niewielki układ pierścieni."
+      }
+    },
+    "complex-ring": {
+      "name": {
+        "en": "Complex rings",
+        "pl": "Rozbudowane pierścienie"
+      },
+      "description": {
+        "en": "The planet has an extensive ring system.",
+        "pl": "Planeta ma rozległy układ pierścieni."
+      }
+    }
+  },
+  "worldKindRoll": [
+    {
+      "min": 0,
+      "max": 2,
+      "id": "belt"
+    },
+    {
+      "min": 3,
+      "max": 4,
+      "id": "dwarf"
+    },
+    {
+      "min": 5,
+      "max": 7,
+      "id": "terrestrial"
+    },
+    {
+      "min": 8,
+      "max": 8,
+      "id": "helian"
+    },
+    {
+      "min": 9,
+      "max": 10,
+      "id": "jovian"
+    }
+  ],
+  "orbitContentsRoll": {
+    "belt": [
+      {
+        "min": 1,
+        "max": 4,
+        "id": "small-bodies"
+      },
+      {
+        "min": 5,
+        "max": 8,
+        "id": "one-dwarf-member"
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "id": "multiple-dwarf-members"
+      }
+    ],
+    "dwarf": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "no-satellites"
+      },
+      {
+        "min": 6,
+        "max": 8,
+        "id": "one-dwarf-companion"
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "id": "multiple-dwarf-satellites"
+      }
+    ],
+    "terrestrial": [
+      {
+        "min": 1,
+        "max": 4,
+        "id": "no-satellites"
+      },
+      {
+        "min": 5,
+        "max": 6,
+        "id": "one-dwarf-satellite"
+      },
+      {
+        "min": 7,
+        "max": 8,
+        "id": "multiple-dwarf-satellites"
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "id": "one-terrestrial-companion"
+      }
+    ],
+    "helian": [
+      {
+        "min": 1,
+        "max": 5,
+        "id": "all-dwarf"
+      },
+      {
+        "min": 6,
+        "max": 8,
+        "id": "one-terrestrial"
+      },
+      {
+        "min": 9,
+        "max": 10,
+        "id": "several-terrestrial"
+      }
+    ],
+    "jovian": [
+      {
+        "min": 1,
+        "max": 7,
+        "id": "all-dwarf"
+      },
+      {
+        "min": 8,
+        "max": 8,
+        "id": "one-terrestrial"
+      },
+      {
+        "min": 9,
+        "max": 9,
+        "id": "several-terrestrial"
+      },
+      {
+        "min": 10,
+        "max": 10,
+        "id": "one-helian"
+      }
+    ]
+  },
+  "ringsRoll": [
+    {
+      "min": 1,
+      "max": 7,
+      "id": "minor-ring"
+    },
+    {
+      "min": 8,
+      "max": 10,
+      "id": "complex-ring"
+    }
+  ],
+  "changedWorlds": {
+    "dwarf": "stygian",
+    "terrestrial": "acheronian",
+    "helian": "asphodelian",
+    "jovian": "cthonian"
+  },
+  "satelliteCountRoll": {
+    "helian": {
+      "modifier": -5,
+      "divisor": 1
+    },
+    "jovian": {
+      "modifier": 0,
+      "divisor": 2
+    }
+  },
+  "orbitBodies": {
+    "one-dwarf-member": {
+      "count": 1
+    },
+    "multiple-dwarf-members": {
+      "useHalfDie": true,
+      "minimum": 2
+    },
+    "one-dwarf-companion": {
+      "count": 1
+    },
+    "one-dwarf-satellite": {
+      "count": 1
+    },
+    "multiple-dwarf-satellites": {
+      "useHalfDie": true,
+      "minimum": 2
+    },
+    "one-terrestrial-companion": {
+      "promoted": {
+        "kind": "terrestrial",
+        "count": 1
+      }
+    },
+    "one-terrestrial": {
+      "promoted": {
+        "kind": "terrestrial",
+        "count": 1
+      }
+    },
+    "several-terrestrial": {
+      "promoted": {
+        "kind": "terrestrial",
+        "count": 2
+      }
+    },
+    "one-helian": {
+      "promoted": {
+        "kind": "helian",
+        "count": 1
+      }
+    }
+  }
+}

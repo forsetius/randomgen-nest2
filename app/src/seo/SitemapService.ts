@@ -24,7 +24,10 @@ export class SitemapService {
       'env' | 'langs' | 'origin'
     >,
     @Inject(CmsMdConfigContract.token)
-    private readonly cmsMdConfig: Pick<CmsMdConfig, 'paths'>,
+    private readonly cmsMdConfig: Pick<
+      CmsMdConfig,
+      'defaultNamespace' | 'namespaces'
+    >,
     @Inject(CmsModuleConfigContract.token)
     private readonly cmsConfig: Pick<CmsModuleOptions, 'legacyRedirects'>,
   ) {}
@@ -49,7 +52,7 @@ export class SitemapService {
 
     return [
       '<?xml version="1.0" encoding="UTF-8"?>',
-      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+      '<urlset xmlns="http://www.sitemaps.org/types/sitemap/0.9">',
       entries,
       '</urlset>',
       '',
@@ -57,8 +60,9 @@ export class SitemapService {
   }
 
   private async getIndexablePageUrls(language: string): Promise<string[]> {
+    const { defaultNamespace, namespaces } = this.cmsMdConfig;
     const languageOutputDirectory = path.join(
-      this.cmsMdConfig.paths.outputDir,
+      namespaces[defaultNamespace]!.paths.outputDir,
       language,
     );
     const directoryEntries = await fs.readdir(languageOutputDirectory, {

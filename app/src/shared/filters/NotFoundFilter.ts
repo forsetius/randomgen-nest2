@@ -20,7 +20,10 @@ import type { Lang } from '../types/Lang';
 export class NotFoundFilter implements ExceptionFilter {
   public constructor(
     @Inject(CmsMdConfigContract.token)
-    private readonly cmsMdConfig: Pick<CmsMdConfig, 'paths'>,
+    private readonly cmsMdConfig: Pick<
+      CmsMdConfig,
+      'defaultNamespace' | 'namespaces'
+    >,
   ) {}
 
   public async catch(
@@ -35,9 +38,10 @@ export class NotFoundFilter implements ExceptionFilter {
       ? ('pl' satisfies Lang)
       : ('en' satisfies Lang);
     const res = ctx.getResponse<Response>();
+    const { defaultNamespace, namespaces } = this.cmsMdConfig;
     const errorPagePath = path.resolve(
       APP_ROOT,
-      this.cmsMdConfig.paths.outputDir,
+      namespaces[defaultNamespace]!.paths.outputDir,
       lang,
       'error-404.html',
     );

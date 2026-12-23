@@ -32,11 +32,12 @@
     "test:e2e:parallel": "npm run jest -- --config ./test/jest-e2e-parallel.config.cjs",
     "test:e2e:serial": "npm run jest -- --config ./test/jest-e2e-serial.config.cjs",
     "test": "tsx scripts/test.ts",
-    "pre-push": "node --import tsx ./scripts/pre-push.ts"
+    "pre-push": "node --import tsx ./scripts/pre-push.ts",
+    "prepare:release-images": "node --enable-source-maps dist/PrepareImageRelease.js"
   },
   "dependencies": {
-    "@forsetius/glitnir-cms-md": "^0.10.3",
-    "@forsetius/glitnir-cms-md-admin": "^0.4.3",
+    "@forsetius/glitnir-cms-md": "0.12.0",
+    "@forsetius/glitnir-cms-md-admin": "0.4.5",
     "@forsetius/glitnir-config": "^0.8.2",
     "@forsetius/glitnir-mail": "^0.3.5",
     "@forsetius/glitnir-markdown": "^0.3.1",
@@ -92,5 +93,8 @@
     "**/*.{ts,tsx,js,cjs,mjs,json,yml,yaml}": [
       "eslint --no-warn-ignored --report-unused-disable-directives --max-warnings 0"
     ]
+  },
+  "volta": {
+    "node": "24.15.0"
   }
 }

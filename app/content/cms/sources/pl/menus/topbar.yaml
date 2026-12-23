@@ -24,6 +24,10 @@ menu:
             url: '@{pl/generator-technobelkotu}'
           - title: 'Technikalia'
             url: '@{pl/generator-technobelkotu-technikalia}'
+      - title: Astrometrics
+        items:
+          - title: Generator układów gwiezdnych
+            url: /astro/pl/index.html
 
   - title: Eclipse Phase
     columns:

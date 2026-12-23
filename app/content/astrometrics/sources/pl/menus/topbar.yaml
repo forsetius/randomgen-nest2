@@ -1,0 +1,92 @@
+template: main
+menu:
+  - title: Blog
+    url: /pages/pl/blog.html
+
+  - separator: '|'
+
+  - title: Generatory
+    columns:
+      - title: Technobełkot
+        items:
+          - title: Generator technobełkotu
+            url: /pages/pl/generator-technobelkotu.html
+          - title: 'Technikalia'
+            url: /pages/pl/generator-technobelkotu-technikalia.html
+      - title: Astrometrics
+        items:
+          - title: Generator układów gwiezdnych
+            url: /astro/pl/index.html
+
+  - title: Eclipse Phase
+    columns:
+      - title: Intro
+        items:
+          - title: O grze Eclipse Phase
+            url: /pages/pl/eclipse-phase.html
+            text: Gra hard-SF w realiach transhumanistycznego horroru
+
+          - title: Wprowadzenie
+            url: /pages/pl/eclipse-phase_ep-intro.html
+            text: 'Historia przyszłości: rozwój w kierunku transludzkości, wojna z AI i Upadek oraz rozproszenie po Układzie Słonecznym i poza nim'
+
+      - title: Encyklopedia
+        url: /pages/pl/eclipse-phase_ep-encyklopedia.html
+        colspan: 2
+        repeatTitle: false
+        items:
+          - title: Ego
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-ego.html
+          - title: Habitaty
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-habitat.html
+          - title: Hiperkorporacje
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-hiperkorporacja.html
+          - title: Konspiracje
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-konspiracje.html
+          - title: Morfy
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-morf.html
+          - title: Przestępczość
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-przestepczosc.html
+          - title: Realia świata
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-realia.html
+          - title: Stronnictwa
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-stronnictwa.html
+          - title: Technologia
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-technologia.html
+          - title: TITAN-i
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-titans.html
+          - title: Ustroje
+            url: /pages/pl/eclipse-phase_encyklopedia_ep-ustroje.html
+      - title: Atlas
+        url: /pages/pl/eclipse-phase_ep-atlas.html
+        colspan: 2
+        repeatTitle: false
+        items:
+          - title: Słońce
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-slonce.html
+          - title: Merkury
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-merkury.html
+          - title: Wenus
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-wenus.html
+          - title: Ziemia
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-ziemia.html
+          - title: Luna
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-luna.html
+          - title: Mars
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-mars.html
+          - title: Wewnętrzne asteroidy
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-wewnetrzne-asteroidy.html
+          - title: Pas asteroid
+            url: '#'
+          - title: Jowisz
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-jowisz.html
+          - title: Saturn
+            url: '#'
+          - title: Uran
+            url: /pages/pl/eclipse-phase_atlas_ep-atlas-uran.html
+          - title: Neptun
+            url: '#'
+          - title: Dalekie obiekty
+            url: '#'
+          - title: Egzoplanety
+            url: '#'
