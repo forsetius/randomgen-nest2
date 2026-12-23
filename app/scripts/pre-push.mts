@@ -60,7 +60,7 @@ const stageOrder: readonly StageKey[] = [
   'e2eSerial',
   'build',
 ];
-const applicationRoot = path.resolve(__dirname, '..');
+const applicationRoot = path.resolve(import.meta.dirname, '..');
 const npmCacheDir = path.join(os.tmpdir(), 'randomgen-npm-cache');
 const ENTER_ALTERNATE_SCREEN = '\u001B[?1049h';
 const EXIT_ALTERNATE_SCREEN = '\u001B[?1049l';

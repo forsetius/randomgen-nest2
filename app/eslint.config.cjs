@@ -20,7 +20,7 @@ const tsConfigs = [
   ...tseslint.configs.stylisticTypeChecked,
 ].map((config) => ({
   ...config,
-  files: ['**/*.ts'],
+  files: ['**/*.{ts,mts}'],
   languageOptions: {
     ...config.languageOptions,
     parserOptions: {
@@ -119,12 +119,12 @@ module.exports = defineConfig([
   // RegExp
   {
     ...regexp.configs['flat/recommended'],
-    files: ['**/*.{ts,js,cjs,mjs}'],
+    files: ['**/*.{ts,mts,js,cjs,mjs}'],
   },
 
   // Security
   {
-    files: ['**/*.{ts,js,cjs,mjs}'],
+    files: ['**/*.{ts,mts,js,cjs,mjs}'],
     plugins: {
       security,
     },
@@ -142,7 +142,7 @@ module.exports = defineConfig([
   // TS files
   ...tsConfigs,
   {
-    files: ['scripts/**/*.ts'],
+    files: ['scripts/**/*.{ts,mts}'],
     languageOptions: {
       parserOptions: {
         project: './tsconfig.scripts.json',
@@ -154,7 +154,7 @@ module.exports = defineConfig([
 
   // TS, Zod and misc Node
   {
-    files: ['**/*.ts'],
+    files: ['**/*.{ts,mts}'],
     plugins: {
       n,
       zod,
@@ -177,7 +177,7 @@ module.exports = defineConfig([
     },
   },
   {
-    files: ['scripts/**/*.ts'],
+    files: ['scripts/**/*.{ts,mts}'],
     rules: {
       'n/prefer-node-protocol': 'off',
     },

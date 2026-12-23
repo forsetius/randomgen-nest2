@@ -1,9 +1,9 @@
 import { spawnSync } from 'node:child_process';
 import { globSync } from 'node:fs';
-import { matchesGlob, relative, resolve } from 'node:path';
+import { matchesGlob } from 'node:path';
 import process from 'node:process';
 
-const applicationRootDirectory = resolve(process.cwd());
+const applicationRootDirectory = process.cwd();
 const npmCommand = process.platform === 'win32' ? 'npm.cmd' : 'npm';
 const e2eTestPatterns = [
   'test/e2e/**/*.e2e-test.ts',
@@ -18,28 +18,17 @@ const color = {
   reset: '\x1B[0m',
 };
 
-function isE2eTestFile(filePath: string): boolean {
-  return e2eTestPatterns.some((pattern) =>
-    matchesGlob(relative(applicationRootDirectory, filePath), pattern),
-  );
-}
-
 function isClassifiedE2eTestFile(filePath: string): boolean {
-  const relativeFilePath = relative(applicationRootDirectory, filePath);
-
   return (
-    matchesGlob(relativeFilePath, 'test/e2e/**/*.parallel.e2e-test.ts') ||
-    matchesGlob(relativeFilePath, 'test/e2e/**/*.serial.e2e-test.ts')
+    matchesGlob(filePath, 'test/e2e/**/*.parallel.e2e-test.ts') ||
+    matchesGlob(filePath, 'test/e2e/**/*.serial.e2e-test.ts')
   );
 }
 
 function findE2eTestFiles(): string[] {
   return globSync(e2eTestPatterns, {
     cwd: applicationRootDirectory,
-  })
-    .map((filePath) => resolve(applicationRootDirectory, filePath))
-    .filter(isE2eTestFile)
-    .sort();
+  }).sort();
 }
 
 function runE2eDiscoveryGuard(): number {
@@ -60,7 +49,7 @@ function runE2eDiscoveryGuard(): number {
   );
 
   for (const filePath of unclassifiedTestFiles) {
-    console.error(`  - ${relative(applicationRootDirectory, filePath)}`);
+    console.error(`  - ${filePath}`);
   }
 
   console.log(`${color.red}test:e2e:discovery FAIL${color.reset}`);

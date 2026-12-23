@@ -4,9 +4,11 @@ import {
   buildApp,
   getE2eGlobalRegistry,
   metaFile,
+  temporaryE2eDirectory,
   type ServerMeta,
 } from './buildApp';
 import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../src/appConstants';
+import globalAppTeardown from './globalAppTeardown';
 
 const cmsSourceEnvironmentVariable = `${APP_CONFIG_ENV_PREFIX}CMS_SOURCE_DIR`;
 const sourceCmsFixtureDirectory = path.join(
@@ -16,7 +18,6 @@ const sourceCmsFixtureDirectory = path.join(
   'cms',
   '_fixtures',
 );
-const temporaryE2eDirectory = path.join(APP_ROOT, 'test', 'e2e', '.tmp');
 
 function shouldCopyCmsFixturePath(sourcePath: string): boolean {
   const relativeSourcePath = path.relative(
@@ -31,13 +32,7 @@ function shouldCopyCmsFixturePath(sourcePath: string): boolean {
   );
 }
 
-function createTemporaryCmsFixtureDirectory(): string {
-  const cmsFixtureDirectory = path.join(
-    temporaryE2eDirectory,
-    `cms-${process.pid.toString()}-${Date.now().toString()}`,
-  );
-
-  fs.mkdirSync(temporaryE2eDirectory, { recursive: true });
+function copyCmsFixture(cmsFixtureDirectory: string): void {
   fs.cpSync(sourceCmsFixtureDirectory, cmsFixtureDirectory, {
     recursive: true,
     filter: shouldCopyCmsFixturePath,
@@ -46,41 +41,57 @@ function createTemporaryCmsFixtureDirectory(): string {
     recursive: true,
   });
   fs.mkdirSync(path.join(cmsFixtureDirectory, 'astrometrics-pages'));
-
-  return cmsFixtureDirectory;
 }
 
 export default async function globalAppCreate(): Promise<void> {
-  const cmsFixtureDirectory = createTemporaryCmsFixtureDirectory();
-
-  process.env[cmsSourceEnvironmentVariable] = path.relative(
-    APP_ROOT,
-    cmsFixtureDirectory,
+  fs.mkdirSync(temporaryE2eDirectory, { recursive: true });
+  const cmsFixture = fs.mkdtempDisposableSync(
+    path.join(temporaryE2eDirectory, 'cms-'),
   );
-  process.env[`${APP_CONFIG_ENV_PREFIX}ASTROMETRICS_OUTPUT_DIR`] =
-    path.relative(
+  const { path: cmsFixtureDirectory } = cmsFixture;
+  const e2eGlobalRegistry = getE2eGlobalRegistry();
+  e2eGlobalRegistry.__randomgenE2eCmsFixture__ = cmsFixture;
+
+  try {
+    copyCmsFixture(cmsFixtureDirectory);
+    process.env[cmsSourceEnvironmentVariable] = path.relative(
       APP_ROOT,
-      path.join(cmsFixtureDirectory, 'astrometrics-pages'),
+      cmsFixtureDirectory,
     );
-  process.env[`${APP_CONFIG_ENV_PREFIX}CMS_IMAGE_DATA_DIR`] = path.join(
-    cmsFixtureDirectory,
-    'image-data',
-  );
-  getE2eGlobalRegistry().__randomgenE2eCmsFixtureDirectory__ =
-    cmsFixtureDirectory;
+    process.env[`${APP_CONFIG_ENV_PREFIX}ASTROMETRICS_OUTPUT_DIR`] =
+      path.relative(
+        APP_ROOT,
+        path.join(cmsFixtureDirectory, 'astrometrics-pages'),
+      );
+    process.env[`${APP_CONFIG_ENV_PREFIX}CMS_IMAGE_DATA_DIR`] = path.join(
+      cmsFixtureDirectory,
+      'image-data',
+    );
 
-  const app = await buildApp();
-  getE2eGlobalRegistry().__randomgenE2eApp__ = app;
+    const app = await buildApp();
+    e2eGlobalRegistry.__randomgenE2eApp__ = app;
 
-  // Start on an ephemeral port chosen by OS
-  await app.listen(0);
-  const url = await app.getUrl();
+    await app.init();
+    await app.listen(0);
+    const url = await app.getUrl();
 
-  const meta: ServerMeta = {
-    port: Number(new URL(url).port),
-    cmsFixtureDirectory,
-    fileVersion: 1,
-  };
+    const meta: ServerMeta = {
+      port: Number(new URL(url).port),
+      cmsFixtureDirectory,
+      fileVersion: 1,
+    };
 
-  fs.writeFileSync(metaFile, JSON.stringify(meta), { encoding: 'utf-8' });
+    fs.writeFileSync(metaFile, JSON.stringify(meta), { encoding: 'utf-8' });
+  } catch (error) {
+    try {
+      await globalAppTeardown();
+    } catch (cleanupError) {
+      throw new AggregateError(
+        [error, cleanupError],
+        'E2E setup failed and cleanup did not complete',
+      );
+    }
+
+    throw error;
+  }
 }

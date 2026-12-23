@@ -1,3 +1,4 @@
+import type { DisposableTempDir } from 'node:fs';
 import path from 'node:path';
 import { SpamCheckService } from '@forsetius/glitnir-spamcheck';
 import { Test, TestingModule } from '@nestjs/testing';
@@ -25,10 +26,7 @@ export const buildApp = async (): Promise<NestExpressApplication> => {
     })
     .compile();
 
-  const app = moduleFixture.createNestApplication<NestExpressApplication>();
-
-  await app.init();
-  return app;
+  return moduleFixture.createNestApplication<NestExpressApplication>();
 };
 
 export interface ServerMeta {
@@ -39,7 +37,7 @@ export interface ServerMeta {
 
 export type E2eGlobalRegistry = typeof globalThis & {
   __randomgenE2eApp__?: NestExpressApplication;
-  __randomgenE2eCmsFixtureDirectory__?: string;
+  __randomgenE2eCmsFixture__?: DisposableTempDir;
 };
 
 export function getE2eGlobalRegistry(): E2eGlobalRegistry {
@@ -47,3 +45,4 @@ export function getE2eGlobalRegistry(): E2eGlobalRegistry {
 }
 
 export const metaFile = path.join(APP_ROOT, 'test', 'e2e', '.e2e-server.json');
+export const temporaryE2eDirectory = path.join(APP_ROOT, 'test', 'e2e', '.tmp');

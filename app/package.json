@@ -27,12 +27,12 @@
     "start": "nest start",
     "start:prod": "node --enable-source-maps dist/main",
     "jest": "NODE_OPTIONS=\"--enable-source-maps\" jest",
-    "test:typecheck": "tsc -p tsconfig.jest.json --noEmit",
+    "test:typecheck": "tsc -p tsconfig.jest.json --noEmit && tsc -p tsconfig.scripts.json",
     "test:unit": "npm run jest -- --config ./test/jest-unit.config.cjs",
     "test:e2e:parallel": "npm run jest -- --config ./test/jest-e2e-parallel.config.cjs",
     "test:e2e:serial": "npm run jest -- --config ./test/jest-e2e-serial.config.cjs",
-    "test": "tsx scripts/test.ts",
-    "pre-push": "node --import tsx ./scripts/pre-push.ts",
+    "test": "node scripts/test.mts",
+    "pre-push": "node scripts/pre-push.mts",
     "prepare:release-images": "node --enable-source-maps dist/PrepareImageRelease.js"
   },
   "dependencies": {
@@ -82,15 +82,14 @@
     "lint-staged": "^17.0.7",
     "prettier": "^3.8.3",
     "supertest": "^7.2.2",
-    "tsx": "^4.22.4",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.60.1"
   },
   "lint-staged": {
-    "**/*.{ts,tsx,js,cjs,mjs,json,md,yml,yaml}": [
+    "**/*.{ts,mts,tsx,js,cjs,mjs,json,md,yml,yaml}": [
       "prettier --ignore-unknown --write"
     ],
-    "**/*.{ts,tsx,js,cjs,mjs,json,yml,yaml}": [
+    "**/*.{ts,mts,tsx,js,cjs,mjs,json,yml,yaml}": [
       "eslint --no-warn-ignored --report-unused-disable-directives --max-warnings 0"
     ]
   },

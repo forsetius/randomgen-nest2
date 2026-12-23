@@ -35,6 +35,7 @@
     "src/**/*.json",
     "test/**/*.ts",
     "test/**/*.json",
-    "scripts/**/*.ts"
+    "scripts/**/*.ts",
+    "scripts/**/*.mts"
   ]
 }
