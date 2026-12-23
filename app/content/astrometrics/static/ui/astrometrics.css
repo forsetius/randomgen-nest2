@@ -252,8 +252,12 @@
   outline-offset: 2px;
 }
 
-.astrometrics-body img {
+.astrometrics-thumbnail {
   flex: none;
+}
+
+.astrometrics-body img {
+  display: block;
   width: clamp(3rem, 11vw, 4.5rem);
   height: auto;
   aspect-ratio: 1;

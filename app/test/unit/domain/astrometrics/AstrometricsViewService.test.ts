@@ -1,3 +1,4 @@
+import type { CmsMdImageUse, CmsMdPicture } from '@forsetius/glitnir-cms-md';
 import { TemplatingService } from '@forsetius/glitnir-templating';
 import { resolveTemplatingModuleConfig } from '../../../../src/app/config/templatingModuleConfig';
 import type { PlanetarySystem } from '../../../../src/domain/astrometrics/types/PlanetarySystem';
@@ -41,8 +42,24 @@ function planetarySystem(
 }
 
 describe(AstrometricsViewService, () => {
+  const getPicture = jest.fn(
+    ({ source, profile }: CmsMdImageUse): Promise<CmsMdPicture | undefined> => {
+      if (source !== 'bodies/star-g-iv.avif') {
+        return Promise.resolve(undefined);
+      }
+      const width = profile === 'thumbnail' ? 96 : 640;
+      return Promise.resolve({
+        originalUrl: '/astro/media/bodies/star-g-iv.avif',
+        variants: [
+          { url: `/ready/g-iv-${String(width)}.avif`, width, format: 'avif' },
+          { url: `/ready/g-iv-${String(width)}.webp`, width, format: 'webp' },
+        ],
+      });
+    },
+  );
   const views = new AstrometricsViewService(
     new TemplatingService(resolveTemplatingModuleConfig()),
+    { get: jest.fn().mockReturnValue({ getPicture }) },
   );
 
   it.each([
@@ -62,8 +79,8 @@ describe(AstrometricsViewService, () => {
     },
   ])(
     'renders $mainHeading and $distantHeading using the displayed star letters',
-    ({ local, remote, mainHeading, distantHeading, heavierLetter }) => {
-      const html = views.renderSystem(
+    async ({ local, remote, mainHeading, distantHeading, heavierLetter }) => {
+      const html = await views.renderSystem(
         {
           seed: 'test',
           age: 5,
@@ -87,8 +104,16 @@ describe(AstrometricsViewService, () => {
       );
       expect(html).toContain(`<strong>${heavierLetter} · Typ K</strong>`);
       expect(html).toContain(`data-astro-detail="${heavierLetter}"`);
-      expect(html).toContain('/astro/media/bodies/star-g-iv.avif');
-      expect(html).toContain('/astro/media/bodies/placeholder.avif');
+      expect(html).toContain('srcset="/ready/g-iv-96.avif 96w"');
+      expect(html).toContain('srcset="/ready/g-iv-640.avif 640w"');
+      expect(html).toContain('srcset="/ready/g-iv-640.webp 640w"');
+      expect(html).toContain('src="/astro/media/bodies/star-g-iv.avif"');
+      expect(html).toContain('src="/astro/media/bodies/placeholder.avif"');
+      expect(getPicture).toHaveBeenCalledWith({
+        namespace: 'astro',
+        source: 'bodies/star-g-iv.avif',
+        profile: 'preview',
+      });
     },
   );
 
@@ -98,7 +123,7 @@ describe(AstrometricsViewService, () => {
     [Lang.PL, 'Rozmiar', '12 800 km', '12 800 km'],
   ])(
     'renders the %s size field as a concise label',
-    (lang, label, size, expected) => {
+    async (lang, label, size, expected) => {
       const system = planetarySystem(primary);
       const jovian = {
         id: 'jovian',
@@ -124,7 +149,7 @@ describe(AstrometricsViewService, () => {
         },
       ];
 
-      const html = views.renderSystem(
+      const html = await views.renderSystem(
         {
           seed: 'test',
           age: 5,

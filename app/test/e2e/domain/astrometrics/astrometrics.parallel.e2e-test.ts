@@ -196,8 +196,11 @@ describe('AstrometricsController (e2e)', () => {
     const client = supertest(getBaseUrl());
     const { text } = await client.get('/astro/exoplanet').expect(200);
     const imagePath =
-      /<img[^>]+src="(\/astro\/media\/bodies\/[^"/]+\.avif)"/u.exec(text)?.[1];
+      /<img[^>]+src="(\/astro\/media\/bodies\/(?:640\/)?[^"/]+\.avif)"/u.exec(
+        text,
+      )?.[1];
 
+    expect(text).toContain('<picture>');
     expect(imagePath).toBeDefined();
     await client
       .get(imagePath!)
@@ -316,7 +319,9 @@ describe('AstrometricsController (e2e)', () => {
 
     const bodyPreviews = (html: string) =>
       Array.from(
-        html.matchAll(/data-astro-body="([^"]+)"[^>]*>\s*<img src="([^"]+)"/gu),
+        html.matchAll(
+          /data-astro-body="([^"]+)"[^>]*>\s*<picture[^>]*>\s*(?:<source[^>]*>\s*)?<img src="([^"]+)"/gu,
+        ),
         ([, id, image]) => [id!, image!] as const,
       );
     const bodies = bodyPreviews(polish.text);
@@ -326,7 +331,12 @@ describe('AstrometricsController (e2e)', () => {
     expect(images).toContain('/astro/media/bodies/star-m-ve.avif');
     expect(images).toContain('/astro/media/bodies/small-asteroid-belt.avif');
     expect(images).toContain('/astro/media/bodies/placeholder.avif');
-    const beltRepresentatives = bodies.filter(([id]) => id.endsWith(' typical'));
+    expect(polish.text).toMatch(
+      /astrometrics-detail-image[^>]+loading="lazy"/u,
+    );
+    const beltRepresentatives = bodies.filter(([id]) =>
+      id.endsWith(' typical'),
+    );
     expect(beltRepresentatives.length).toBeGreaterThan(0);
     for (const [id, image] of beltRepresentatives) {
       expect(image).toMatch(/\/small-(?!asteroid-belt)[^/]+\.avif$/u);

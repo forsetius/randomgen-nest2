@@ -5,5 +5,5 @@
      data-type="image"
      {% if gallery %} data-gallery="{{ gallery }}" {% endif %}
   >
-    <img src="/media/{{ src }}" class="img-fluid" {% if title %} alt="{{ title }}" {% endif %} />
+    <img src="/media/{{ src }}" data-cms-image-profile="body" class="img-fluid" {% if title %} alt="{{ title }}" {% endif %} />
   </a>

@@ -1,5 +1,8 @@
+import { CmsMdModule } from '@forsetius/glitnir-cms-md';
+import type { CmsMdImageUse, CmsMdPicture } from '@forsetius/glitnir-cms-md';
 import { TemplatingService } from '@forsetius/glitnir-templating';
-import { Injectable } from '@nestjs/common';
+import { Inject, Injectable } from '@nestjs/common';
+import { ModuleRef } from '@nestjs/core';
 import type { Lang } from '../../../shared/types/Lang';
 import stellarSystems from '../dictionaries/stellar-systems.json';
 import worldTypes from '../dictionaries/world-types.json';
@@ -9,7 +12,16 @@ import { Ring } from '../types/Ring';
 import type { Star } from '../types/Star';
 import type { StellarSystem } from '../types/StellarSystem';
 import type { World, WorldClassification } from '../types/World';
-import { starImage, worldImage } from './AstrometricsImages';
+import {
+  astrometricsImagePlaceholder,
+  astrometricsOriginalUrl,
+  starImage,
+  worldImage,
+} from './AstrometricsImages';
+import {
+  astrometricsImageProfiles,
+  astrometricsPictureSizes,
+} from './AstrometricsImageCatalog';
 import { viewLabels } from './AstrometricsViewLabels';
 
 interface BodyPreview {
@@ -17,7 +29,7 @@ interface BodyPreview {
   readonly name: string;
   readonly title: string;
   readonly leaf: string;
-  readonly imageUrl: string;
+  readonly imageSource: string;
 }
 
 interface BodyDetail {
@@ -71,9 +83,15 @@ const romanOrbits = [
 
 @Injectable()
 export class AstrometricsViewService {
-  public constructor(private readonly templates: TemplatingService) {}
+  public constructor(
+    private readonly templates: TemplatingService,
+    @Inject(ModuleRef) private readonly modules: Pick<ModuleRef, 'get'>,
+  ) {}
 
-  public renderSystem(system: StellarSystem, lang: Lang): string {
+  public async renderSystem(
+    system: StellarSystem,
+    lang: Lang,
+  ): Promise<string> {
     const labels = viewLabels[lang];
     const details: DetailEntry[] = [];
     const tree = describeSystem(system.planetarySystem, lang, details);
@@ -85,6 +103,13 @@ export class AstrometricsViewService {
     ) {
       systemNames.push(branch.name);
     }
+    const sources = [
+      ...new Set(details.map(({ preview }) => preview.imageSource)),
+    ];
+    const [thumbnails, previews] = await Promise.all([
+      this.pictures(sources, astrometricsImageProfiles.thumbnail),
+      this.pictures(sources, astrometricsImageProfiles.preview),
+    ]);
     return this.templates.render('astro/system', {
       lang,
       labels,
@@ -92,19 +117,58 @@ export class AstrometricsViewService {
       systemName: systemNames.join('-'),
       tree,
       details,
+      thumbnails,
+      previews,
+      previewSizes: astrometricsPictureSizes.dialog,
     });
   }
 
-  public renderExoplanet(
+  public async renderExoplanet(
     result: ReturnType<ExoplanetGenerator['generate']>,
     lang: Lang,
-  ): string {
+  ): Promise<string> {
+    const source = worldImage(result.classification.map(({ id }) => id));
+    const picture = await this.picture(
+      source,
+      astrometricsImageProfiles.preview,
+    );
     return this.templates.render('astro/exoplanet', {
       ...result,
       lang,
       labels: viewLabels[lang],
-      imageUrl: worldImage(result.classification.map(({ id }) => id)),
+      picture,
+      previewSizes: astrometricsPictureSizes.exoplanet,
     });
+  }
+
+  private async pictures(
+    sources: readonly string[],
+    profile: CmsMdImageUse['profile'],
+  ) {
+    return Object.fromEntries(
+      await Promise.all(
+        sources.map(
+          async (source) =>
+            [source, await this.picture(source, profile)] as const,
+        ),
+      ),
+    );
+  }
+
+  private async picture(source: string, profile: CmsMdImageUse['profile']) {
+    const picture: CmsMdPicture | undefined =
+      source === astrometricsImagePlaceholder
+        ? undefined
+        : await this.modules
+            .get(CmsMdModule, { strict: false })
+            .getPicture({ namespace: 'astro', source, profile });
+    return {
+      originalUrl: picture?.originalUrl ?? astrometricsOriginalUrl(source),
+      sourcesByFormat: Object.groupBy(
+        picture?.variants ?? [],
+        ({ format }) => format,
+      ),
+    };
   }
 }
 
@@ -204,7 +268,13 @@ function describeStar(star: Star, lang: Lang, index: number): BodyDetail {
   const title = `${id} · ${spectralType.name}`;
 
   return {
-    preview: { id, name: title, title, leaf: '', imageUrl: starImage(star) },
+    preview: {
+      id,
+      name: title,
+      title,
+      leaf: '',
+      imageSource: starImage(spectralType.id, luminosity?.id),
+    },
     taxonomy: [],
     characteristics: [
       { label: labels.spectralType, value: spectralType.id },
@@ -238,7 +308,9 @@ function describeWorld(
   );
   const taxonomy = worldTaxa(world);
   const isBelt = isAsteroidBelt(world, lang);
-  const leaf = isBelt ? world.size : (taxonomy.at(-1)?.name ?? world.group.name);
+  const leaf = isBelt
+    ? world.size
+    : (taxonomy.at(-1)?.name ?? world.group.name);
   const imageTaxonomy = isBelt
     ? ['small-body', 'asteroid-belt']
     : taxonomy.map(({ id }) => id);
@@ -248,7 +320,7 @@ function describeWorld(
       name,
       title: `${id} · ${leaf}`,
       leaf,
-      imageUrl: worldImage(imageTaxonomy),
+      imageSource: worldImage(imageTaxonomy),
     },
     taxonomy: taxonomy.map((entry) => entry.name),
     characteristics: [
@@ -306,7 +378,7 @@ function describeTypicalBeltBody(
       name: labels.typicalBeltBodies,
       title: `${labels.typicalBeltBodies} · ${leaf}`,
       leaf,
-      imageUrl: worldImage(taxonomy.map(({ id }) => id)),
+      imageSource: worldImage(taxonomy.map(({ id }) => id)),
     },
     taxonomy: taxonomy.map(({ name }) => name),
     characteristics: [],

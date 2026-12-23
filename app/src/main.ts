@@ -4,18 +4,19 @@ import { stringifyError } from '@forsetius/glitnir-shared';
 import { VersioningType } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { NestExpressApplication } from '@nestjs/platform-express';
-import { AppModule } from './app/AppModule';
+import { configureImageReleaseRuntime } from './app/config/ImageRelease';
 import type { AppModuleOptions } from './app/types/AppModuleOptions';
 
 async function bootstrap(): Promise<void> {
   LuxonSettings.throwOnInvalid = true;
 
-  const app = await NestFactory.create<NestExpressApplication>(AppModule);
-
-  app.enableVersioning({ type: VersioningType.URI, prefix: false });
-  app.enableShutdownHooks();
-
   try {
+    await configureImageReleaseRuntime();
+    const { AppModule } = await import('./app/AppModule.js');
+    const app = await NestFactory.create<NestExpressApplication>(AppModule);
+
+    app.enableVersioning({ type: VersioningType.URI, prefix: false });
+    app.enableShutdownHooks();
     await app.init();
     const port = app.get<AppModuleOptions>(SHARED_CONFIG_TOKEN).port;
 

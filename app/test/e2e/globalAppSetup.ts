@@ -62,6 +62,10 @@ export default async function globalAppCreate(): Promise<void> {
       APP_ROOT,
       path.join(cmsFixtureDirectory, 'astrometrics-pages'),
     );
+  process.env[`${APP_CONFIG_ENV_PREFIX}CMS_IMAGE_DATA_DIR`] = path.join(
+    cmsFixtureDirectory,
+    'image-data',
+  );
   getE2eGlobalRegistry().__randomgenE2eCmsFixtureDirectory__ =
     cmsFixtureDirectory;
 
