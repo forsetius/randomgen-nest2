@@ -42,7 +42,7 @@ function planetarySystem(
 }
 
 describe(AstrometricsViewService, () => {
-  const getPicture = jest.fn(
+  const getPicture = vi.fn(
     ({ source, profile }: CmsMdImageUse): Promise<CmsMdPicture | undefined> => {
       if (source !== 'bodies/star-g-iv.avif') {
         return Promise.resolve(undefined);
@@ -59,7 +59,7 @@ describe(AstrometricsViewService, () => {
   );
   const views = new AstrometricsViewService(
     new TemplatingService(resolveTemplatingModuleConfig()),
-    { get: jest.fn().mockReturnValue({ getPicture }) },
+    { get: vi.fn().mockReturnValue({ getPicture }) },
   );
 
   it.each([

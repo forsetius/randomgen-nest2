@@ -28,7 +28,7 @@ import {
   ValidationConfigContract,
   type ValidationConfig,
 } from '@forsetius/glitnir-validation';
-import type { TestingModule } from '@nestjs/testing';
+import { Test, type TestingModule } from '@nestjs/testing';
 import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../../src/appConstants';
 import { configBindings } from '../../../src/app/ConfigBindings';
 import type { AppModuleOptions } from '../../../src/app/types/AppModuleOptions';
@@ -61,12 +61,6 @@ type ConfigEnvironmentVariableName =
 type ConfigEnvironmentOverrides = Partial<
   Record<ConfigEnvironmentVariableName, string | undefined>
 >;
-
-type TestingModulePackage = typeof import('@nestjs/testing');
-
-interface ConfigRuntimeModules {
-  readonly Test: TestingModulePackage['Test'];
-}
 
 const initialProcessEnvironment = { ...process.env };
 
@@ -121,15 +115,6 @@ function buildProcessEnvironment(
   return nextProcessEnvironment;
 }
 
-function loadConfigRuntimeModules(): ConfigRuntimeModules {
-  const testingModulePackage =
-    jest.requireActual<TestingModulePackage>('@nestjs/testing');
-
-  return {
-    Test: testingModulePackage.Test,
-  };
-}
-
 function resolveConfigRegistry(testingModule: TestingModule) {
   return {
     app: testingModule.get<AppModuleOptions>(SHARED_CONFIG_TOKEN),
@@ -160,33 +145,11 @@ async function bootstrapConfig(
 }> {
   process.env = buildProcessEnvironment(overrides);
 
-  let bootstrappedConfig:
-    | {
-        readonly testingModule: TestingModule;
-        readonly config: ReturnType<typeof resolveConfigRegistry>;
-      }
-    | undefined;
+  const testingModule = await Test.createTestingModule({
+    imports: [AppConfigModule.forRoot(configBindings)],
+  }).compile();
 
-  await jest.isolateModulesAsync(async () => {
-    const { Test } = loadConfigRuntimeModules();
-
-    const testingModule = await Test.createTestingModule({
-      imports: [AppConfigModule.forRoot(configBindings)],
-    }).compile();
-
-    const config = resolveConfigRegistry(testingModule);
-
-    bootstrappedConfig = {
-      testingModule,
-      config,
-    };
-  });
-
-  if (typeof bootstrappedConfig === 'undefined') {
-    throw new Error('Expected config bootstrap to return a module');
-  }
-
-  return bootstrappedConfig;
+  return { testingModule, config: resolveConfigRegistry(testingModule) };
 }
 
 async function captureConfigBootstrapError(
@@ -226,7 +189,6 @@ async function captureConfigBootstrapError(
 describe('configBindings', () => {
   afterEach(() => {
     process.env = { ...initialProcessEnvironment };
-    jest.resetModules();
   });
 
   test('builds application and CMS config from environment values', async () => {

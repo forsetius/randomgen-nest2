@@ -26,11 +26,10 @@
     "build": "node ./scripts/clean-build.cjs && tsc -p tsconfig.build.json",
     "start": "nest start",
     "start:prod": "node --enable-source-maps dist/main",
-    "jest": "NODE_OPTIONS=\"--enable-source-maps\" jest",
-    "test:typecheck": "tsc -p tsconfig.jest.json --noEmit && tsc -p tsconfig.scripts.json",
-    "test:unit": "npm run jest -- --config ./test/jest-unit.config.cjs",
-    "test:e2e:parallel": "npm run jest -- --config ./test/jest-e2e-parallel.config.cjs",
-    "test:e2e:serial": "npm run jest -- --config ./test/jest-e2e-serial.config.cjs",
+    "test:typecheck": "tsc -p tsconfig.test.json && tsc -p tsconfig.scripts.json",
+    "test:unit": "vitest run --project unit --passWithNoTests",
+    "test:e2e:parallel": "vitest run --project e2e-parallel",
+    "test:e2e:serial": "vitest run --project e2e-serial --passWithNoTests",
     "test": "node scripts/test.mts",
     "pre-push": "node scripts/pre-push.mts",
     "prepare:release-images": "node --enable-source-maps dist/PrepareImageRelease.js"
@@ -64,10 +63,8 @@
     "@nestjs/testing": "^11.1.24",
     "@swc/cli": "^0.8.1",
     "@swc/core": "^1.15.40",
-    "@swc/jest": "^0.2.39",
     "@tsconfig/node26": "^26.0.1",
     "@types/express": "^5.0.6",
-    "@types/jest": "^30.0.0",
     "@types/luxon": "^3.7.1",
     "@types/node": "^26.0.0",
     "@types/supertest": "^7.2.0",
@@ -78,12 +75,13 @@
     "eslint-plugin-yml": "^3.4.0",
     "eslint-plugin-zod": "^4.6.0",
     "husky": "^9.1.7",
-    "jest": "^30.4.2",
     "lint-staged": "^17.0.7",
     "prettier": "^3.8.3",
     "supertest": "^7.2.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.60.1"
+    "typescript-eslint": "^8.60.1",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "**/*.{ts,mts,tsx,js,cjs,mjs,json,md,yml,yaml}": [

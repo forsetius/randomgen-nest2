@@ -40,7 +40,7 @@ describe('stellar mass', () => {
       const luminosity = hasLuminosity ? classification.slice(dash + 1) : null;
       const dice = new AstrometricsDice();
       const session = new DiceSession(dice);
-      const die = jest.spyOn(dice, 'roll');
+      const die = vi.spyOn(dice, 'roll');
       const sample = () =>
         rollStellarMass(session, 'mass', spectralType, luminosity);
 

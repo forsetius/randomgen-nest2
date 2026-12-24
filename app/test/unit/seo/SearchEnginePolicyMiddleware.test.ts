@@ -90,9 +90,9 @@ function createHarness(
   environment: (typeof Env)[keyof typeof Env],
   headers: RequestHeaders,
 ) {
-  const setHeader = jest.fn();
-  const redirect = jest.fn();
-  const next = jest.fn() as NextFunction;
+  const setHeader = vi.fn();
+  const redirect = vi.fn();
+  const next = vi.fn() as NextFunction;
   const response = { setHeader, redirect } as unknown as Response;
 
   return {

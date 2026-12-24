@@ -27,7 +27,7 @@
     "removeComments": true,
     "resolveJsonModule": true,
     "sourceMap": true,
-    "types": ["node", "jest"]
+    "types": ["node", "vitest/globals"]
   },
   "exclude": ["node_modules"],
   "include": [
@@ -36,6 +36,7 @@
     "test/**/*.ts",
     "test/**/*.json",
     "scripts/**/*.ts",
-    "scripts/**/*.mts"
+    "scripts/**/*.mts",
+    "vitest.config.mts"
   ]
 }

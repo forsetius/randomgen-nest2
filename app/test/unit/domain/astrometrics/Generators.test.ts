@@ -20,7 +20,7 @@ function scriptedDice(
   const dice = new AstrometricsDice();
   let index = 0;
   let massIndex = 0;
-  jest.spyOn(dice, 'roll').mockImplementation((sides) => {
+  vi.spyOn(dice, 'roll').mockImplementation((sides) => {
     const value =
       sides > 100
         ? (massRolls[massIndex++] ?? 500_001)
@@ -32,7 +32,7 @@ function scriptedDice(
     }
     return value;
   });
-  jest.spyOn(dice, 'withSeed').mockReturnValue(dice);
+  vi.spyOn(dice, 'withSeed').mockReturnValue(dice);
   return dice;
 }
 
@@ -474,9 +474,9 @@ describe(WorldTraits, () => {
       ]) {
         for (const edge of ['low', 'high']) {
           const dice = new AstrometricsDice();
-          jest
-            .spyOn(dice, 'roll')
-            .mockImplementation((sides) => (edge === 'high' ? sides : 1));
+          vi.spyOn(dice, 'roll').mockImplementation((sides) =>
+            edge === 'high' ? sides : 1,
+          );
           const result = new WorldTraits(
             new DiceSession(dice),
             'planet',

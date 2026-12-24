@@ -34,14 +34,14 @@ describe('ContactSpamCheckInterceptor', () => {
       originalUrl: '/contact',
     };
     const context = createExecutionContext(request);
-    const nextHandle = jest.fn(() => {
+    const nextHandle = vi.fn(() => {
       expect(request.body).toBe(originalBody);
       return of('accepted');
     });
     const next: CallHandler = {
       handle: nextHandle,
     };
-    const akismetIntercept = jest.fn(
+    const akismetIntercept = vi.fn(
       (
         receivedContext: ExecutionContext,
         receivedNext: CallHandler,
@@ -87,11 +87,11 @@ describe('ContactSpamCheckInterceptor', () => {
       originalUrl: '/contact',
     };
     const context = createExecutionContext(request);
-    const nextHandle = jest.fn(() => of('accepted'));
+    const nextHandle = vi.fn(() => of('accepted'));
     const next: CallHandler = {
       handle: nextHandle,
     };
-    const akismetIntercept = jest.fn((): Observable<unknown> => {
+    const akismetIntercept = vi.fn((): Observable<unknown> => {
       return throwError(() => new Error('spam verdict'));
     });
     const akismetInterceptor = {

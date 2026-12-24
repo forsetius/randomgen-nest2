@@ -1,15 +1,15 @@
 import { roll } from '@forsetius/glitnir-shared';
 import { RollableCollection } from '../../../../../src/shared/util/collections/RollableCollection';
 
-jest.mock('@forsetius/glitnir-shared', () => ({
-  roll: jest.fn(),
+vi.mock('@forsetius/glitnir-shared', () => ({
+  roll: vi.fn(),
 }));
 
-const rollMock = jest.mocked(roll);
+const rollMock = vi.mocked(roll);
 
 describe('RollableCollection', () => {
   afterEach(() => {
-    jest.resetAllMocks();
+    vi.resetAllMocks();
   });
 
   it('stores a sole numeric item instead of treating it as an array length', () => {

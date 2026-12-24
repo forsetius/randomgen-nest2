@@ -1,15 +1,9 @@
-import * as fs from 'node:fs';
-import { metaFile } from './buildApp';
+import { inject } from 'vitest';
 
-let cachedBaseUrl: string | null = null;
+declare module 'vitest' {
+  interface ProvidedContext {
+    e2eBaseUrl: string;
+  }
+}
 
-export const getBaseUrl = (): string => {
-  if (cachedBaseUrl) return cachedBaseUrl;
-
-  const raw = fs.readFileSync(metaFile, 'utf-8');
-  const meta = JSON.parse(raw) as { port: number };
-
-  cachedBaseUrl = `http://127.0.0.1:${meta.port.toString()}`;
-
-  return cachedBaseUrl;
-};
+export const getBaseUrl = (): string => inject('e2eBaseUrl');

@@ -1,4 +1,5 @@
 import type { NextFunction, Request, Response } from 'express';
+import type { Mock } from 'vitest';
 import { LegacyCmsRedirectMiddleware } from '../../../src/cms/middleware/LegacyCmsRedirectMiddleware';
 import type { CmsModuleOptions } from '../../../src/cms/types/CmsModuleOptions';
 
@@ -22,11 +23,11 @@ function createRequest(
 
 interface ResponseDouble {
   readonly response: Response;
-  readonly redirect: jest.Mock;
+  readonly redirect: Mock;
 }
 
 function createResponse(): ResponseDouble {
-  const redirect = jest.fn();
+  const redirect = vi.fn();
 
   return {
     response: {
@@ -48,7 +49,7 @@ describe('LegacyCmsRedirectMiddleware', () => {
       ],
     });
     const { response, redirect } = createResponse();
-    const next: NextFunction = jest.fn();
+    const next: NextFunction = vi.fn();
 
     middleware.use(
       createRequest(
@@ -77,7 +78,7 @@ describe('LegacyCmsRedirectMiddleware', () => {
       ],
     });
     const { response, redirect } = createResponse();
-    const next: NextFunction = jest.fn();
+    const next: NextFunction = vi.fn();
 
     middleware.use(createRequest('/pages/pl/index.html'), response, next);
     middleware.use(
