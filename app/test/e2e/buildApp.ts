@@ -1,4 +1,8 @@
-import { SpamCheckService } from '@forsetius/glitnir-spamcheck';
+import {
+  SpamCheckService,
+  type AkismetSpamCheckInput,
+} from '@forsetius/glitnir-spamcheck';
+import type { HttpRequest } from '@forsetius/glitnir-shared';
 import { Test } from '@nestjs/testing';
 import type { NestExpressApplication } from '@nestjs/platform-express';
 
@@ -10,7 +14,10 @@ export const buildApp = async (): Promise<NestExpressApplication> => {
     .overrideProvider(SpamCheckService)
     .useValue({
       onApplicationBootstrap: () => Promise.resolve(),
-      isSpam: () => Promise.resolve(false),
+      isSpam: (request: HttpRequest<AkismetSpamCheckInput>) =>
+        Promise.resolve(
+          request.body.authorEmail?.endsWith('@spam.example.test') ?? false,
+        ),
     })
     .compile();
 

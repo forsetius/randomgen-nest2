@@ -1,4 +1,3 @@
-import { Settings as LuxonSettings } from 'luxon';
 import { SHARED_CONFIG_TOKEN } from '@forsetius/glitnir-config';
 import { stringifyError } from '@forsetius/glitnir-shared';
 import { VersioningType } from '@nestjs/common';
@@ -8,8 +7,6 @@ import { configureImageReleaseRuntime } from './app/config/ImageRelease';
 import type { AppModuleOptions } from './app/types/AppModuleOptions';
 
 async function bootstrap(): Promise<void> {
-  LuxonSettings.throwOnInvalid = true;
-
   try {
     await configureImageReleaseRuntime();
     const { AppModule } = await import('./app/AppModule.js');

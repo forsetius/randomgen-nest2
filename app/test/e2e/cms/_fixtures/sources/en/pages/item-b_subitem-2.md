@@ -6,7 +6,7 @@ langs:
 excerpt: Sample excerpt of 2nd blog post
 lead: |
   Test lead text of 2nd blog post
-date: 2025-01-02
+date: 2025-01-02 00:15:00
 category: blog
 slots:
   bottom:
