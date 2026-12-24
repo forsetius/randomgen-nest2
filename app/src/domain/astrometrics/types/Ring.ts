@@ -1,4 +1,4 @@
 export enum Ring {
-  'minor',
-  'complex',
+  minor,
+  complex,
 }

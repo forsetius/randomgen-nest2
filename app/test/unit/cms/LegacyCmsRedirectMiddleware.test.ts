@@ -1,3 +1,4 @@
+import express from 'express';
 import type { NextFunction, Request, Response } from 'express';
 import type { Mock } from 'vitest';
 import { LegacyCmsRedirectMiddleware } from '../../../src/cms/middleware/LegacyCmsRedirectMiddleware.js';
@@ -14,11 +15,11 @@ function createRequest(
   originalUrl: string = path,
   method = 'GET',
 ): Request {
-  return {
+  return Object.assign(Object.create(express.request) as Request, {
     method,
-    path,
+    url: path,
     originalUrl,
-  } as Request;
+  });
 }
 
 interface ResponseDouble {
