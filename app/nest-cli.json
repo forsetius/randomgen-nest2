@@ -4,12 +4,6 @@
   "sourceRoot": "src",
   "compilerOptions": {
     "deleteOutDir": true,
-    "assets": ["domain/astrometrics/dictionaries/*.json"],
-    "builder": {
-      "type": "tsc",
-      "options": {
-        "stripLeadingPaths": true
-      }
-    }
+    "builder": "tsc"
   }
 }
