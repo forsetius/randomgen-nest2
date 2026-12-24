@@ -1,3 +1,4 @@
+{% from "include/rss-date.njs" import rssDate -%}
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">
   <channel>
@@ -15,7 +16,7 @@
           <p>{{ page.excerpt }}</p>
           ]]>
         </description>
-        <pubDate>{{ page.dateTime|formatDate }}</pubDate>
+        <pubDate>{{ rssDate(page.dateTime) }}</pubDate>
       </item>
     {% endfor %}
   </channel>
