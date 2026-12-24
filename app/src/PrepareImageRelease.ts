@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { CmsMdConfigContract, CmsMdModule } from '@forsetius/glitnir-cms-md';
 import type { CmsMdConfig } from '@forsetius/glitnir-cms-md';
+import type { NestApplicationOptions } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app/AppModule.js';
 import {
@@ -19,9 +20,10 @@ class ImageReleaseConfigError extends Error {
 }
 
 async function prepareImageRelease(): Promise<void> {
-  const app = await NestFactory.create(AppModule, {
+  const options: Pick<NestApplicationOptions, 'logger'> = {
     logger: ['error', 'warn'],
-  });
+  };
+  const app = await NestFactory.create(AppModule, options);
   try {
     const { imageVariants, namespaces } = app.get<CmsMdConfig>(
       CmsMdConfigContract.token,

@@ -1,3 +1,4 @@
+import express from 'express';
 import type { NextFunction, Request, Response } from 'express';
 import { SearchEnginePolicyMiddleware } from '../../../src/seo/SearchEnginePolicyMiddleware.js';
 import { Env } from '../../../src/shared/types/Env.js';
@@ -80,10 +81,10 @@ describe('SearchEnginePolicyMiddleware', () => {
 type RequestHeaders = Readonly<Record<string, string>>;
 
 function createRequest(originalUrl: string, headers: RequestHeaders): Request {
-  return {
+  return Object.assign(Object.create(express.request) as Request, {
     originalUrl,
-    get: (name: string) => headers[name.toLowerCase()],
-  } as Request;
+    headers,
+  });
 }
 
 function createHarness(
