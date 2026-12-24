@@ -7,14 +7,14 @@ import {
   stringifyError,
 } from '@forsetius/glitnir-shared';
 import { z } from 'zod';
-import { APP_ROOT } from '../appConstants';
+import { APP_ROOT } from '../appConstants.js';
 import {
   MAX_PORT_NUMBER,
   MIN_PORT_NUMBER,
   MIN_TRANSPORT_PORT_NUMBER,
-} from '../shared/constants/ConfigConstants';
-import { Env } from '../shared/types/Env';
-import { InvalidRawConfigDataError } from './exceptions/InvalidRawConfigDataError';
+} from '../shared/constants/ConfigConstants.js';
+import { Env } from '../shared/types/Env.js';
+import { InvalidRawConfigDataError } from './exceptions/InvalidRawConfigDataError.js';
 
 const SharedExternalConfigDataSchema = z.object({
   ENV: z.enum(Env),

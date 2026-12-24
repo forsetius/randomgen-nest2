@@ -1,9 +1,9 @@
 import { Module, RequestMethod } from '@nestjs/common';
 import type { MiddlewareConsumer, NestModule } from '@nestjs/common';
-import { RobotsService } from './RobotsService';
-import { SearchEnginePolicyMiddleware } from './SearchEnginePolicyMiddleware';
-import { SeoController } from './SeoController';
-import { SitemapService } from './SitemapService';
+import { RobotsService } from './RobotsService.js';
+import { SearchEnginePolicyMiddleware } from './SearchEnginePolicyMiddleware.js';
+import { SeoController } from './SeoController.js';
+import { SitemapService } from './SitemapService.js';
 
 @Module({
   controllers: [SeoController],

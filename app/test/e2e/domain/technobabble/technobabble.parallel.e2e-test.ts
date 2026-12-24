@@ -1,5 +1,5 @@
 import supertest from 'supertest';
-import { getBaseUrl } from '../../globalAppUrl';
+import { getBaseUrl } from '../../globalAppUrl.js';
 
 const regexpPl = /^[\p{L}-]+ [\p{L}-]+ [\p{L}-]+ [\p{L}-]+ [\p{L}-]+$/u;
 const regexpEn = /^[\w-]+ [\w-]+ [\w-]+ [\w-]+ [\w-]+$/u;

@@ -1,4 +1,4 @@
-import { normalizeAppOrigin } from '../../../src/shared/util/url';
+import { normalizeAppOrigin } from '../../../src/shared/util/url.js';
 
 describe('normalizeAppOrigin', () => {
   test('removes trailing slashes from a configured public origin', () => {

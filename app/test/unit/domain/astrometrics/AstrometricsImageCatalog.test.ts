@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { ASTROMETRICS_CONTENT_DIR } from '../../../../src/appConstants';
-import { astrometricsImageCatalog } from '../../../../src/domain/astrometrics/views/AstrometricsImageCatalog';
+import { ASTROMETRICS_CONTENT_DIR } from '../../../../src/appConstants.js';
+import { astrometricsImageCatalog } from '../../../../src/domain/astrometrics/views/AstrometricsImageCatalog.js';
 
 const systemImages = [
   'star-a-v',

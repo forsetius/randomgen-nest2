@@ -1,5 +1,5 @@
-import { RobotsService } from '../../../src/seo/RobotsService';
-import { Env } from '../../../src/shared/types/Env';
+import { RobotsService } from '../../../src/seo/RobotsService.js';
+import { Env } from '../../../src/shared/types/Env.js';
 
 describe('RobotsService', () => {
   test('allows production crawling and advertises the sitemap', () => {

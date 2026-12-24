@@ -13,8 +13,8 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 import { Request, Response } from 'express';
-import { APP_ROOT } from '../../appConstants';
-import type { Lang } from '../types/Lang';
+import { APP_ROOT } from '../../appConstants.js';
+import type { Lang } from '../types/Lang.js';
 
 @Catch(NotFoundException)
 export class NotFoundFilter implements ExceptionFilter {

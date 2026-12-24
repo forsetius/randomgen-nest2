@@ -1,6 +1,6 @@
 import type { NextFunction, Request, Response } from 'express';
-import { SearchEnginePolicyMiddleware } from '../../../src/seo/SearchEnginePolicyMiddleware';
-import { Env } from '../../../src/shared/types/Env';
+import { SearchEnginePolicyMiddleware } from '../../../src/seo/SearchEnginePolicyMiddleware.js';
+import { Env } from '../../../src/shared/types/Env.js';
 
 describe('SearchEnginePolicyMiddleware', () => {
   test('redirects the www host to the canonical production origin', () => {

@@ -8,12 +8,12 @@ import { Module } from '@nestjs/common';
 import type { MiddlewareConsumer, NestModule } from '@nestjs/common';
 import { RequestMethod } from '@nestjs/common';
 import { CmsMdAdminModule } from '@forsetius/glitnir-cms-md-admin';
-import { APP_CONFIG_ENV_PREFIX } from '../appConstants';
-import { Env } from '../shared/types/Env';
-import { CmsContactController } from './CmsContactController';
-import { CmsContentSecurityPolicyContributor } from './CmsContentSecurityPolicyContributor';
-import { ContactSpamCheckInterceptor } from './interceptors/ContactSpamCheckInterceptor';
-import { LegacyCmsRedirectMiddleware } from './middleware/LegacyCmsRedirectMiddleware';
+import { APP_CONFIG_ENV_PREFIX } from '../appConstants.js';
+import { Env } from '../shared/types/Env.js';
+import { CmsContactController } from './CmsContactController.js';
+import { CmsContentSecurityPolicyContributor } from './CmsContentSecurityPolicyContributor.js';
+import { ContactSpamCheckInterceptor } from './interceptors/ContactSpamCheckInterceptor.js';
+import { LegacyCmsRedirectMiddleware } from './middleware/LegacyCmsRedirectMiddleware.js';
 
 export function shouldRegisterCmsAdmin(
   environment: string | undefined,

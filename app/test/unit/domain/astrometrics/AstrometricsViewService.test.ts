@@ -1,11 +1,11 @@
 import type { CmsMdImageUse, CmsMdPicture } from '@forsetius/glitnir-cms-md';
 import { TemplatingService } from '@forsetius/glitnir-templating';
-import { resolveTemplatingModuleConfig } from '../../../../src/app/config/templatingModuleConfig';
-import type { PlanetarySystem } from '../../../../src/domain/astrometrics/types/PlanetarySystem';
-import { Ring } from '../../../../src/domain/astrometrics/types/Ring';
-import type { Star } from '../../../../src/domain/astrometrics/types/Star';
-import { AstrometricsViewService } from '../../../../src/domain/astrometrics/views/AstrometricsViewService';
-import { Lang } from '../../../../src/shared/types/Lang';
+import { resolveTemplatingModuleConfig } from '../../../../src/app/config/templatingModuleConfig.js';
+import type { PlanetarySystem } from '../../../../src/domain/astrometrics/types/PlanetarySystem.js';
+import { Ring } from '../../../../src/domain/astrometrics/types/Ring.js';
+import type { Star } from '../../../../src/domain/astrometrics/types/Star.js';
+import { AstrometricsViewService } from '../../../../src/domain/astrometrics/views/AstrometricsViewService.js';
+import { Lang } from '../../../../src/shared/types/Lang.js';
 
 const primary: Star = {
   id: 'primary',

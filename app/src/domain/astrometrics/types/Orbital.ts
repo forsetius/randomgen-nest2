@@ -1,5 +1,5 @@
-import { Ring } from './Ring';
-import { World, WorldClassification } from './World';
+import { Ring } from './Ring.js';
+import { World, WorldClassification } from './World.js';
 
 export interface Orbital {
   mainBody: World;

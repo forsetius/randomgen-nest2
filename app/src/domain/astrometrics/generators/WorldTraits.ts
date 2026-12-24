@@ -1,8 +1,8 @@
-import type { DiceSession } from '../AstrometricsDice';
-import catalog from '../dictionaries/world-types.json';
-import { describeExoplanetTaxon } from '../ExoplanetTaxonomy';
-import { type TableRow, describeEntry, findRow } from '../RollTable';
-import type { WorldKind, Zone } from './WorldGenerator';
+import type { DiceSession } from '../AstrometricsDice.js';
+import catalog from '../dictionaries/world-types.json' with { type: 'json' };
+import { describeExoplanetTaxon } from '../ExoplanetTaxonomy.js';
+import { type TableRow, describeEntry, findRow } from '../RollTable.js';
+import type { WorldKind, Zone } from './WorldGenerator.js';
 
 export interface WorldContext {
   readonly age: number;

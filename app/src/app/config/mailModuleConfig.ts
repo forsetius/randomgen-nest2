@@ -1,5 +1,5 @@
 import { MailProvider } from '@forsetius/glitnir-mail';
-import type { ExternalConfigData } from '../ExternalConfigData';
+import type { ExternalConfigData } from '../ExternalConfigData.js';
 
 export function resolveMailModuleConfig(
   configData: Readonly<ExternalConfigData>,

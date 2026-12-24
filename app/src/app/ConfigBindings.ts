@@ -9,13 +9,16 @@ import { SecurityConfigContract } from '@forsetius/glitnir-security';
 import { SpamCheckConfigContract } from '@forsetius/glitnir-spamcheck';
 import { TemplatingConfigContract } from '@forsetius/glitnir-templating';
 import { ValidationConfigContract } from '@forsetius/glitnir-validation';
-import * as Config from './config';
-import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../appConstants';
-import type { AppModuleOptions } from './types/AppModuleOptions';
-import { CmsModuleConfigContract } from '../cms/CmsModuleConfigContract';
-import { TechnobabbleModuleConfigContract } from '../domain/technobabble/types/TechnobabbleModuleConfigContract';
-import { parseConfigData, type ExternalConfigData } from './ExternalConfigData';
-import { Env } from '../shared/types/Env';
+import * as Config from './config/index.js';
+import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../appConstants.js';
+import type { AppModuleOptions } from './types/AppModuleOptions.js';
+import { CmsModuleConfigContract } from '../cms/CmsModuleConfigContract.js';
+import { TechnobabbleModuleConfigContract } from '../domain/technobabble/types/TechnobabbleModuleConfigContract.js';
+import {
+  parseConfigData,
+  type ExternalConfigData,
+} from './ExternalConfigData.js';
+import { Env } from '../shared/types/Env.js';
 
 type AppConfigRootOptions = Parameters<
   typeof AppConfigModule.forRoot<ExternalConfigData, AppModuleOptions>

@@ -1,7 +1,7 @@
-import { Lang, Langs } from '../../shared/types/Lang';
-import { AppModuleOptions } from '../types/AppModuleOptions';
-import { normalizeAppOrigin } from '../../shared/util/url';
-import type { ExternalConfigData } from '../ExternalConfigData';
+import { Lang, Langs } from '../../shared/types/Lang.js';
+import { AppModuleOptions } from '../types/AppModuleOptions.js';
+import { normalizeAppOrigin } from '../../shared/util/url.js';
+import type { ExternalConfigData } from '../ExternalConfigData.js';
 
 export function resolveAppConfig(
   configData: Readonly<ExternalConfigData>,

@@ -1,7 +1,7 @@
 import type { NextFunction, Request, Response } from 'express';
 import type { Mock } from 'vitest';
-import { LegacyCmsRedirectMiddleware } from '../../../src/cms/middleware/LegacyCmsRedirectMiddleware';
-import type { CmsModuleOptions } from '../../../src/cms/types/CmsModuleOptions';
+import { LegacyCmsRedirectMiddleware } from '../../../src/cms/middleware/LegacyCmsRedirectMiddleware.js';
+import type { CmsModuleOptions } from '../../../src/cms/types/CmsModuleOptions.js';
 
 function createMiddleware(
   config: Pick<CmsModuleOptions, 'legacyRedirects'>,

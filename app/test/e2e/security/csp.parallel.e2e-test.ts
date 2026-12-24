@@ -1,6 +1,6 @@
 import supertest, { type Test } from 'supertest';
-import { expectBalancedContentSecurityPolicy } from '../ContentSecurityPolicyAssertions';
-import { getBaseUrl } from '../globalAppUrl';
+import { expectBalancedContentSecurityPolicy } from '../ContentSecurityPolicyAssertions.js';
+import { getBaseUrl } from '../globalAppUrl.js';
 
 interface CspEndpointCase {
   readonly name: string;

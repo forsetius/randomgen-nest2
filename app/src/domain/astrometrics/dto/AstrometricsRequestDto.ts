@@ -1,5 +1,5 @@
 import z from 'zod';
-import { Lang, Langs } from '../../../shared/types/Lang';
+import { Lang, Langs } from '../../../shared/types/Lang.js';
 
 export const AstrometricsRequestSchema = z.object({
   lang: z.enum(Langs).default(Lang.PL),

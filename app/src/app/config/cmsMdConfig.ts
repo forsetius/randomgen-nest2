@@ -1,13 +1,13 @@
 import path from 'node:path';
 import type { CmsMdConfigContract } from '@forsetius/glitnir-cms-md';
-import { APP_ROOT, ASTROMETRICS_CONTENT_DIR } from '../../appConstants';
-import { normalizeAppOrigin } from '../../shared/util/url';
+import { APP_ROOT, ASTROMETRICS_CONTENT_DIR } from '../../appConstants.js';
+import { normalizeAppOrigin } from '../../shared/util/url.js';
 import {
   astrometricsImageCatalog,
   astrometricsImageProfiles,
-} from '../../domain/astrometrics/views/AstrometricsImageCatalog';
-import { Env } from '../../shared/types/Env';
-import type { ExternalConfigData } from '../ExternalConfigData';
+} from '../../domain/astrometrics/views/AstrometricsImageCatalog.js';
+import { Env } from '../../shared/types/Env.js';
+import type { ExternalConfigData } from '../ExternalConfigData.js';
 
 type CmsMdConfigOverrides = Parameters<typeof CmsMdConfigContract.resolve>[1];
 

@@ -1,5 +1,5 @@
-import { shouldRegisterCmsAdmin } from '../../../src/cms/CmsModule';
-import { Env } from '../../../src/shared/types/Env';
+import { shouldRegisterCmsAdmin } from '../../../src/cms/CmsModule.js';
+import { Env } from '../../../src/shared/types/Env.js';
 
 describe('shouldRegisterCmsAdmin', () => {
   test.each([Env.STAGE, Env.PROD])(

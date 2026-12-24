@@ -1,6 +1,6 @@
 import { Test } from '@nestjs/testing';
-import { AstrometricsDice } from '../../../src/domain/astrometrics/AstrometricsDice';
-import { ExoplanetGenerator } from '../../../src/domain/astrometrics/generators/ExoplanetGenerator';
+import { AstrometricsDice } from '../../../src/domain/astrometrics/AstrometricsDice.js';
+import { ExoplanetGenerator } from '../../../src/domain/astrometrics/generators/ExoplanetGenerator.js';
 
 describe('Nest decorator metadata', () => {
   it('injects the dice service from the generator constructor type', async () => {

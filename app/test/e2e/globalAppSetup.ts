@@ -2,8 +2,8 @@ import * as fs from 'node:fs';
 import path from 'node:path';
 import type { TestProject } from 'vitest/node';
 import type { NestExpressApplication } from '@nestjs/platform-express';
-import { buildApp } from './buildApp';
-import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../src/appConstants';
+import { buildApp } from './buildApp.js';
+import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../src/appConstants.js';
 
 const cmsSourceEnvironmentVariable = `${APP_CONFIG_ENV_PREFIX}CMS_SOURCE_DIR`;
 const sourceCmsFixtureDirectory = path.join(

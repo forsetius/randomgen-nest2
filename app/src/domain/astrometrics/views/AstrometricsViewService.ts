@@ -3,26 +3,26 @@ import type { CmsMdImageUse, CmsMdPicture } from '@forsetius/glitnir-cms-md';
 import { TemplatingService } from '@forsetius/glitnir-templating';
 import { Inject, Injectable } from '@nestjs/common';
 import { ModuleRef } from '@nestjs/core';
-import type { Lang } from '../../../shared/types/Lang';
-import stellarSystems from '../dictionaries/stellar-systems.json';
-import worldTypes from '../dictionaries/world-types.json';
-import type { ExoplanetGenerator } from '../generators/ExoplanetGenerator';
-import type { PlanetarySystem } from '../types/PlanetarySystem';
-import { Ring } from '../types/Ring';
-import type { Star } from '../types/Star';
-import type { StellarSystem } from '../types/StellarSystem';
-import type { World, WorldClassification } from '../types/World';
+import type { Lang } from '../../../shared/types/Lang.js';
+import stellarSystems from '../dictionaries/stellar-systems.json' with { type: 'json' };
+import worldTypes from '../dictionaries/world-types.json' with { type: 'json' };
+import type { ExoplanetGenerator } from '../generators/ExoplanetGenerator.js';
+import type { PlanetarySystem } from '../types/PlanetarySystem.js';
+import { Ring } from '../types/Ring.js';
+import type { Star } from '../types/Star.js';
+import type { StellarSystem } from '../types/StellarSystem.js';
+import type { World, WorldClassification } from '../types/World.js';
 import {
   astrometricsImagePlaceholder,
   astrometricsOriginalUrl,
   starImage,
   worldImage,
-} from './AstrometricsImages';
+} from './AstrometricsImages.js';
 import {
   astrometricsImageProfiles,
   astrometricsPictureSizes,
-} from './AstrometricsImageCatalog';
-import { viewLabels } from './AstrometricsViewLabels';
+} from './AstrometricsImageCatalog.js';
+import { viewLabels } from './AstrometricsViewLabels.js';
 
 interface BodyPreview {
   readonly id: string;

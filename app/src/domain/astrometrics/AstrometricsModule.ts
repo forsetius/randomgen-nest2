@@ -1,12 +1,12 @@
 import { Module } from '@nestjs/common';
 import { TemplatingModule } from '@forsetius/glitnir-templating';
-import { AstrometricsController } from './AstrometricsController';
-import { AstrometricsDice } from './AstrometricsDice';
-import { ExoplanetGenerator } from './generators/ExoplanetGenerator';
-import { StellarGenerator } from './generators/StellarGenerator';
-import { SystemGenerator } from './generators/SystemGenerator';
-import { WorldGenerator } from './generators/WorldGenerator';
-import { AstrometricsViewService } from './views/AstrometricsViewService';
+import { AstrometricsController } from './AstrometricsController.js';
+import { AstrometricsDice } from './AstrometricsDice.js';
+import { ExoplanetGenerator } from './generators/ExoplanetGenerator.js';
+import { StellarGenerator } from './generators/StellarGenerator.js';
+import { SystemGenerator } from './generators/SystemGenerator.js';
+import { WorldGenerator } from './generators/WorldGenerator.js';
+import { AstrometricsViewService } from './views/AstrometricsViewService.js';
 
 @Module({
   imports: [TemplatingModule],

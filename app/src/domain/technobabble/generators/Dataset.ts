@@ -1,5 +1,5 @@
-import { RollableCollection } from '../../../shared/util/collections/RollableCollection';
-import { BaseSource, SourceData, SourceKeys } from '../types/SourceData';
+import { RollableCollection } from '../../../shared/util/collections/RollableCollection.js';
+import { BaseSource, SourceData, SourceKeys } from '../types/SourceData.js';
 
 export class Dataset<S extends BaseSource> {
   public readonly action: RollableCollection<SourceData<S>[SourceKeys.ACTION]>;

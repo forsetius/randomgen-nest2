@@ -1,12 +1,17 @@
 import { flipCoin } from '@forsetius/glitnir-shared';
 import { Inject, Injectable } from '@nestjs/common';
-import { BaseGenerator } from './BaseGenerator';
-import { AdjectiveForms, Gender, NounForms, SourcePl } from '../types/SourcePl';
-import type { Lang } from '../../../shared/types/Lang';
+import { BaseGenerator } from './BaseGenerator.js';
+import {
+  AdjectiveForms,
+  Gender,
+  NounForms,
+  SourcePl,
+} from '../types/SourcePl.js';
+import type { Lang } from '../../../shared/types/Lang.js';
 import {
   type TechnobabbleModuleConfig,
   TechnobabbleModuleConfigContract,
-} from '../types/TechnobabbleModuleConfigContract';
+} from '../types/TechnobabbleModuleConfigContract.js';
 
 @Injectable()
 export class PolishGenerator extends BaseGenerator<SourcePl> {

@@ -14,6 +14,7 @@
     "url": "git+https://github.com/forsetius/randomgen-nest2.git"
   },
   "private": true,
+  "type": "module",
   "engines": {
     "node": ">=26.15.1 <27"
   },
@@ -23,9 +24,9 @@
     "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
     "lint:fix": "eslint . --report-unused-disable-directives --max-warnings 0 --fix",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
-    "build": "node ./scripts/clean-build.cjs && tsc -p tsconfig.build.json",
+    "build": "node ./scripts/clean-build.mjs && tsc -p tsconfig.build.json",
     "start": "nest start",
-    "start:prod": "node --enable-source-maps dist/main",
+    "start:prod": "node --enable-source-maps dist/main.js",
     "test:typecheck": "tsc -p tsconfig.test.json && tsc -p tsconfig.scripts.json",
     "test:unit": "vitest run --project unit --passWithNoTests",
     "test:e2e:parallel": "vitest run --project e2e-parallel",
@@ -57,11 +58,9 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.0.0",
-    "@nestjs/cli": "^11.0.21",
-    "@nestjs/schematics": "^11.1.0",
+    "@nestjs/cli": "12.1.0",
+    "@nestjs/schematics": "12.1.0",
     "@nestjs/testing": "12.7.6",
-    "@swc/cli": "^0.8.1",
-    "@swc/core": "^1.15.40",
     "@tsconfig/node26": "^26.0.1",
     "@types/express": "^5.0.6",
     "@types/node": "^26.0.0",

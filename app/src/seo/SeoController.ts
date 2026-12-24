@@ -1,6 +1,6 @@
 import { Controller, Get, Header } from '@nestjs/common';
-import { RobotsService } from './RobotsService';
-import { SitemapService } from './SitemapService';
+import { RobotsService } from './RobotsService.js';
+import { SitemapService } from './SitemapService.js';
 
 @Controller()
 export class SeoController {

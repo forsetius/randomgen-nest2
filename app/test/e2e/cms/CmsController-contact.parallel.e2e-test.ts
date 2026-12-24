@@ -1,5 +1,5 @@
 import supertest from 'supertest';
-import { getBaseUrl } from '../globalAppUrl';
+import { getBaseUrl } from '../globalAppUrl.js';
 
 const contact = {
   catcher: '',

@@ -1,9 +1,14 @@
 import { Injectable } from '@nestjs/common';
-import type { DiceSession } from '../AstrometricsDice';
-import stellar from '../dictionaries/stellar-systems.json';
-import { describeEntry, drawRow, findRow, toDescription } from '../RollTable';
-import { rollStellarMass } from '../StellarMass';
-import type { Star } from '../types/Star';
+import type { DiceSession } from '../AstrometricsDice.js';
+import stellar from '../dictionaries/stellar-systems.json' with { type: 'json' };
+import {
+  describeEntry,
+  drawRow,
+  findRow,
+  toDescription,
+} from '../RollTable.js';
+import { rollStellarMass } from '../StellarMass.js';
+import type { Star } from '../types/Star.js';
 
 interface StellarPhase {
   readonly min: number;

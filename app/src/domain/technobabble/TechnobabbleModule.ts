@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
-import { EnglishGenerator } from './generators/EnglishGenerator';
-import { PolishGenerator } from './generators/PolishGenerator';
-import { TechnobabbleController } from './TechnobabbleController';
+import { EnglishGenerator } from './generators/EnglishGenerator.js';
+import { PolishGenerator } from './generators/PolishGenerator.js';
+import { TechnobabbleController } from './TechnobabbleController.js';
 
 @Module({
   controllers: [TechnobabbleController],

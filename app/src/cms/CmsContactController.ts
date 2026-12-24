@@ -7,10 +7,10 @@ import {
 } from '@nestjs/common';
 import { MailService } from '@forsetius/glitnir-mail';
 import { ParsedArgs, ZodSchema } from '@forsetius/glitnir-validation';
-import { ContactRequestSchema, type ContactDto } from './dtos/ContactDto';
-import { ContactSpamCheckInterceptor } from './interceptors/ContactSpamCheckInterceptor';
-import type { CmsModuleOptions } from './types/CmsModuleOptions';
-import { CmsModuleConfigContract } from './CmsModuleConfigContract';
+import { ContactRequestSchema, type ContactDto } from './dtos/ContactDto.js';
+import { ContactSpamCheckInterceptor } from './interceptors/ContactSpamCheckInterceptor.js';
+import type { CmsModuleOptions } from './types/CmsModuleOptions.js';
+import { CmsModuleConfigContract } from './CmsModuleConfigContract.js';
 
 @Controller()
 export class CmsContactController {

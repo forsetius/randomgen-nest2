@@ -1,7 +1,7 @@
 import { Controller, Get, Res } from '@nestjs/common';
 import { ApiOkResponse, ApiOperation } from '@nestjs/swagger';
 import type { Response } from 'express';
-import { AppService } from './services/AppService';
+import { AppService } from './services/AppService.js';
 
 @Controller()
 export class AppController {

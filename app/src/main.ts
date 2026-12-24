@@ -3,8 +3,8 @@ import { stringifyError } from '@forsetius/glitnir-shared';
 import { VersioningType } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { NestExpressApplication } from '@nestjs/platform-express';
-import { configureImageReleaseRuntime } from './app/config/ImageRelease';
-import type { AppModuleOptions } from './app/types/AppModuleOptions';
+import { configureImageReleaseRuntime } from './app/config/ImageRelease.js';
+import type { AppModuleOptions } from './app/types/AppModuleOptions.js';
 
 async function bootstrap(): Promise<void> {
   try {

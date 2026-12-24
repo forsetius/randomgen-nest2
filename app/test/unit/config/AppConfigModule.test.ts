@@ -29,17 +29,17 @@ import {
   type ValidationConfig,
 } from '@forsetius/glitnir-validation';
 import { Test, type TestingModule } from '@nestjs/testing';
-import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../../src/appConstants';
-import { configBindings } from '../../../src/app/ConfigBindings';
-import type { AppModuleOptions } from '../../../src/app/types/AppModuleOptions';
-import { CmsModuleConfigContract } from '../../../src/cms/CmsModuleConfigContract';
-import type { CmsModuleOptions } from '../../../src/cms/types/CmsModuleOptions';
+import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../../src/appConstants.js';
+import { configBindings } from '../../../src/app/ConfigBindings.js';
+import type { AppModuleOptions } from '../../../src/app/types/AppModuleOptions.js';
+import { CmsModuleConfigContract } from '../../../src/cms/CmsModuleConfigContract.js';
+import type { CmsModuleOptions } from '../../../src/cms/types/CmsModuleOptions.js';
 import {
   TechnobabbleModuleConfig,
   TechnobabbleModuleConfigContract,
-} from '../../../src/domain/technobabble/types/TechnobabbleModuleConfigContract';
-import { Env } from '../../../src/shared/types/Env';
-import type { Lang } from '../../../src/shared/types/Lang';
+} from '../../../src/domain/technobabble/types/TechnobabbleModuleConfigContract.js';
+import { Env } from '../../../src/shared/types/Env.js';
+import type { Lang } from '../../../src/shared/types/Lang.js';
 
 const ENGLISH_LANGUAGE: Lang = 'en';
 const POLISH_LANGUAGE: Lang = 'pl';

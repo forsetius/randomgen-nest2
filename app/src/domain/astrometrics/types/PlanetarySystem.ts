@@ -1,5 +1,5 @@
-import { Star } from './Star';
-import { Orbital } from './Orbital';
+import { Star } from './Star.js';
+import { Orbital } from './Orbital.js';
 
 export interface PlanetarySystem {
   star: Star;
