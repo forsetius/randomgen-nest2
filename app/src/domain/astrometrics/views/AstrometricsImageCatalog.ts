@@ -1,17 +1,17 @@
 import type { CmsMdImageUse } from '@forsetius/glitnir-cms-md';
-import stellar from '../dictionaries/stellar-systems.json';
-import worlds from '../dictionaries/world-types.json';
-import { exoplanetTaxonomyPaths } from '../ExoplanetTaxonomy';
+import stellar from '../dictionaries/stellar-systems.json' with { type: 'json' };
+import worlds from '../dictionaries/world-types.json' with { type: 'json' };
+import { exoplanetTaxonomyPaths } from '../ExoplanetTaxonomy.js';
 import {
   stellarAge,
   stellarEvolutionOutcomes,
   stellarSpectralChoices,
-} from '../generators/StellarGenerator';
+} from '../generators/StellarGenerator.js';
 import {
   astrometricsImagePlaceholder,
   starImage,
   worldImage,
-} from './AstrometricsImages';
+} from './AstrometricsImages.js';
 
 export const astrometricsImageProfiles = {
   thumbnail: 'thumbnail',

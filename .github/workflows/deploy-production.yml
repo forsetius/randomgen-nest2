@@ -75,6 +75,7 @@ jobs:
           cat > "$domain_app_js" <<'APPJS'
           const fs = require('node:fs');
           const path = require('node:path');
+          const { pathToFileURL } = require('node:url');
           const { parseEnv } = require('node:util');
 
           const applicationBase = path.join(process.env.HOME, 'apps/rpg/production');
@@ -93,7 +94,11 @@ jobs:
           const releaseDirectory = path.join(releasesBase, releaseName);
 
           process.chdir(releaseDirectory);
-          require(path.join(releaseDirectory, 'dist/main.js'));
+          const entryPoint = pathToFileURL(path.join(releaseDirectory, 'dist/main.js'));
+          import(entryPoint.href).catch((error) => {
+            console.error('Could not load the Randomgen release:', error);
+            process.exitCode = 1;
+          });
           APPJS
 
           printf '%s\n' "$RELEASE_ID" > "$app_base/current-release.tmp"

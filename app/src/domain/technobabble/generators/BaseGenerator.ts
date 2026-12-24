@@ -1,10 +1,10 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
-import { Lang } from '../../../shared/types/Lang';
-import { SourceKeys, SourceData, BaseSource } from '../types/SourceData';
-import { Dataset } from './Dataset';
-import { APP_ROOT } from '../../../appConstants';
-import { type TechnobabbleModuleConfig } from '../types/TechnobabbleModuleConfigContract';
+import { Lang } from '../../../shared/types/Lang.js';
+import { SourceKeys, SourceData, BaseSource } from '../types/SourceData.js';
+import { Dataset } from './Dataset.js';
+import { APP_ROOT } from '../../../appConstants.js';
+import { type TechnobabbleModuleConfig } from '../types/TechnobabbleModuleConfigContract.js';
 
 export abstract class BaseGenerator<S extends BaseSource> {
   protected datasets: Record<string, Dataset<S>> = {};

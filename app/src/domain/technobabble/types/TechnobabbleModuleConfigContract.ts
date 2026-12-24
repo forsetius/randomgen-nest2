@@ -3,7 +3,7 @@ import { z } from 'zod';
 import {
   DEFAULT_TECHNOBABBLE_MAX_RESULTS,
   DEFAULT_TECHNOBABBLE_SUPPORTED_LANGS,
-} from '../TechnobabbleDefaults';
+} from '../TechnobabbleDefaults.js';
 
 const technobabbleSchema = z.strictObject({
   contentDir: z.string().nonempty(),

@@ -1,8 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
-import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../appConstants';
-import { Env } from '../../shared/types/Env';
+import { APP_CONFIG_ENV_PREFIX, APP_ROOT } from '../../appConstants.js';
+import { Env } from '../../shared/types/Env.js';
 
 export const imageReleaseDirectory = path.join(APP_ROOT, '.cms-images');
 export const imageReleaseMetadataFile = 'release.json';

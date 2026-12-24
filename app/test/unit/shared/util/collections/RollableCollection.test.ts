@@ -1,5 +1,5 @@
 import { roll } from '@forsetius/glitnir-shared';
-import { RollableCollection } from '../../../../../src/shared/util/collections/RollableCollection';
+import { RollableCollection } from '../../../../../src/shared/util/collections/RollableCollection.js';
 
 vi.mock('@forsetius/glitnir-shared', () => ({
   roll: vi.fn(),

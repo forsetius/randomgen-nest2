@@ -3,12 +3,12 @@ import path from 'node:path';
 import { CmsMdConfigContract, CmsMdModule } from '@forsetius/glitnir-cms-md';
 import type { CmsMdConfig } from '@forsetius/glitnir-cms-md';
 import { NestFactory } from '@nestjs/core';
-import { AppModule } from './app/AppModule';
+import { AppModule } from './app/AppModule.js';
 import {
   imageReleaseDirectory,
   imageReleaseMetadataFile,
   ImageReleaseMetadataSchema,
-} from './app/config/ImageRelease';
+} from './app/config/ImageRelease.js';
 
 class ImageReleaseConfigError extends Error {
   public constructor(public readonly dataDirectory: string | undefined) {

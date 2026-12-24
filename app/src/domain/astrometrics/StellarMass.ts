@@ -1,6 +1,6 @@
-import type { DiceSession } from './AstrometricsDice';
-import stellarMasses from './dictionaries/stellar-masses.json';
-import { AstrometricsTableError } from './RollTable';
+import type { DiceSession } from './AstrometricsDice.js';
+import stellarMasses from './dictionaries/stellar-masses.json' with { type: 'json' };
+import { AstrometricsTableError } from './RollTable.js';
 
 interface StellarMassProfile {
   readonly min: number;

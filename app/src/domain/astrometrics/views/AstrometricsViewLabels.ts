@@ -1,4 +1,4 @@
-import type { Lang } from '../../../shared/types/Lang';
+import type { Lang } from '../../../shared/types/Lang.js';
 
 export const viewLabels = {
   pl: {

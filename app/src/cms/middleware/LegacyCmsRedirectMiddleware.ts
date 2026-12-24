@@ -1,10 +1,10 @@
 import { Inject, Injectable, NestMiddleware } from '@nestjs/common';
 import type { NextFunction, Request, Response } from 'express';
-import { CmsModuleConfigContract } from '../CmsModuleConfigContract';
+import { CmsModuleConfigContract } from '../CmsModuleConfigContract.js';
 import type {
   CmsLegacyRedirectOptions,
   CmsModuleOptions,
-} from '../types/CmsModuleOptions';
+} from '../types/CmsModuleOptions.js';
 
 const REDIRECTABLE_METHODS = new Set(['GET', 'HEAD']);
 

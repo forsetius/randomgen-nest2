@@ -1,13 +1,13 @@
 import supertest from 'supertest';
 import z from 'zod';
-import exoplanetDictionary from '../../../../src/domain/astrometrics/dictionaries/exoplanets.json';
-import stellarDictionary from '../../../../src/domain/astrometrics/dictionaries/stellar-systems.json';
-import type { PlanetarySystem } from '../../../../src/domain/astrometrics/types/PlanetarySystem';
-import { Ring } from '../../../../src/domain/astrometrics/types/Ring';
-import type { Star } from '../../../../src/domain/astrometrics/types/Star';
-import type { StellarSystem } from '../../../../src/domain/astrometrics/types/StellarSystem';
-import { Lang } from '../../../../src/shared/types/Lang';
-import { getBaseUrl } from '../../globalAppUrl';
+import exoplanetDictionary from '../../../../src/domain/astrometrics/dictionaries/exoplanets.json' with { type: 'json' };
+import stellarDictionary from '../../../../src/domain/astrometrics/dictionaries/stellar-systems.json' with { type: 'json' };
+import type { PlanetarySystem } from '../../../../src/domain/astrometrics/types/PlanetarySystem.js';
+import { Ring } from '../../../../src/domain/astrometrics/types/Ring.js';
+import type { Star } from '../../../../src/domain/astrometrics/types/Star.js';
+import type { StellarSystem } from '../../../../src/domain/astrometrics/types/StellarSystem.js';
+import { Lang } from '../../../../src/shared/types/Lang.js';
+import { getBaseUrl } from '../../globalAppUrl.js';
 
 const describedItem = z.object({
   id: z.string(),

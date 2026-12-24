@@ -1,6 +1,6 @@
 import type { ValidationConfig } from '@forsetius/glitnir-validation';
-import type { ExternalConfigData } from '../ExternalConfigData';
-import { Env } from '../../shared/types/Env';
+import type { ExternalConfigData } from '../ExternalConfigData.js';
+import { Env } from '../../shared/types/Env.js';
 
 type ValidationModuleConfigOverrides = Pick<ValidationConfig, 'isProduction'>;
 

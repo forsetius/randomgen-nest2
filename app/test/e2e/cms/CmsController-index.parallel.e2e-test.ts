@@ -1,6 +1,6 @@
 import { HttpStatus } from '@nestjs/common';
 import supertest, { Response } from 'supertest';
-import { getBaseUrl } from '../globalAppUrl';
+import { getBaseUrl } from '../globalAppUrl.js';
 
 function checkStatusAndLanguage(
   response: Response,

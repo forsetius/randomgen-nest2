@@ -1,10 +1,10 @@
 import {
   AstrometricsDice,
   DiceSession,
-} from '../../../../src/domain/astrometrics/AstrometricsDice';
-import stellarMasses from '../../../../src/domain/astrometrics/dictionaries/stellar-masses.json';
-import stellarSystems from '../../../../src/domain/astrometrics/dictionaries/stellar-systems.json';
-import { rollStellarMass } from '../../../../src/domain/astrometrics/StellarMass';
+} from '../../../../src/domain/astrometrics/AstrometricsDice.js';
+import stellarMasses from '../../../../src/domain/astrometrics/dictionaries/stellar-masses.json' with { type: 'json' };
+import stellarSystems from '../../../../src/domain/astrometrics/dictionaries/stellar-systems.json' with { type: 'json' };
+import { rollStellarMass } from '../../../../src/domain/astrometrics/StellarMass.js';
 
 describe('stellar mass', () => {
   it('covers exactly the classifications produced by stellar evolution', () => {

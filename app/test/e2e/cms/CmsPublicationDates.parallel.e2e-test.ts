@@ -1,5 +1,5 @@
 import supertest from 'supertest';
-import { getBaseUrl } from '../globalAppUrl';
+import { getBaseUrl } from '../globalAppUrl.js';
 
 const dateOnly = '2025-01-01T00:00:00';
 const dateWithTime = '2025-01-02T00:15:00';

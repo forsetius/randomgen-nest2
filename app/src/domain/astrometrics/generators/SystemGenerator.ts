@@ -1,22 +1,22 @@
 import { randomBytes } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
-import { Lang } from '../../../shared/types/Lang';
-import { AstrometricsDice, DiceSession } from '../AstrometricsDice';
-import stellar from '../dictionaries/stellar-systems.json';
-import worldTypes from '../dictionaries/world-types.json';
-import { drawRow, findRow, type TableRow } from '../RollTable';
-import type { Orbital } from '../types/Orbital';
-import type { PlanetarySystem } from '../types/PlanetarySystem';
-import { Ring } from '../types/Ring';
-import type { Star } from '../types/Star';
-import type { StellarSystem } from '../types/StellarSystem';
-import { type StellarCompanion, StellarGenerator } from './StellarGenerator';
+import { Lang } from '../../../shared/types/Lang.js';
+import { AstrometricsDice, DiceSession } from '../AstrometricsDice.js';
+import stellar from '../dictionaries/stellar-systems.json' with { type: 'json' };
+import worldTypes from '../dictionaries/world-types.json' with { type: 'json' };
+import { drawRow, findRow, type TableRow } from '../RollTable.js';
+import type { Orbital } from '../types/Orbital.js';
+import type { PlanetarySystem } from '../types/PlanetarySystem.js';
+import { Ring } from '../types/Ring.js';
+import type { Star } from '../types/Star.js';
+import type { StellarSystem } from '../types/StellarSystem.js';
+import { type StellarCompanion, StellarGenerator } from './StellarGenerator.js';
 import {
   type WorldKind,
   WorldGenerator,
   type WorldLocation,
   type Zone,
-} from './WorldGenerator';
+} from './WorldGenerator.js';
 
 const contentsTables: Readonly<Record<string, readonly TableRow[]>> =
   stellar.orbitContentsRoll;

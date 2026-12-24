@@ -1,7 +1,7 @@
-import type { Lang } from '../../shared/types/Lang';
-import type { DiceSession } from './AstrometricsDice';
-import exoplanets from './dictionaries/exoplanets.json';
-import { describeEntry, drawRow, type TableRow } from './RollTable';
+import type { Lang } from '../../shared/types/Lang.js';
+import type { DiceSession } from './AstrometricsDice.js';
+import exoplanets from './dictionaries/exoplanets.json' with { type: 'json' };
+import { describeEntry, drawRow, type TableRow } from './RollTable.js';
 
 interface ClassificationTable {
   readonly rank: string;

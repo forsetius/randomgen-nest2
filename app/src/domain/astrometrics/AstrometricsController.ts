@@ -1,16 +1,16 @@
 import { ParsedArgs, ZodSchema } from '@forsetius/glitnir-validation';
 import { Controller, Get, Header, Res } from '@nestjs/common';
 import type { Response } from 'express';
-import { AstrometricsViewService } from './views/AstrometricsViewService';
+import { AstrometricsViewService } from './views/AstrometricsViewService.js';
 import {
   type AstrometricsRequestDto,
   AstrometricsRequestSchema,
   type StellarSystemRequestDto,
   StellarSystemRequestSchema,
-} from './dto/AstrometricsRequestDto';
-import { ExoplanetGenerator } from './generators/ExoplanetGenerator';
-import { SystemGenerator } from './generators/SystemGenerator';
-import type { StellarSystem } from './types/StellarSystem';
+} from './dto/AstrometricsRequestDto.js';
+import { ExoplanetGenerator } from './generators/ExoplanetGenerator.js';
+import { SystemGenerator } from './generators/SystemGenerator.js';
+import type { StellarSystem } from './types/StellarSystem.js';
 
 @Controller('astro')
 @ZodSchema({ query: AstrometricsRequestSchema })

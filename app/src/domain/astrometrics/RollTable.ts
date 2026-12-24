@@ -1,5 +1,5 @@
-import type { Lang } from '../../shared/types/Lang';
-import type { DiceSession } from './AstrometricsDice';
+import type { Lang } from '../../shared/types/Lang.js';
+import type { DiceSession } from './AstrometricsDice.js';
 
 export interface DescribedEntry {
   readonly name: string;

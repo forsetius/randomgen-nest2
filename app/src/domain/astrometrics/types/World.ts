@@ -1,4 +1,4 @@
-import { WorldTaxonomy } from './WorldTaxonomy';
+import { WorldTaxonomy } from './WorldTaxonomy.js';
 
 export interface WorldClassification {
   group: WorldTaxonomy;

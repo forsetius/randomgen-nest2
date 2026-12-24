@@ -14,7 +14,7 @@ import {
   type CmsMdConfig,
 } from '@forsetius/glitnir-cms-md';
 import { finalize, type Observable } from 'rxjs';
-import type { ContactDto } from '../dtos/ContactDto';
+import type { ContactDto } from '../dtos/ContactDto.js';
 
 interface ContactSpamCheckRequest {
   body: ContactDto | AkismetSpamCheckInput | undefined;

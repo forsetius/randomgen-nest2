@@ -1,7 +1,7 @@
 import { SHARED_CONFIG_TOKEN } from '@forsetius/glitnir-config';
 import { Inject, Injectable } from '@nestjs/common';
-import type { AppModuleOptions } from '../app/types/AppModuleOptions';
-import { Env } from '../shared/types/Env';
+import type { AppModuleOptions } from '../app/types/AppModuleOptions.js';
+import { Env } from '../shared/types/Env.js';
 
 @Injectable()
 export class RobotsService {

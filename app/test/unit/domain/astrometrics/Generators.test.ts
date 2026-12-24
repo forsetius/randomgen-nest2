@@ -1,16 +1,16 @@
 import {
   AstrometricsDice,
   DiceSession,
-} from '../../../../src/domain/astrometrics/AstrometricsDice';
-import exoplanets from '../../../../src/domain/astrometrics/dictionaries/exoplanets.json';
-import worldTypes from '../../../../src/domain/astrometrics/dictionaries/world-types.json';
-import { ExoplanetGenerator } from '../../../../src/domain/astrometrics/generators/ExoplanetGenerator';
-import { StellarGenerator } from '../../../../src/domain/astrometrics/generators/StellarGenerator';
-import { SystemGenerator } from '../../../../src/domain/astrometrics/generators/SystemGenerator';
-import { WorldGenerator } from '../../../../src/domain/astrometrics/generators/WorldGenerator';
-import { WorldTraits } from '../../../../src/domain/astrometrics/generators/WorldTraits';
-import { Ring } from '../../../../src/domain/astrometrics/types/Ring';
-import { Lang } from '../../../../src/shared/types/Lang';
+} from '../../../../src/domain/astrometrics/AstrometricsDice.js';
+import exoplanets from '../../../../src/domain/astrometrics/dictionaries/exoplanets.json' with { type: 'json' };
+import worldTypes from '../../../../src/domain/astrometrics/dictionaries/world-types.json' with { type: 'json' };
+import { ExoplanetGenerator } from '../../../../src/domain/astrometrics/generators/ExoplanetGenerator.js';
+import { StellarGenerator } from '../../../../src/domain/astrometrics/generators/StellarGenerator.js';
+import { SystemGenerator } from '../../../../src/domain/astrometrics/generators/SystemGenerator.js';
+import { WorldGenerator } from '../../../../src/domain/astrometrics/generators/WorldGenerator.js';
+import { WorldTraits } from '../../../../src/domain/astrometrics/generators/WorldTraits.js';
+import { Ring } from '../../../../src/domain/astrometrics/types/Ring.js';
+import { Lang } from '../../../../src/shared/types/Lang.js';
 
 function scriptedDice(
   values: readonly number[],

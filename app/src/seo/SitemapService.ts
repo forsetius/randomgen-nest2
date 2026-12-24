@@ -6,11 +6,11 @@ import {
 } from '@forsetius/glitnir-cms-md';
 import { SHARED_CONFIG_TOKEN } from '@forsetius/glitnir-config';
 import { Inject, Injectable } from '@nestjs/common';
-import type { AppModuleOptions } from '../app/types/AppModuleOptions';
-import { CMS_PUBLIC_ROUTE_PREFIX } from '../appConstants';
-import { CmsModuleConfigContract } from '../cms/CmsModuleConfigContract';
-import type { CmsModuleOptions } from '../cms/types/CmsModuleOptions';
-import { Env } from '../shared/types/Env';
+import type { AppModuleOptions } from '../app/types/AppModuleOptions.js';
+import { CMS_PUBLIC_ROUTE_PREFIX } from '../appConstants.js';
+import { CmsModuleConfigContract } from '../cms/CmsModuleConfigContract.js';
+import type { CmsModuleOptions } from '../cms/types/CmsModuleOptions.js';
+import { Env } from '../shared/types/Env.js';
 
 const ROBOTS_META_PATTERN =
   /<meta\s+name=["']robots["']\s+content=["'](?<directives>[^"']+)["']\s*\/?>/iu;

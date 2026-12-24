@@ -1,7 +1,7 @@
 import { createHmac } from 'node:crypto';
 import { InvalidRandomInputError, roll } from '@forsetius/glitnir-shared';
 import { Injectable } from '@nestjs/common';
-import { Lang } from '../../shared/types/Lang';
+import { Lang } from '../../shared/types/Lang.js';
 
 interface DiceSource {
   roll(sides: number): number;

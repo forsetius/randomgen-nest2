@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { APP_ROOT } from '../../../src/appConstants';
+import { APP_ROOT } from '../../../src/appConstants.js';
 
 function readCmsFile(...segments: string[]): string {
   return fs.readFileSync(

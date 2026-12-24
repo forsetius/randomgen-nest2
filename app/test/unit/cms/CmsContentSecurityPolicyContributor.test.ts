@@ -1,4 +1,4 @@
-import { CmsContentSecurityPolicyContributor } from '../../../src/cms/CmsContentSecurityPolicyContributor';
+import { CmsContentSecurityPolicyContributor } from '../../../src/cms/CmsContentSecurityPolicyContributor.js';
 
 describe('CmsContentSecurityPolicyContributor', () => {
   test('allows required external CMS asset origins without enabling inline code', () => {

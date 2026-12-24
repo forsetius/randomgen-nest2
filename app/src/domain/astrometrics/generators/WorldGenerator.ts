@@ -1,23 +1,23 @@
 import { Injectable } from '@nestjs/common';
-import type { DiceSession } from '../AstrometricsDice';
-import stellar from '../dictionaries/stellar-systems.json';
-import catalog from '../dictionaries/world-types.json';
+import type { DiceSession } from '../AstrometricsDice.js';
+import stellar from '../dictionaries/stellar-systems.json' with { type: 'json' };
+import catalog from '../dictionaries/world-types.json' with { type: 'json' };
 import {
   describeExoplanetTaxon,
   listedExoplanetTypes,
   rollExoplanetTaxonomy,
-} from '../ExoplanetTaxonomy';
+} from '../ExoplanetTaxonomy.js';
 import {
   type DescribedEntry,
   type TableRow,
   describeEntry,
   drawRow,
   findRow,
-} from '../RollTable';
-import type { Star } from '../types/Star';
-import type { World, WorldClassification } from '../types/World';
-import type { WorldTaxonomy } from '../types/WorldTaxonomy';
-import { WorldTraits, type WorldContext } from './WorldTraits';
+} from '../RollTable.js';
+import type { Star } from '../types/Star.js';
+import type { World, WorldClassification } from '../types/World.js';
+import type { WorldTaxonomy } from '../types/WorldTaxonomy.js';
+import { WorldTraits, type WorldContext } from './WorldTraits.js';
 
 type WorldType = keyof typeof catalog.worlds;
 export type Zone = keyof typeof stellar.zones;

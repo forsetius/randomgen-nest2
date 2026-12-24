@@ -10,10 +10,13 @@
       "legacyDecorator": true,
       "decoratorMetadata": true
     },
+    "experimental": {
+      "keepImportAssertions": true
+    },
     "externalHelpers": false
   },
   "module": {
-    "type": "commonjs"
+    "type": "es6"
   },
   "sourceMaps": true
 }

@@ -1,12 +1,12 @@
 import { Injectable } from '@nestjs/common';
-import { Lang } from '../../../shared/types/Lang';
-import { AstrometricsDice, DiceSession } from '../AstrometricsDice';
-import exoplanets from '../dictionaries/exoplanets.json';
+import { Lang } from '../../../shared/types/Lang.js';
+import { AstrometricsDice, DiceSession } from '../AstrometricsDice.js';
+import exoplanets from '../dictionaries/exoplanets.json' with { type: 'json' };
 import {
   describeExoplanetTaxon,
   exoplanetClassificationTable,
   rollExoplanetTaxonomy,
-} from '../ExoplanetTaxonomy';
+} from '../ExoplanetTaxonomy.js';
 
 const unrolledDescriptions: Readonly<Record<string, readonly string[]>> =
   exoplanets.unrolledDescriptions;

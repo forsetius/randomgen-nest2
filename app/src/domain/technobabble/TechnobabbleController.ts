@@ -1,16 +1,16 @@
 import { Controller, Get } from '@nestjs/common';
 import { ParsedArgs, ZodSchema } from '@forsetius/glitnir-validation';
-import type { BaseGenerator } from './generators/BaseGenerator';
-import { EnglishGenerator } from './generators/EnglishGenerator';
-import { PolishGenerator } from './generators/PolishGenerator';
+import type { BaseGenerator } from './generators/BaseGenerator.js';
+import { EnglishGenerator } from './generators/EnglishGenerator.js';
+import { PolishGenerator } from './generators/PolishGenerator.js';
 import {
   type TechnobabbleRequestDto,
   TechnobabbleRequestSchema,
-} from './dto/TechnobabbleRequestDto';
+} from './dto/TechnobabbleRequestDto.js';
 import { ApiOperation } from '@nestjs/swagger';
-import { SourceTemplateName } from './types/SourceTemplateName';
-import { BaseSource } from './types/SourceData';
-import { DEFAULT_TECHNOBABBLE_MAX_RESULTS } from './TechnobabbleDefaults';
+import { SourceTemplateName } from './types/SourceTemplateName.js';
+import { BaseSource } from './types/SourceData.js';
+import { DEFAULT_TECHNOBABBLE_MAX_RESULTS } from './TechnobabbleDefaults.js';
 
 @Controller()
 export class TechnobabbleController {

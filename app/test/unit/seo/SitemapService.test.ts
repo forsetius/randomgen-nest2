@@ -2,9 +2,9 @@ import * as fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import type { CmsMdConfig } from '@forsetius/glitnir-cms-md';
-import { SitemapService } from '../../../src/seo/SitemapService';
-import { Lang } from '../../../src/shared/types/Lang';
-import { Env } from '../../../src/shared/types/Env';
+import { SitemapService } from '../../../src/seo/SitemapService.js';
+import { Lang } from '../../../src/shared/types/Lang.js';
+import { Env } from '../../../src/shared/types/Env.js';
 
 describe('SitemapService', () => {
   let outputDirectory: string;

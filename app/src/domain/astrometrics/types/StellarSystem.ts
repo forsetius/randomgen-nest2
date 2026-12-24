@@ -1,4 +1,4 @@
-import { PlanetarySystem } from './PlanetarySystem';
+import { PlanetarySystem } from './PlanetarySystem.js';
 
 export interface StellarSystem {
   seed: string;

@@ -1,11 +1,11 @@
 import { Inject, Injectable } from '@nestjs/common';
-import { BaseGenerator } from './BaseGenerator';
-import type { Lang } from '../../../shared/types/Lang';
-import { SourceEn } from '../types/SourceEn';
+import { BaseGenerator } from './BaseGenerator.js';
+import type { Lang } from '../../../shared/types/Lang.js';
+import { SourceEn } from '../types/SourceEn.js';
 import {
   type TechnobabbleModuleConfig,
   TechnobabbleModuleConfigContract,
-} from '../types/TechnobabbleModuleConfigContract';
+} from '../types/TechnobabbleModuleConfigContract.js';
 
 @Injectable()
 export class EnglishGenerator extends BaseGenerator<SourceEn> {

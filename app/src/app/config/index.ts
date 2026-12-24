@@ -1,8 +1,8 @@
-export { resolveAppConfig } from './appConfig';
-export { resolveCmsMdConfig } from './cmsMdConfig';
-export { resolveCmsModuleConfig } from './cmsModuleConfig';
-export { resolveMailModuleConfig } from './mailModuleConfig';
-export { resolveSecurityModuleConfig } from './securityModuleConfig';
-export { resolveSpamCheckModuleConfig } from './spamcheckModuleConfig';
-export { resolveTemplatingModuleConfig } from './templatingModuleConfig';
-export { resolveValidationModuleConfig } from './validationModuleConfig';
+export { resolveAppConfig } from './appConfig.js';
+export { resolveCmsMdConfig } from './cmsMdConfig.js';
+export { resolveCmsModuleConfig } from './cmsModuleConfig.js';
+export { resolveMailModuleConfig } from './mailModuleConfig.js';
+export { resolveSecurityModuleConfig } from './securityModuleConfig.js';
+export { resolveSpamCheckModuleConfig } from './spamcheckModuleConfig.js';
+export { resolveTemplatingModuleConfig } from './templatingModuleConfig.js';
+export { resolveValidationModuleConfig } from './validationModuleConfig.js';
