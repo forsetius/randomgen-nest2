@@ -110,11 +110,16 @@ jobs:
         env:
           RUNTIME_ENV: ${{ secrets.RANDOMGEN_RUNTIME_ENV }}
           RELEASE_ID: ${{ steps.release.outputs.release_id }}
+          APP_URL: ${{ vars.APP_URL }}
         run: |
           remote="${{ vars.MYDEVIL_USER }}@${{ vars.MYDEVIL_HOST }}"
           ssh "$remote" "mkdir -p ~/apps/rpg/staging/incoming"
           scp "rpg-$RELEASE_ID.tar.gz" "$remote:~/apps/rpg/staging/incoming/"
-          printf '%s\n' "$RUNTIME_ENV" > runtime.env
+          {
+            printf '%s\n' "$RUNTIME_ENV"
+            printf 'FORSETI_PL_ENV=stage\n'
+            printf 'FORSETI_PL_APP_HOST=%s\n' "$APP_URL"
+          } > runtime.env
           scp runtime.env "$remote:~/apps/rpg/staging/incoming/runtime.env"
 
       - name: Install release and restart staging
@@ -187,7 +192,15 @@ jobs:
           REMOTE
 
       - name: Smoke test
-        run: curl --retry 10 --retry-delay 2 --retry-all-errors --fail --show-error --silent "${{ vars.APP_URL }}/ping"
+        env:
+          APP_URL: ${{ vars.APP_URL }}
+        run: |
+          status="$(curl --retry 10 --retry-delay 2 --retry-all-errors --fail --show-error --silent \
+            --output /dev/null --write-out '%{http_code}' "$APP_URL/ping")"
+          if [ "$status" != 200 ]; then
+            echo "Expected HTTP 200 from staging /ping, got $status" >&2
+            exit 1
+          fi
 
       - name: Publish release summary
         env:
